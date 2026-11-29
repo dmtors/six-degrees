@@ -4704,5 +4704,102 @@
    }
   ],
   "solutions": 2
+ },
+ {
+  "date": "2026-12-29",
+  "steps": [
+   {
+    "title": "Hugh Grant",
+    "description": "English actor (born 1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hugh_Grant_in_2014.jpg/330px-Hugh_Grant_in_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Anthony Hopkins",
+    "description": "Welsh actor (born 1937)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg/330px-Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Soon afterwards he was offered a supporting role in The Bounty (1984) starring Mel Gibson and Anthony Hopkins, but was prevented from playing the role because he did not yet have an Equity card, which could only be earned through acting in regional theatre."
+   },
+   {
+    "title": "Helena Bonham Carter",
+    "description": "British actress (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/MerchantIvoryCurzMayfair201124_%2816_of_28%29_%2854154554145%29_%28cropped%29.jpg/330px-MerchantIvoryCurzMayfair201124_%2816_of_28%29_%2854154554145%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hopkins acted alongside Emma Thompson and Helena Bonham Carter where he played the cold businessman Henry Wilcox."
+   },
+   {
+    "title": "Emily Watson",
+    "description": "English actress (born 1967)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Emily_Watson.jpg/330px-Emily_Watson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The role went to Emily Watson, who was nominated for an Academy Award for her performance."
+   },
+   {
+    "title": "Tim Robbins",
+    "description": "American actor (born 1958)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg/330px-Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She also played a leading role in Cradle Will Rock, a story of a theatre show in the 1930s, directed by Tim Robbins."
+   },
+   {
+    "title": "Kevin Costner",
+    "description": "American actor and filmmaker (born 1955)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kevin_Costner_at_81st_Venice_Film_Festival_%28cropped%29.jpg/330px-Kevin_Costner_at_81st_Venice_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1988, Robbins portrayed pitcher Ebby Calvin \"Nuke\" LaLoosh in the baseball film Bull Durham (1988), in which he co-starred with Susan Sarandon and Kevin Costner."
+   },
+   {
+    "title": "Ron Howard",
+    "description": "American filmmaker and actor (born 1954)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ron_Howard_at_the_2024_Toronto_International_Film_Festival_05_%28cropped%29.jpg/330px-Ron_Howard_at_the_2024_Toronto_International_Film_Festival_05_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Costner played a minor role as \"Frat Boy #1\" in the Ron Howard film Night Shift (1982)."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Soon afterwards he was offered a supporting role in The Bounty (1984) starring Mel Gibson and Anthony Hopkins, but was prevented from playing the role because he did not yet have an Equity card, which could only be earned through acting in regional theatre."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Hopkins acted alongside Emma Thompson and Helena Bonham Carter where he played the cold businessman Henry Wilcox."
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "from": 1,
+    "via": "Hopkins starred in the third film in the series Red Dragon (2002) alongside Ralph Fiennes, Edward Norton, Harvey Keitel, Emily Watson, and Philip Seymour Hoffman."
+   },
+   {
+    "a": 1,
+    "b": 6,
+    "from": 1,
+    "via": "In 2000, Hopkins narrated Ron Howard's live action remake of How the Grinch Stole Christmas."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "The role went to Emily Watson, who was nominated for an Academy Award for her performance."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "She also played a leading role in Cradle Will Rock, a story of a theatre show in the 1930s, directed by Tim Robbins."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 1988, Robbins portrayed pitcher Ebby Calvin \"Nuke\" LaLoosh in the baseball film Bull Durham (1988), in which he co-starred with Susan Sarandon and Kevin Costner."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Costner played a minor role as \"Frat Boy #1\" in the Ron Howard film Night Shift (1982)."
+   }
+  ],
+  "solutions": 1
  }
 ]

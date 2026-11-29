@@ -872,102 +872,6 @@
  {
   "steps": [
    {
-    "title": "Hugh Grant",
-    "description": "English actor (born 1960)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hugh_Grant_in_2014.jpg/330px-Hugh_Grant_in_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Anthony Hopkins",
-    "description": "Welsh actor (born 1937)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg/330px-Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Soon afterwards he was offered a supporting role in The Bounty (1984) starring Mel Gibson and Anthony Hopkins, but was prevented from playing the role because he did not yet have an Equity card, which could only be earned through acting in regional theatre."
-   },
-   {
-    "title": "Helena Bonham Carter",
-    "description": "British actress (born 1966)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/MerchantIvoryCurzMayfair201124_%2816_of_28%29_%2854154554145%29_%28cropped%29.jpg/330px-MerchantIvoryCurzMayfair201124_%2816_of_28%29_%2854154554145%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Hopkins acted alongside Emma Thompson and Helena Bonham Carter where he played the cold businessman Henry Wilcox."
-   },
-   {
-    "title": "Emily Watson",
-    "description": "English actress (born 1967)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Emily_Watson.jpg/330px-Emily_Watson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "The role went to Emily Watson, who was nominated for an Academy Award for her performance."
-   },
-   {
-    "title": "Tim Robbins",
-    "description": "American actor (born 1958)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg/330px-Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "She also played a leading role in Cradle Will Rock, a story of a theatre show in the 1930s, directed by Tim Robbins."
-   },
-   {
-    "title": "Kevin Costner",
-    "description": "American actor and filmmaker (born 1955)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kevin_Costner_at_81st_Venice_Film_Festival_%28cropped%29.jpg/330px-Kevin_Costner_at_81st_Venice_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In 1988, Robbins portrayed pitcher Ebby Calvin \"Nuke\" LaLoosh in the baseball film Bull Durham (1988), in which he co-starred with Susan Sarandon and Kevin Costner."
-   },
-   {
-    "title": "Ron Howard",
-    "description": "American filmmaker and actor (born 1954)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ron_Howard_at_the_2024_Toronto_International_Film_Festival_05_%28cropped%29.jpg/330px-Ron_Howard_at_the_2024_Toronto_International_Film_Festival_05_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Costner played a minor role as \"Frat Boy #1\" in the Ron Howard film Night Shift (1982)."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "Soon afterwards he was offered a supporting role in The Bounty (1984) starring Mel Gibson and Anthony Hopkins, but was prevented from playing the role because he did not yet have an Equity card, which could only be earned through acting in regional theatre."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "Hopkins acted alongside Emma Thompson and Helena Bonham Carter where he played the cold businessman Henry Wilcox."
-   },
-   {
-    "a": 1,
-    "b": 3,
-    "from": 1,
-    "via": "Hopkins starred in the third film in the series Red Dragon (2002) alongside Ralph Fiennes, Edward Norton, Harvey Keitel, Emily Watson, and Philip Seymour Hoffman."
-   },
-   {
-    "a": 1,
-    "b": 6,
-    "from": 1,
-    "via": "In 2000, Hopkins narrated Ron Howard's live action remake of How the Grinch Stole Christmas."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "The role went to Emily Watson, who was nominated for an Academy Award for her performance."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "She also played a leading role in Cradle Will Rock, a story of a theatre show in the 1930s, directed by Tim Robbins."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "In 1988, Robbins portrayed pitcher Ebby Calvin \"Nuke\" LaLoosh in the baseball film Bull Durham (1988), in which he co-starred with Susan Sarandon and Kevin Costner."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "Costner played a minor role as \"Frat Boy #1\" in the Ron Howard film Night Shift (1982)."
-   }
-  ],
-  "solutions": 1
- },
- {
-  "steps": [
-   {
     "title": "Jake Gyllenhaal",
     "description": "American actor (born 1980)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg/330px-Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1906,5 +1810,107 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "David Mamet",
+    "description": "American playwright, author, and filmmaker (born 1947)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/David_Mamet_2_by_David_Shankbone.JPG/330px-David_Mamet_2_by_David_Shankbone.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Chris Farley",
+    "description": "American comedian and actor (1964–1997)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Chris_Farley_High_School_Yearbook_photo.jpg/330px-Chris_Farley_High_School_Yearbook_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Mamet also wrote an unproduced biopic script about Roscoe Arbuckle with Chris Farley intended to portray him."
+   },
+   {
+    "title": "Lorne Michaels",
+    "description": "Canadian and American producer (born 1944)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Lorne_Michaels_2021_Kennedy_Center_Honors_%28cropped%29.jpg/330px-Lorne_Michaels_2021_Kennedy_Center_Honors_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Producer Lorne Michaels had little patience for Farley's drug use (having had similar problems with John Belushi) and threatened to dismiss Farley permanently if he refused to obtain help."
+   },
+   {
+    "title": "Mike Myers",
+    "description": "Canadian-American actor, comedian, filmmaker, musician, and singer (born 1963)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/MikeMyers-byPhilipRomano.jpg/330px-MikeMyers-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Dr. Evil was created and portrayed by SNL alumnus Mike Myers, who was at least partially influenced by fellow SNL performer Dana Carvey's impression of Michaels."
+   },
+   {
+    "title": "Kenan Thompson",
+    "description": "American actor and comedian (born 1978)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Kenan_Thompson_2012_%28cropped%29_%282%29.jpg/330px-Kenan_Thompson_2012_%28cropped%29_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Myers later reimagined the situation on a 2025 episode of SNL:50 with Kenan Thompson playing Kanye."
+   },
+   {
+    "title": "Mike Tyson",
+    "description": "American boxer and media personality (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Mike_Tyson_Photo_Op_GalaxyCon_Austin_2023.jpg/330px-Mike_Tyson_Photo_Op_GalaxyCon_Austin_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Their first announced project, Mike Tyson: Undisputed Truth Part 2 is in collaboration with Mike Tyson and wife Lakiha \"Kiki\" Spicer and a sequel to the boxer's 2013 HBO special."
+   },
+   {
+    "title": "Evander Holyfield",
+    "description": "American boxer (born 1962)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Evander_Holyfield_LA_2011.jpg/330px-Evander_Holyfield_LA_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "These bouts set up an elimination match for another shot at the undisputed world heavyweight championship, which Evander Holyfield had taken from Douglas in his first defense of the title."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Mamet also wrote an unproduced biopic script about Roscoe Arbuckle with Chris Farley intended to portray him."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Producer Lorne Michaels had little patience for Farley's drug use (having had similar problems with John Belushi) and threatened to dismiss Farley permanently if he refused to obtain help."
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "from": 1,
+    "via": "Farley's former SNL castmate Mike Myers replaced him in the role, and insisted Shrek's lines be rewritten."
+   },
+   {
+    "a": 1,
+    "b": 4,
+    "from": 1,
+    "via": "He made a guest appearance on Nickelodeon's children's sketch comedy show All That, alongside future Saturday Night Live alum Kenan Thompson."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Dr. Evil was created and portrayed by SNL alumnus Mike Myers, who was at least partially influenced by fellow SNL performer Dana Carvey's impression of Michaels."
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "from": 4,
+    "via": "Because Kenan knows how to take ordinary lines and make them funny, and take funny lines and make them special.\" Similarly, Lorne Michaels in a 2019 article referred to Thompson as \"the person I most rely on in the cast\"."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Myers later reimagined the situation on a 2025 episode of SNL:50 with Kenan Thompson playing Kanye."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Their first announced project, Mike Tyson: Undisputed Truth Part 2 is in collaboration with Mike Tyson and wife Lakiha \"Kiki\" Spicer and a sequel to the boxer's 2013 HBO special."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "These bouts set up an elimination match for another shot at the undisputed world heavyweight championship, which Evander Holyfield had taken from Douglas in his first defense of the title."
+   }
+  ],
+  "solutions": 2
  }
 ]
