@@ -1514,108 +1514,6 @@
  {
   "steps": [
    {
-    "title": "Roger Moore",
-    "description": "English actor (1927–2017)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sir_Roger_Moore_3_b.jpg/330px-Sir_Roger_Moore_3_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Albert R. Broccoli",
-    "description": "American film producer (1909–1996)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Albert_Cubby_Broccoli_1976_crop.JPG/330px-Albert_Cubby_Broccoli_1976_crop.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "With The Persuaders! having been cancelled following poor ratings in the US, Moore was approached, and he accepted producer Albert Broccoli's offer in August 1972."
-   },
-   {
-    "title": "Barbara Broccoli",
-    "description": "American film producer (born 1960)",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/10/Barbara_Broccoli_-_Film_Premiere_%22Spectre%22_007_%2822547549736%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "via": "They had a daughter, Barbara Broccoli, and Natol adopted his other two children."
-   },
-   {
-    "title": "Dick Van Dyke",
-    "description": "American actor and comedian (born 1925)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Dick_Van_Dyke_May_2024.jpg/330px-Dick_Van_Dyke_May_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Following her father's death in 1996, Broccoli worked with London theatre producer Michael Rose to create a stage musical, Chitty Chitty Bang Bang, based on the 1968 musical film starring Dick Van Dyke and Sally Ann Howes."
-   },
-   {
-    "title": "Janet Leigh",
-    "description": "American actress and author (1927–2004)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Janet_Leigh_Publicity.jpg/330px-Janet_Leigh_Publicity.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "The film starred Ann-Margret, Janet Leigh, and Maureen Stapleton with Van Dyke and Lynde reprising their roles."
-   },
-   {
-    "title": "Angela Lansbury",
-    "description": "British actress (1925–2022)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Studio_publicity_Angela_Lansbury.jpg/330px-Studio_publicity_Angela_Lansbury.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Immediately after the release of The Romance of Rosy Ridge, Leigh was cast with Walter Pidgeon, Deborah Kerr, and Angela Lansbury in the drama If Winter Comes (1947), playing a young pregnant woman in an English village."
-   },
-   {
-    "title": "Ingrid Bergman",
-    "description": "Swedish actress (1915–1982)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ingrid_Bergman_by_Whitey_Schafer_1940.jpg/330px-Ingrid_Bergman_by_Whitey_Schafer_1940.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "The film was being directed by George Cukor with Ingrid Bergman in the lead role of Paula Alquist, a woman in Victorian London being psychologically tormented by her husband."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "With The Persuaders! having been cancelled following poor ratings in the US, Moore was approached, and he accepted producer Albert Broccoli's offer in August 1972."
-   },
-   {
-    "a": 0,
-    "b": 2,
-    "from": 0,
-    "via": "His wife and family were in attendance along with Bond producers Michael G Wilson and Barbara Broccoli."
-   },
-   {
-    "a": 0,
-    "b": 6,
-    "from": 6,
-    "via": "Among the many guests were Gregory Peck, Walter Matthau, Audrey Hepburn, Roger Moore, Charlton Heston, Prince Albert of Monaco, Claudette Colbert and Olivia de Havilland."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "They had a daughter, Barbara Broccoli, and Natol adopted his other two children."
-   },
-   {
-    "a": 1,
-    "b": 3,
-    "from": 3,
-    "via": "In 1968, it was reported that Albert R. Broccoli had offered Van Dyke the chance to replace Sean Connery as James Bond."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "Following her father's death in 1996, Broccoli worked with London theatre producer Michael Rose to create a stage musical, Chitty Chitty Bang Bang, based on the 1968 musical film starring Dick Van Dyke and Sally Ann Howes."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "The film starred Ann-Margret, Janet Leigh, and Maureen Stapleton with Van Dyke and Lynde reprising their roles."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "Immediately after the release of The Romance of Rosy Ridge, Leigh was cast with Walter Pidgeon, Deborah Kerr, and Angela Lansbury in the drama If Winter Comes (1947), playing a young pregnant woman in an English village."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "The film was being directed by George Cukor with Ingrid Bergman in the lead role of Paula Alquist, a woman in Victorian London being psychologically tormented by her husband."
-   }
-  ],
-  "solutions": 2
- },
- {
-  "steps": [
-   {
     "title": "Jeff Goldblum",
     "description": "American actor and musician (born 1952)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Jeff_Goldblum_by_Gage_Skidmore_3.jpg/330px-Jeff_Goldblum_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1912,5 +1810,89 @@
    }
   ],
   "solutions": 2
+ },
+ {
+  "steps": [
+   {
+    "title": "Harrison Ford",
+    "description": "American actor (born 1942)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Harrison_Ford_-_Televerse_2025-03.jpg/330px-Harrison_Ford_-_Televerse_2025-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Ashley Judd",
+    "description": "American actress (born 1968)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ashley_Judd_ioc_cropped.jpg/330px-Ashley_Judd_ioc_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In the film, Ford plays an ICE/Homeland Security Investigations Special Agent, working alongside Ashley Judd and Ray Liotta."
+   },
+   {
+    "title": "Kevin Kline",
+    "description": "American actor (born 1947)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/DisclaimerBFILFF101024_%2838_of_113%29_%2854062484655%29_%28cropped%29.jpg/330px-DisclaimerBFILFF101024_%2838_of_113%29_%2854062484655%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2004 she received praise and a Golden Globe nomination for Best Actress, for her performance in De-Lovely, opposite Kevin Kline, who played Cole Porter."
+   },
+   {
+    "title": "Angela Lansbury",
+    "description": "British actress (1925–2022)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Studio_publicity_Angela_Lansbury.jpg/330px-Studio_publicity_Angela_Lansbury.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1983 he played the role in a film version of the musical, also with Ronstadt, Smith and Angela Lansbury, which had a limited theatrical release."
+   },
+   {
+    "title": "Ingrid Bergman",
+    "description": "Swedish actress (1915–1982)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ingrid_Bergman_by_Whitey_Schafer_1940.jpg/330px-Ingrid_Bergman_by_Whitey_Schafer_1940.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The film was being directed by George Cukor with Ingrid Bergman in the lead role of Paula Alquist, a woman in Victorian London being psychologically tormented by her husband."
+   },
+   {
+    "title": "Humphrey Bogart",
+    "description": "American actor (1899–1957)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Humphrey_Bogart_by_Elmer_Fryer_%28cropped%29.jpg/330px-Humphrey_Bogart_by_Elmer_Fryer_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Bergman co-starred with Humphrey Bogart in the film; this remains her best-known role."
+   },
+   {
+    "title": "David Niven",
+    "description": "English actor, memoirist and novelist (1910–1983)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/David_Niven_bw_Allan_Warren.jpg/330px-David_Niven_bw_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "David Niven said that when he first asked Bogart about his scar, however, he said that it was caused by a childhood accident."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In the film, Ford plays an ICE/Homeland Security Investigations Special Agent, working alongside Ashley Judd and Ray Liotta."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In 2004 she received praise and a Golden Globe nomination for Best Actress, for her performance in De-Lovely, opposite Kevin Kline, who played Cole Porter."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "In 1983 he played the role in a film version of the musical, also with Ronstadt, Smith and Angela Lansbury, which had a limited theatrical release."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "The film was being directed by George Cukor with Ingrid Bergman in the lead role of Paula Alquist, a woman in Victorian London being psychologically tormented by her husband."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Bergman co-starred with Humphrey Bogart in the film; this remains her best-known role."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "David Niven said that when he first asked Bogart about his scar, however, he said that it was caused by a childhood accident."
+   }
+  ],
+  "solutions": 1
  }
 ]
