@@ -764,114 +764,6 @@
  {
   "steps": [
    {
-    "title": "Jane Fonda",
-    "description": "American actress and activist (born 1937)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Jane_Fonda_gaslit-65.jpg/330px-Jane_Fonda_gaslit-65.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Dolly Parton",
-    "description": "American singer-songwriter (1946–2026)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Young-Dolly-Parton_%28higher_quality_scan%29_%28cropped%29.jpg/330px-Young-Dolly-Parton_%28higher_quality_scan%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In 1980, Fonda starred in 9 to 5 with Lily Tomlin and Dolly Parton."
-   },
-   {
-    "title": "Elvis Presley",
-    "description": "American singer and actor (1935–1977)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/330px-Elvis_Presley_promoting_Jailhouse_Rock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Around the same time, Elvis Presley indicated that he wanted to record the song."
-   },
-   {
-    "title": "Chuck Berry",
-    "description": "American musician (1926–2017)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chuck_Berry_1957.jpg/330px-Chuck_Berry_1957.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
-   },
-   {
-    "title": "Keith Richards",
-    "description": "English guitarist and songwriter (born 1943)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RStonesHydePark030722_%2863_of_125%29_%28Keith_Richards%29.jpg/330px-RStonesHydePark030722_%2863_of_125%29_%28Keith_Richards%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Rock 'n' Roll, of a celebration concert for Berry's sixtieth birthday, organized by Keith Richards."
-   },
-   {
-    "title": "Cliff Richard",
-    "description": "British singer and actor (born 1940)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cliff_Richard_2021.jpg/330px-Cliff_Richard_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "As part of his efforts, he advised Richards to drop the s from his surname, believing that Keith Richard, \"looked more pop\", and that it would echo the name of the British singer Cliff Richard."
-   },
-   {
-    "title": "Elton John",
-    "description": "British musician and songwriter (born 1947)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/330px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Many big names in music such as Jimmy Page, Eric Clapton and Elton John were seen sporting I'm Nearly Famous badges, pleased that their boyhood idol was getting back into the heavier rock in which he had begun his career."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "In 1980, Fonda starred in 9 to 5 with Lily Tomlin and Dolly Parton."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "Around the same time, Elvis Presley indicated that he wanted to record the song."
-   },
-   {
-    "a": 1,
-    "b": 6,
-    "from": 1,
-    "via": "The album was released on November 17, 2023, and featured collaborations with Paul McCartney, Ringo Starr, Sting, Elton John, Stevie Nicks, Sheryl Crow, Steve Perry, Miley Cyrus and Lizzo, among others."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
-   },
-   {
-    "a": 2,
-    "b": 5,
-    "from": 5,
-    "via": "He has total sales of over 21.5 million singles in the United Kingdom and, as of 2026, is the third-top-selling artist in UK singles chart history, behind the Beatles and Elvis Presley."
-   },
-   {
-    "a": 2,
-    "b": 6,
-    "from": 6,
-    "via": "John has said he remembers being immediately hooked on rock and roll when his mother brought home records by Elvis Presley and Bill Haley & His Comets in 1956."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "Rock 'n' Roll, of a celebration concert for Berry's sixtieth birthday, organized by Keith Richards."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "As part of his efforts, he advised Richards to drop the s from his surname, believing that Keith Richard, \"looked more pop\", and that it would echo the name of the British singer Cliff Richard."
-   },
-   {
-    "a": 4,
-    "b": 6,
-    "from": 6,
-    "via": "When we talk of great rock duos like Jimmy Page and Robert Plant, John (Lennon) and Paul (McCartney), Mick (Jagger) and Keith (Richards), I like to think of Elton John and Bernie Taupin."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "Many big names in music such as Jimmy Page, Eric Clapton and Elton John were seen sporting I'm Nearly Famous badges, pleased that their boyhood idol was getting back into the heavier rock in which he had begun his career."
-   }
-  ],
-  "solutions": 1
- },
- {
-  "steps": [
-   {
     "title": "Jake Gyllenhaal",
     "description": "American actor (born 1980)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg/330px-Jake_Gyllenhaal_2019_by_Glenn_Francis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1424,96 +1316,6 @@
  {
   "steps": [
    {
-    "title": "Gwyneth Paltrow",
-    "description": "American actress and businesswoman (born 1972)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Gwyneth_Paltrow_-_Marty_Supreme.jpg/330px-Gwyneth_Paltrow_-_Marty_Supreme.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Jack Black",
-    "description": "American actor, comedian, and musician (born 1969)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg/330px-TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "She starred with Jack Black in the comedy Shallow Hal (2001), about a shallow man falling in love with an overweight woman."
-   },
-   {
-    "title": "Kate Winslet",
-    "description": "English actress (born 1975)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/KateWinslet_%28cropped%29.jpg/330px-KateWinslet_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "That same year, he starred as the romantic love interest to Kate Winslet in the Nancy Meyers romantic comedy The Holiday (2006)."
-   },
-   {
-    "title": "Claire Danes",
-    "description": "American actor (born 1979)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Claire_Danes_in_2015.jpg/330px-Claire_Danes_in_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Cameron was initially reluctant to cast her, preferring the likes of Claire Danes and Gwyneth Paltrow, but she pleaded with him, \"You don't understand!"
-   },
-   {
-    "title": "Dudley Moore",
-    "description": "English actor, comedian and musician (1935–2002)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Dudley_Moore_%28cropped%29.jpg/330px-Dudley_Moore_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In 1993 at age 13, Danes got her first big job working on the Dudley Moore TV sitcom pilot called Dudley, which was shot at Silvercup Studios in Astoria, Queens."
-   },
-   {
-    "title": "Chevy Chase",
-    "description": "American comedian, writer and actor (born 1943)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/ChevyChaseMar10.jpg/330px-ChevyChaseMar10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In the late 1970s Moore moved to Hollywood, where he had a supporting role in the hit film Foul Play (1978) with Goldie Hawn and Chevy Chase."
-   },
-   {
-    "title": "Lorne Michaels",
-    "description": "Canadian and American producer (born 1944)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Lorne_Michaels_2021_Kennedy_Center_Honors_%28cropped%29.jpg/330px-Lorne_Michaels_2021_Kennedy_Center_Honors_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "It was reported that SNL creator and show-runner Lorne Michaels had been shocked by Chase's behavior during his 1997 appearance as a host and had banned him as a result, reports which Michaels later disputed, calling the claims \"idiotic\"."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "She starred with Jack Black in the comedy Shallow Hal (2001), about a shallow man falling in love with an overweight woman."
-   },
-   {
-    "a": 0,
-    "b": 2,
-    "from": 0,
-    "via": "Later that year, Paltrow appeared in Steven Soderbergh's film Contagion, featuring an ensemble cast consisting of Marion Cotillard, Kate Winslet and her The Talented Mr. Ripley co-stars Matt Damon and Jude Law."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "That same year, he starred as the romantic love interest to Kate Winslet in the Nancy Meyers romantic comedy The Holiday (2006)."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "Cameron was initially reluctant to cast her, preferring the likes of Claire Danes and Gwyneth Paltrow, but she pleaded with him, \"You don't understand!"
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "In 1993 at age 13, Danes got her first big job working on the Dudley Moore TV sitcom pilot called Dudley, which was shot at Silvercup Studios in Astoria, Queens."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "In the late 1970s Moore moved to Hollywood, where he had a supporting role in the hit film Foul Play (1978) with Goldie Hawn and Chevy Chase."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "It was reported that SNL creator and show-runner Lorne Michaels had been shocked by Chase's behavior during his 1997 appearance as a host and had banned him as a result, reports which Michaels later disputed, calling the claims \"idiotic\"."
-   }
-  ],
-  "solutions": 1
- },
- {
-  "steps": [
-   {
     "title": "Jeff Goldblum",
     "description": "American actor and musician (born 1952)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Jeff_Goldblum_by_Gage_Skidmore_3.jpg/330px-Jeff_Goldblum_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1891,6 +1693,180 @@
     "b": 6,
     "from": 5,
     "via": "David Niven said that when he first asked Bogart about his scar, however, he said that it was caused by a childhood accident."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "David Carradine",
+    "description": "American actor (1936–2009)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/David_Carradine_1987_%28cropped%29.jpg/330px-David_Carradine_1987_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Bruce Lee",
+    "description": "Martial artist and actor (1940–1973)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg/330px-Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Along with Bruce Lee films, Kung Fu helped popularize the martial arts and Eastern philosophy in the west."
+   },
+   {
+    "title": "James Garner",
+    "description": "American actor (1928–2014)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/James_Garner_Bret_Maverick.JPG/330px-James_Garner_Bret_Maverick.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1969, Lee made a brief appearance in the Silliphant-penned film Marlowe, where he played a hoodlum hired to intimidate private detective Philip Marlowe, played by James Garner, who uses his martial arts abilities to commit acts of vandalization to intimidate Marlowe."
+   },
+   {
+    "title": "Clark Gable",
+    "description": "American actor (1901–1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Clark_Gable_Publicity_Photo%2C_1945.jpg/330px-Clark_Gable_Publicity_Photo%2C_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1963, exhibitors voted him the 16th most popular star in the US and it was thought he might be a successor to Clark Gable."
+   },
+   {
+    "title": "Hedy Lamarr",
+    "description": "Austrian-American actress and inventor (1914–2000)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg/330px-Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "For their final film, 1940's Boom Town, Tracy would play a larger role, with billing directly under Gable and above Claudette Colbert and Hedy Lamarr."
+   },
+   {
+    "title": "Bob Hope",
+    "description": "American entertainer (1903–2003)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bob_Hope_1969_Publicity_Photo.jpg/330px-Bob_Hope_1969_Publicity_Photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "More popular were two pictures she made at Paramount, a Western with Ray Milland, Copper Canyon (1950), and a Bob Hope spy spoof, My Favorite Spy (1951)."
+   },
+   {
+    "title": "Ann-Margret",
+    "description": "American actress (born 1941)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/18/Ann_Margret_1968.jpg/330px-Ann_Margret_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "However, during the highly controversial Vietnam War, Hope had trouble convincing some performers to join him on tour, but he was accompanied on at least one USO tour by Ann-Margret."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Along with Bruce Lee films, Kung Fu helped popularize the martial arts and Eastern philosophy in the west."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In 1969, Lee made a brief appearance in the Silliphant-penned film Marlowe, where he played a hoodlum hired to intimidate private detective Philip Marlowe, played by James Garner, who uses his martial arts abilities to commit acts of vandalization to intimidate Marlowe."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "In 1963, exhibitors voted him the 16th most popular star in the US and it was thought he might be a successor to Clark Gable."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "For their final film, 1940's Boom Town, Tracy would play a larger role, with billing directly under Gable and above Claudette Colbert and Hedy Lamarr."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "More popular were two pictures she made at Paramount, a Western with Ray Milland, Copper Canyon (1950), and a Bob Hope spy spoof, My Favorite Spy (1951)."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "However, during the highly controversial Vietnam War, Hope had trouble convincing some performers to join him on tour, but he was accompanied on at least one USO tour by Ann-Margret."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Robin Williams",
+    "description": "American actor and comedian (1951–2014)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Robin_Williams_1996_%28cropped%29_2.jpg/330px-Robin_Williams_1996_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Christopher Reeve",
+    "description": "American actor and activist (1952–2004)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/C_Reeve_in_Marriage_of_Figaro_Opening_night_1985.jpg/330px-C_Reeve_in_Marriage_of_Figaro_Opening_night_1985.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He was one of 20 students accepted into the freshman class, and Williams and Christopher Reeve were the only two accepted by John Houseman for the school's Advanced Program that year."
+   },
+   {
+    "title": "Eleanor Parker",
+    "description": "American actress (1922–2013)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/ELEANORParker.jpg/330px-ELEANORParker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In the summer, he toured in a production of Forty Carats with Eleanor Parker."
+   },
+   {
+    "title": "Clark Gable",
+    "description": "American actor (1901–1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Clark_Gable_Publicity_Photo%2C_1945.jpg/330px-Clark_Gable_Publicity_Photo%2C_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1956, she was billed above the title with Clark Gable for the comedy The King and Four Queens, also for United Artists."
+   },
+   {
+    "title": "Hedy Lamarr",
+    "description": "Austrian-American actress and inventor (1914–2000)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg/330px-Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "For their final film, 1940's Boom Town, Tracy would play a larger role, with billing directly under Gable and above Claudette Colbert and Hedy Lamarr."
+   },
+   {
+    "title": "Bob Hope",
+    "description": "American entertainer (1903–2003)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bob_Hope_1969_Publicity_Photo.jpg/330px-Bob_Hope_1969_Publicity_Photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "More popular were two pictures she made at Paramount, a Western with Ray Milland, Copper Canyon (1950), and a Bob Hope spy spoof, My Favorite Spy (1951)."
+   },
+   {
+    "title": "Bing Crosby",
+    "description": "American singer and actor (1903–1977)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bing_Crosby_Paramount_Pictures.jpg/330px-Bing_Crosby_Paramount_Pictures.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "As a film star, Hope was best known for such comedies as My Favorite Brunette and the highly successful \"Road\" movies in which he starred with Bing Crosby and Dorothy Lamour."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "He was one of 20 students accepted into the freshman class, and Williams and Christopher Reeve were the only two accepted by John Houseman for the school's Advanced Program that year."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In the summer, he toured in a production of Forty Carats with Eleanor Parker."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "In 1956, she was billed above the title with Clark Gable for the comedy The King and Four Queens, also for United Artists."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "For their final film, 1940's Boom Town, Tracy would play a larger role, with billing directly under Gable and above Claudette Colbert and Hedy Lamarr."
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "from": 6,
+    "via": "A survey in 2000 found that with 1.0779 billion movie tickets sold, Crosby was the third-most-popular actor of all time, behind Clark Gable (1.1683 billion) and John Wayne (1.114 billion)."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "More popular were two pictures she made at Paramount, a Western with Ray Milland, Copper Canyon (1950), and a Bob Hope spy spoof, My Favorite Spy (1951)."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "As a film star, Hope was best known for such comedies as My Favorite Brunette and the highly successful \"Road\" movies in which he starred with Bing Crosby and Dorothy Lamour."
    }
   ],
   "solutions": 1

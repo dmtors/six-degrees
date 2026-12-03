@@ -5013,5 +5013,205 @@
    }
   ],
   "solutions": 2
+ },
+ {
+  "date": "2027-01-01",
+  "steps": [
+   {
+    "title": "Jane Fonda",
+    "description": "American actress and activist (born 1937)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Jane_Fonda_gaslit-65.jpg/330px-Jane_Fonda_gaslit-65.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Dolly Parton",
+    "description": "American singer-songwriter (1946–2026)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Young-Dolly-Parton_%28higher_quality_scan%29_%28cropped%29.jpg/330px-Young-Dolly-Parton_%28higher_quality_scan%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1980, Fonda starred in 9 to 5 with Lily Tomlin and Dolly Parton."
+   },
+   {
+    "title": "Elvis Presley",
+    "description": "American singer and actor (1935–1977)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/330px-Elvis_Presley_promoting_Jailhouse_Rock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Around the same time, Elvis Presley indicated that he wanted to record the song."
+   },
+   {
+    "title": "Chuck Berry",
+    "description": "American musician (1926–2017)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chuck_Berry_1957.jpg/330px-Chuck_Berry_1957.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
+   },
+   {
+    "title": "Keith Richards",
+    "description": "English guitarist and songwriter (born 1943)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RStonesHydePark030722_%2863_of_125%29_%28Keith_Richards%29.jpg/330px-RStonesHydePark030722_%2863_of_125%29_%28Keith_Richards%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Rock 'n' Roll, of a celebration concert for Berry's sixtieth birthday, organized by Keith Richards."
+   },
+   {
+    "title": "Cliff Richard",
+    "description": "British singer and actor (born 1940)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cliff_Richard_2021.jpg/330px-Cliff_Richard_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "As part of his efforts, he advised Richards to drop the s from his surname, believing that Keith Richard, \"looked more pop\", and that it would echo the name of the British singer Cliff Richard."
+   },
+   {
+    "title": "Elton John",
+    "description": "British musician and songwriter (born 1947)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/330px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Many big names in music such as Jimmy Page, Eric Clapton and Elton John were seen sporting I'm Nearly Famous badges, pleased that their boyhood idol was getting back into the heavier rock in which he had begun his career."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In 1980, Fonda starred in 9 to 5 with Lily Tomlin and Dolly Parton."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Around the same time, Elvis Presley indicated that he wanted to record the song."
+   },
+   {
+    "a": 1,
+    "b": 6,
+    "from": 1,
+    "via": "The album was released on November 17, 2023, and featured collaborations with Paul McCartney, Ringo Starr, Sting, Elton John, Stevie Nicks, Sheryl Crow, Steve Perry, Miley Cyrus and Lizzo, among others."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
+   },
+   {
+    "a": 2,
+    "b": 5,
+    "from": 5,
+    "via": "He has total sales of over 21.5 million singles in the United Kingdom and, as of 2026, is the third-top-selling artist in UK singles chart history, behind the Beatles and Elvis Presley."
+   },
+   {
+    "a": 2,
+    "b": 6,
+    "from": 6,
+    "via": "John has said he remembers being immediately hooked on rock and roll when his mother brought home records by Elvis Presley and Bill Haley & His Comets in 1956."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Rock 'n' Roll, of a celebration concert for Berry's sixtieth birthday, organized by Keith Richards."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "As part of his efforts, he advised Richards to drop the s from his surname, believing that Keith Richard, \"looked more pop\", and that it would echo the name of the British singer Cliff Richard."
+   },
+   {
+    "a": 4,
+    "b": 6,
+    "from": 6,
+    "via": "When we talk of great rock duos like Jimmy Page and Robert Plant, John (Lennon) and Paul (McCartney), Mick (Jagger) and Keith (Richards), I like to think of Elton John and Bernie Taupin."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Many big names in music such as Jimmy Page, Eric Clapton and Elton John were seen sporting I'm Nearly Famous badges, pleased that their boyhood idol was getting back into the heavier rock in which he had begun his career."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "date": "2027-01-02",
+  "steps": [
+   {
+    "title": "Gwyneth Paltrow",
+    "description": "American actress and businesswoman (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Gwyneth_Paltrow_-_Marty_Supreme.jpg/330px-Gwyneth_Paltrow_-_Marty_Supreme.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Jack Black",
+    "description": "American actor, comedian, and musician (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg/330px-TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She starred with Jack Black in the comedy Shallow Hal (2001), about a shallow man falling in love with an overweight woman."
+   },
+   {
+    "title": "Kate Winslet",
+    "description": "English actress (born 1975)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/KateWinslet_%28cropped%29.jpg/330px-KateWinslet_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "That same year, he starred as the romantic love interest to Kate Winslet in the Nancy Meyers romantic comedy The Holiday (2006)."
+   },
+   {
+    "title": "Claire Danes",
+    "description": "American actor (born 1979)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Claire_Danes_in_2015.jpg/330px-Claire_Danes_in_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Cameron was initially reluctant to cast her, preferring the likes of Claire Danes and Gwyneth Paltrow, but she pleaded with him, \"You don't understand!"
+   },
+   {
+    "title": "Dudley Moore",
+    "description": "English actor, comedian and musician (1935–2002)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Dudley_Moore_%28cropped%29.jpg/330px-Dudley_Moore_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1993 at age 13, Danes got her first big job working on the Dudley Moore TV sitcom pilot called Dudley, which was shot at Silvercup Studios in Astoria, Queens."
+   },
+   {
+    "title": "Chevy Chase",
+    "description": "American comedian, writer and actor (born 1943)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/ChevyChaseMar10.jpg/330px-ChevyChaseMar10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In the late 1970s Moore moved to Hollywood, where he had a supporting role in the hit film Foul Play (1978) with Goldie Hawn and Chevy Chase."
+   },
+   {
+    "title": "Lorne Michaels",
+    "description": "Canadian and American producer (born 1944)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Lorne_Michaels_2021_Kennedy_Center_Honors_%28cropped%29.jpg/330px-Lorne_Michaels_2021_Kennedy_Center_Honors_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "It was reported that SNL creator and show-runner Lorne Michaels had been shocked by Chase's behavior during his 1997 appearance as a host and had banned him as a result, reports which Michaels later disputed, calling the claims \"idiotic\"."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "She starred with Jack Black in the comedy Shallow Hal (2001), about a shallow man falling in love with an overweight woman."
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "from": 0,
+    "via": "Later that year, Paltrow appeared in Steven Soderbergh's film Contagion, featuring an ensemble cast consisting of Marion Cotillard, Kate Winslet and her The Talented Mr. Ripley co-stars Matt Damon and Jude Law."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "That same year, he starred as the romantic love interest to Kate Winslet in the Nancy Meyers romantic comedy The Holiday (2006)."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Cameron was initially reluctant to cast her, preferring the likes of Claire Danes and Gwyneth Paltrow, but she pleaded with him, \"You don't understand!"
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "In 1993 at age 13, Danes got her first big job working on the Dudley Moore TV sitcom pilot called Dudley, which was shot at Silvercup Studios in Astoria, Queens."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In the late 1970s Moore moved to Hollywood, where he had a supporting role in the hit film Foul Play (1978) with Goldie Hawn and Chevy Chase."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "It was reported that SNL creator and show-runner Lorne Michaels had been shocked by Chase's behavior during his 1997 appearance as a host and had banned him as a result, reports which Michaels later disputed, calling the claims \"idiotic\"."
+   }
+  ],
+  "solutions": 1
  }
 ]
