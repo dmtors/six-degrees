@@ -938,114 +938,6 @@
  {
   "steps": [
    {
-    "title": "Joe Pesci",
-    "description": "American actor (born 1943)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/JoePesci-2009.jpg/330px-JoePesci-2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Al Pacino",
-    "description": "American actor (born 1940)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg/330px-Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In 2017, Pesci was cast alongside Robert De Niro and Al Pacino in The Irishman, a crime film directed by Martin Scorsese."
-   },
-   {
-    "title": "Jack Nicholson",
-    "description": "American actor and filmmaker (born 1937)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Jack_Nicholson_2002.jpg/330px-Jack_Nicholson_2002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Although Jack Nicholson, Robert Redford, Warren Beatty, and the little-known Robert De Niro tried out for the part, Coppola selected Pacino, to the dismay of studio executives who wanted someone better known."
-   },
-   {
-    "title": "Faye Dunaway",
-    "description": "American actress (born 1941)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Faye_Dunaway_2024.jpg/330px-Faye_Dunaway_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "The film co-starred Faye Dunaway and John Huston, and included a cameo role with Polanski."
-   },
-   {
-    "title": "David Niven",
-    "description": "English actor, memoirist and novelist (1910–1983)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/David_Niven_bw_Allan_Warren.jpg/330px-David_Niven_bw_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Also in 1969, The Extraordinary Seaman, a comedy adventure directed by John Frankenheimer and also starring David Niven that she shot right after Bonnie and Clyde, was released to poor reviews and proved to be a commercial failure."
-   },
-   {
-    "title": "Errol Flynn",
-    "description": "Australian and American actor (1909–1959)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Errol_Flynn_1936.jpg/330px-Errol_Flynn_1936.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "(1936), before landing a significant role as a soldier in The Charge of the Light Brigade (1936) at Warner Brothers, an Imperial adventure film starring his housemate at the time, Errol Flynn."
-   },
-   {
-    "title": "Bette Davis",
-    "description": "American actress (1908–1989)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/BetteDavis1935.jpg/330px-BetteDavis1935.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Flynn played alcoholic sports reporter Frank Medlin, who sweeps Louise Elliott (Bette Davis) off her feet on a visit to Silver Bow, Montana."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "In 2017, Pesci was cast alongside Robert De Niro and Al Pacino in The Irishman, a crime film directed by Martin Scorsese."
-   },
-   {
-    "a": 0,
-    "b": 2,
-    "from": 2,
-    "via": "Nicholson is also friends with fellow New Jerseyans Danny DeVito and Joe Pesci."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "Although Jack Nicholson, Robert Redford, Warren Beatty, and the little-known Robert De Niro tried out for the part, Coppola selected Pacino, to the dismay of studio executives who wanted someone better known."
-   },
-   {
-    "a": 1,
-    "b": 3,
-    "from": 3,
-    "via": "In 2009, Dunaway began shooting a film version of the McNally play Master Class as Maria Callas, also starring Al Pacino (as Aristotle Onassis), Val Kilmer, Alan Cumming, her son Liam Dunaway O'Neill, and lyric soprano Danielle de Niese (the latter two as opera students)."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "The film co-starred Faye Dunaway and John Huston, and included a cameo role with Polanski."
-   },
-   {
-    "a": 2,
-    "b": 6,
-    "from": 6,
-    "via": "Since then, only three people have surpassed this figure—Meryl Streep (with 21 nominations and three wins), Katharine Hepburn (12 nominations and 4 wins), and Jack Nicholson (12 nominations and 3 wins)—while Laurence Olivier matched her (10 nominations and 1 win)."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "Also in 1969, The Extraordinary Seaman, a comedy adventure directed by John Frankenheimer and also starring David Niven that she shot right after Bonnie and Clyde, was released to poor reviews and proved to be a commercial failure."
-   },
-   {
-    "a": 3,
-    "b": 6,
-    "from": 3,
-    "via": "Also in 1976, Dunaway appeared as the lead in the made-for-television movie, The Disappearance of Aimee, in which she co-starred with Bette Davis."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "(1936), before landing a significant role as a soldier in The Charge of the Light Brigade (1936) at Warner Brothers, an Imperial adventure film starring his housemate at the time, Errol Flynn."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "Flynn played alcoholic sports reporter Frank Medlin, who sweeps Louise Elliott (Bette Davis) off her feet on a visit to Silver Bow, Montana."
-   }
-  ],
-  "solutions": 2
- },
- {
-  "steps": [
-   {
     "title": "Jean-Claude Van Damme",
     "description": "Belgian actor and martial artist (born 1960)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Jean-Claude_Van_Damme_at_Brussels_Comic_Con_2023_DSC19480_Kiri_DxO.jpg/330px-Jean-Claude_Van_Damme_at_Brussels_Comic_Con_2023_DSC19480_Kiri_DxO.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1867,6 +1759,90 @@
     "b": 6,
     "from": 5,
     "via": "As a film star, Hope was best known for such comedies as My Favorite Brunette and the highly successful \"Road\" movies in which he starred with Bing Crosby and Dorothy Lamour."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Tim Robbins",
+    "description": "American actor (born 1958)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg/330px-Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Demi Moore",
+    "description": "American actress (born 1962)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Demi_Moore_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg/330px-Demi_Moore_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He had a small role in the film No Small Affair (1984), starring Demi Moore."
+   },
+   {
+    "title": "Cameron Diaz",
+    "description": "American actress (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg/330px-Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Moore returned to the screen, playing a villain, in Charlie's Angels: Full Throttle (2003), opposite Cameron Diaz, Drew Barrymore, and Lucy Liu."
+   },
+   {
+    "title": "Justin Timberlake",
+    "description": "American singer, songwriter, and actor (born 1981)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Justin_Timberlake_by_Gage_Skidmore.jpg/330px-Justin_Timberlake_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The photos claimed to show Diaz cheating on her boyfriend at the time, Justin Timberlake, with the married MTV producer of her show Trippin', Shane Nickerson."
+   },
+   {
+    "title": "Adele",
+    "description": "English singer-songwriter (born 1988)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Adele_2016.jpg/330px-Adele_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "They held this record until 2015, when Adele surpassed the record with her third album, 25."
+   },
+   {
+    "title": "Bill Hader",
+    "description": "American actor and comedian (born 1978)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Bill_Hader_%2829419489470%29_%28cropped%29.jpg/330px-Bill_Hader_%2829419489470%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Former SNL cast member Bill Hader later stated, \"I remember us sitting at the rewrite table on [floor] 9, and Adele — not a lot of us had heard of her — she started singing."
+   },
+   {
+    "title": "Fred Armisen",
+    "description": "American comedian and actor (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Fred_Armisen_at_Rock_Center.jpg/330px-Fred_Armisen_at_Rock_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He lent his voice to his first video game role in Grand Theft Auto IV, which also featured his SNL castmates Jason Sudeikis and Fred Armisen."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "He had a small role in the film No Small Affair (1984), starring Demi Moore."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Moore returned to the screen, playing a villain, in Charlie's Angels: Full Throttle (2003), opposite Cameron Diaz, Drew Barrymore, and Lucy Liu."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "The photos claimed to show Diaz cheating on her boyfriend at the time, Justin Timberlake, with the married MTV producer of her show Trippin', Shane Nickerson."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "They held this record until 2015, when Adele surpassed the record with her third album, 25."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Former SNL cast member Bill Hader later stated, \"I remember us sitting at the rewrite table on [floor] 9, and Adele — not a lot of us had heard of her — she started singing."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "He lent his voice to his first video game role in Grand Theft Auto IV, which also featured his SNL castmates Jason Sudeikis and Fred Armisen."
    }
   ],
   "solutions": 1
