@@ -5322,5 +5322,90 @@
    }
   ],
   "solutions": 2
+ },
+ {
+  "date": "2027-01-04",
+  "steps": [
+   {
+    "title": "Elizabeth Hurley",
+    "description": "English actress and model (born 1965)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Elizabeth_Hurley_ESB.jpg/330px-Elizabeth_Hurley_ESB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Billy Ray Cyrus",
+    "description": "American country singer and actor (born 1961)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Billy_Ray_Cyrus_2019.jpg/330px-Billy_Ray_Cyrus_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In April 2025, Hurley announced on social media that she was dating American musician Billy Ray Cyrus."
+   },
+   {
+    "title": "Billy Idol",
+    "description": "English singer (born 1955)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Billy_Idol_Lucca_2023.jpg/330px-Billy_Idol_Lucca_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Also in 2006, Billy Ray appeared with metal-rock group Metal Skool (now Steel Panther), and performed several songs including \"Rebel Yell\" by Billy Idol, and the song \"I Want My Mullet Back\", which appears on Wanna Be Your Joe."
+   },
+   {
+    "title": "Adam Sandler",
+    "description": "American comedian and actor (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg/330px-Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Idol played Lee Turner in the 1996 film Mad Dog Time, he also made a cameo appearance as himself in the 1998 film The Wedding Singer with Adam Sandler, in which Idol played a pivotal role in the plot."
+   },
+   {
+    "title": "Keri Russell",
+    "description": "American actress (born 1976)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Keri_Russell_%2813948636905%29_%28cropped%29.jpg/330px-Keri_Russell_%2813948636905%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "That same year, Sandler starred along with Keri Russell and English comedian Russell Brand in Adam Shankman's children's fantasy film Bedtime Stories (2008), as a stressed hotel maintenance worker whose bedtime stories he reads to his niece and nephew begin to come true."
+   },
+   {
+    "title": "Matthew Rhys",
+    "description": "Welsh actor (born 1974)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/MatthewRhys-byPhilipRomano.jpg/330px-MatthewRhys-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She appeared opposite Matthew Rhys, who portrays her character's husband and spy partner."
+   },
+   {
+    "title": "Fred Rogers",
+    "description": "American TV personality (1928–2003)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Fred-Rogers_1988_%28full%29_%28cropped%29.jpg/330px-Fred-Rogers_1988_%28full%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Rhys's character was based on the journalist Tom Junod, who skeptically profiled Fred Rogers for Esquire in the 1990s."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In April 2025, Hurley announced on social media that she was dating American musician Billy Ray Cyrus."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Also in 2006, Billy Ray appeared with metal-rock group Metal Skool (now Steel Panther), and performed several songs including \"Rebel Yell\" by Billy Idol, and the song \"I Want My Mullet Back\", which appears on Wanna Be Your Joe."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Idol played Lee Turner in the 1996 film Mad Dog Time, he also made a cameo appearance as himself in the 1998 film The Wedding Singer with Adam Sandler, in which Idol played a pivotal role in the plot."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "That same year, Sandler starred along with Keri Russell and English comedian Russell Brand in Adam Shankman's children's fantasy film Bedtime Stories (2008), as a stressed hotel maintenance worker whose bedtime stories he reads to his niece and nephew begin to come true."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "She appeared opposite Matthew Rhys, who portrays her character's husband and spy partner."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Rhys's character was based on the journalist Tom Junod, who skeptically profiled Fred Rogers for Esquire in the 1990s."
+   }
+  ],
+  "solutions": 1
  }
 ]
