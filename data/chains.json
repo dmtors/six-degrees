@@ -5407,5 +5407,102 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-05",
+  "steps": [
+   {
+    "title": "John Belushi",
+    "description": "American comedian and actor (1949–1982)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/John_Belushi_at_the_32nd_Annual_Radio_and_Television_Correspondents_Association_Dinner_-_NARA_-_30805929.jpg/330px-John_Belushi_at_the_32nd_Annual_Radio_and_Television_Correspondents_Association_Dinner_-_NARA_-_30805929.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Christopher Guest",
+    "description": "American and British director and actor (born 1948)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Christopher_Guest_2016.jpg/330px-Christopher_Guest_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1972, Belushi was offered a role, together with Chevy Chase and Christopher Guest, in National Lampoon Lemmings, a parody of Woodstock, which played off-Broadway in 1972."
+   },
+   {
+    "title": "Eugene Levy",
+    "description": "Canadian actor and comedian (born 1946)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Eugene_Levy_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Eugene_Levy_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Together, Guest, his frequent writing partner Eugene Levy, and a small band of actors have formed a loose repertory group, which appears in several films."
+   },
+   {
+    "title": "Dan Levy (Canadian actor)",
+    "description": "Canadian actor and filmmaker (born 1983)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Dan_Levy_at_the_2025_Toronto_International_Film_Festival_02_%28cropped_2%29.jpg/330px-Dan_Levy_at_the_2025_Toronto_International_Film_Festival_02_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Levy, along with his son Dan Levy, was co-creator of the CBC/Pop TV sitcom Schitt's Creek which ran from 2015-2020."
+   },
+   {
+    "title": "Catherine O'Hara",
+    "description": "Canadian and American actress (1954–2026)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/16/CATHERINE_OHARA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "Levy starred in the series alongside his father, sister Sarah Levy, Catherine O'Hara, Annie Murphy, and Chris Elliott."
+   },
+   {
+    "title": "Christina Ricci",
+    "description": "American actress (born 1980)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Christina_Ricci_at_Los_Angeles_Comic_Con_2024-2.jpg/330px-Christina_Ricci_at_Los_Angeles_Comic_Con_2024-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2004, she appeared with Jim Carrey in the black comedy film Lemony Snicket's A Series of Unfortunate Events, and in 2006, she starred with Christina Ricci in the fantasy film Penelope."
+   },
+   {
+    "title": "Anjelica Huston",
+    "description": "American actress (born 1951)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Anjelica_Huston_at_Los_Angeles_Comic_Con_2024.jpg/330px-Anjelica_Huston_at_Los_Angeles_Comic_Con_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Ricci then played a supporting role in Bastard Out of Carolina (1996), the directorial debut of Anjelica Huston, whom she previously worked with on the Addams Family movies."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In 1972, Belushi was offered a role, together with Chevy Chase and Christopher Guest, in National Lampoon Lemmings, a parody of Woodstock, which played off-Broadway in 1972."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Together, Guest, his frequent writing partner Eugene Levy, and a small band of actors have formed a loose repertory group, which appears in several films."
+   },
+   {
+    "a": 1,
+    "b": 4,
+    "from": 1,
+    "via": "These include Catherine O'Hara, Michael McKean, Parker Posey, Bob Balaban, Jane Lynch, John Michael Higgins, Harry Shearer, Jennifer Coolidge, Ed Begley Jr., Jim Piddock and Fred Willard."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Levy, along with his son Dan Levy, was co-creator of the CBC/Pop TV sitcom Schitt's Creek which ran from 2015-2020."
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "from": 2,
+    "via": "This makes him one of only four two-time honourees, alongside fellow SCTV alumni John Candy, Martin Short, and Catherine O'Hara."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Levy starred in the series alongside his father, sister Sarah Levy, Catherine O'Hara, Annie Murphy, and Chris Elliott."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 2004, she appeared with Jim Carrey in the black comedy film Lemony Snicket's A Series of Unfortunate Events, and in 2006, she starred with Christina Ricci in the fantasy film Penelope."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Ricci then played a supporting role in Bastard Out of Carolina (1996), the directorial debut of Anjelica Huston, whom she previously worked with on the Addams Family movies."
+   }
+  ],
+  "solutions": 1
  }
 ]
