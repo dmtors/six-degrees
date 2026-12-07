@@ -854,90 +854,6 @@
  {
   "steps": [
    {
-    "title": "Sissy Spacek",
-    "description": "American actress and singer (born 1949)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sissy_Spacek_by_David_Shankbone_%28cropped%29.jpg/330px-Sissy_Spacek_by_David_Shankbone_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "David Lynch",
-    "description": "American filmmaker (1946–2025)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/David_Lynch_%281990%29.jpg/330px-David_Lynch_%281990%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "She's got a wider range than any young actress I know.\" Spacek helped finance Eraserhead (1977), David Lynch's directorial debut, and is thanked in the film's credits."
-   },
-   {
-    "title": "Anthony Hopkins",
-    "description": "Welsh actor (born 1937)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg/330px-Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "The film stars John Hurt as John Merrick (the name changed from Joseph) and Anthony Hopkins as Treves."
-   },
-   {
-    "title": "Emma Thompson",
-    "description": "English actress and screenwriter (born 1959)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg/330px-Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Hopkins acted alongside Emma Thompson and Helena Bonham Carter where he played the cold businessman Henry Wilcox."
-   },
-   {
-    "title": "Jeff Goldblum",
-    "description": "American actor and musician (born 1952)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Jeff_Goldblum_by_Gage_Skidmore_3.jpg/330px-Jeff_Goldblum_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "It starred Jeff Goldblum as a West End actor, and Thompson played the nurse with whom he falls in love."
-   },
-   {
-    "title": "Charles Bronson",
-    "description": "American actor (1921–2003)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Charles_Bronson_-_1966.JPG/330px-Charles_Bronson_-_1966.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Goldblum made his film debut as a home-invading thug in the 1974 Charles Bronson film Death Wish."
-   },
-   {
-    "title": "Elizabeth Montgomery",
-    "description": "American actress (1933–1995)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Elizabeth_Montgomery_1967.jpg/330px-Elizabeth_Montgomery_1967.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "On television in 1961, Bronson played a boxer in an episode of One Step Beyond titled \"The Last Round\", aired January 10, and he starred alongside Elizabeth Montgomery in a Twilight Zone episode named \"Two\"."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "She's got a wider range than any young actress I know.\" Spacek helped finance Eraserhead (1977), David Lynch's directorial debut, and is thanked in the film's credits."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "The film stars John Hurt as John Merrick (the name changed from Joseph) and Anthony Hopkins as Treves."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "Hopkins acted alongside Emma Thompson and Helena Bonham Carter where he played the cold businessman Henry Wilcox."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "It starred Jeff Goldblum as a West End actor, and Thompson played the nurse with whom he falls in love."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "Goldblum made his film debut as a home-invading thug in the 1974 Charles Bronson film Death Wish."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "On television in 1961, Bronson played a boxer in an episode of One Step Beyond titled \"The Last Round\", aired January 10, and he starred alongside Elizabeth Montgomery in a Twilight Zone episode named \"Two\"."
-   }
-  ],
-  "solutions": 1
- },
- {
-  "steps": [
-   {
     "title": "Jean-Claude Van Damme",
     "description": "Belgian actor and martial artist (born 1960)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Jean-Claude_Van_Damme_at_Brussels_Comic_Con_2023_DSC19480_Kiri_DxO.jpg/330px-Jean-Claude_Van_Damme_at_Brussels_Comic_Con_2023_DSC19480_Kiri_DxO.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1855,6 +1771,108 @@
     "b": 6,
     "from": 5,
     "via": "Both Denise Richards and Jeanne Tripplehorn appeared as extras in various episodes."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Catherine O'Hara",
+    "description": "Canadian and American actress (1954–2026)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/16/CATHERINE_OHARA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Christina Ricci",
+    "description": "American actress (born 1980)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Christina_Ricci_at_Los_Angeles_Comic_Con_2024-2.jpg/330px-Christina_Ricci_at_Los_Angeles_Comic_Con_2024-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2004, she appeared with Jim Carrey in the black comedy film Lemony Snicket's A Series of Unfortunate Events, and in 2006, she starred with Christina Ricci in the fantasy film Penelope."
+   },
+   {
+    "title": "Britney Spears",
+    "description": "American singer (born 1981)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Britney_Spears_2013_%28Straighten_Crop%29.jpg/330px-Britney_Spears_2013_%28Straighten_Crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She appeared as the guest host of Saturday Night Live in December that same year, performing parodies of Britney Spears and the Olsen twins."
+   },
+   {
+    "title": "Cher",
+    "description": "American singer and actress (born 1946)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cher_in_2019_cropped.jpg/330px-Cher_in_2019_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The tour grossed $53.3 million, becoming the second highest-grossing tour of 2002 by a female artist, behind Cher's Farewell Tour."
+   },
+   {
+    "title": "Eric Clapton",
+    "description": "English musician (born 1945)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/ClaptonGingerEventim170220-38_%28cropped%29.jpg/330px-ClaptonGingerEventim170220-38_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Cher later said she \"loved\" the electric guitar-driven style of Led Zeppelin and Eric Clapton and wanted to adapt, but Sonny refused."
+   },
+   {
+    "title": "Frank Zappa",
+    "description": "American musician (1940–1993)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Zappa_16011977_01_300.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "Clapton's voice can be heard on Frank Zappa's album We're Only in It for the Money, on the tracks \"Are You Hung Up?\" and \"Nasal Retentive Calliope Music\"."
+   },
+   {
+    "title": "Bob Dylan",
+    "description": "American singer-songwriter (born 1941)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29.jpg/330px-DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Wilson had earned acclaim as the producer for Bob Dylan and Simon & Garfunkel, and was one of the few African-Americans working as a major label pop music producer at this time."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In 2004, she appeared with Jim Carrey in the black comedy film Lemony Snicket's A Series of Unfortunate Events, and in 2006, she starred with Christina Ricci in the fantasy film Penelope."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "She appeared as the guest host of Saturday Night Live in December that same year, performing parodies of Britney Spears and the Olsen twins."
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "from": 3,
+    "via": "In Mermaids (1990), Cher's first film in three years, she drew inspiration from her mother to portray a woman who moves her daughters (Winona Ryder, Christina Ricci) from town to town after failed relationships."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "The tour grossed $53.3 million, becoming the second highest-grossing tour of 2002 by a female artist, behind Cher's Farewell Tour."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Cher later said she \"loved\" the electric guitar-driven style of Led Zeppelin and Eric Clapton and wanted to adapt, but Sonny refused."
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "from": 3,
+    "via": "In summer 1965, she released a cover of Bob Dylan's \"All I Really Want to Do\", now credited as \"Chér\"."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Clapton's voice can be heard on Frank Zappa's album We're Only in It for the Money, on the tracks \"Are You Hung Up?\" and \"Nasal Retentive Calliope Music\"."
+   },
+   {
+    "a": 4,
+    "b": 6,
+    "from": 4,
+    "via": "Highlights of the period include No Reason to Cry (a collaboration with Bob Dylan and The Band); Slowhand, which contained \"Wonderful Tonight\" and a second J. J. Cale cover, \"Cocaine\"."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Wilson had earned acclaim as the producer for Bob Dylan and Simon & Garfunkel, and was one of the few African-Americans working as a major label pop music producer at this time."
    }
   ],
   "solutions": 1

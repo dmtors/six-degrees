@@ -5504,5 +5504,90 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-06",
+  "steps": [
+   {
+    "title": "Sissy Spacek",
+    "description": "American actress and singer (born 1949)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sissy_Spacek_by_David_Shankbone_%28cropped%29.jpg/330px-Sissy_Spacek_by_David_Shankbone_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "David Lynch",
+    "description": "American filmmaker (1946–2025)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/David_Lynch_%281990%29.jpg/330px-David_Lynch_%281990%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She's got a wider range than any young actress I know.\" Spacek helped finance Eraserhead (1977), David Lynch's directorial debut, and is thanked in the film's credits."
+   },
+   {
+    "title": "Anthony Hopkins",
+    "description": "Welsh actor (born 1937)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg/330px-Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The film stars John Hurt as John Merrick (the name changed from Joseph) and Anthony Hopkins as Treves."
+   },
+   {
+    "title": "Emma Thompson",
+    "description": "English actress and screenwriter (born 1959)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg/330px-Emma_Thompson_at_the_78th_Locarno_Film_Festival_photocall_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hopkins acted alongside Emma Thompson and Helena Bonham Carter where he played the cold businessman Henry Wilcox."
+   },
+   {
+    "title": "Jeff Goldblum",
+    "description": "American actor and musician (born 1952)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Jeff_Goldblum_by_Gage_Skidmore_3.jpg/330px-Jeff_Goldblum_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "It starred Jeff Goldblum as a West End actor, and Thompson played the nurse with whom he falls in love."
+   },
+   {
+    "title": "Charles Bronson",
+    "description": "American actor (1921–2003)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Charles_Bronson_-_1966.JPG/330px-Charles_Bronson_-_1966.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Goldblum made his film debut as a home-invading thug in the 1974 Charles Bronson film Death Wish."
+   },
+   {
+    "title": "Elizabeth Montgomery",
+    "description": "American actress (1933–1995)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Elizabeth_Montgomery_1967.jpg/330px-Elizabeth_Montgomery_1967.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "On television in 1961, Bronson played a boxer in an episode of One Step Beyond titled \"The Last Round\", aired January 10, and he starred alongside Elizabeth Montgomery in a Twilight Zone episode named \"Two\"."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "She's got a wider range than any young actress I know.\" Spacek helped finance Eraserhead (1977), David Lynch's directorial debut, and is thanked in the film's credits."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "The film stars John Hurt as John Merrick (the name changed from Joseph) and Anthony Hopkins as Treves."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Hopkins acted alongside Emma Thompson and Helena Bonham Carter where he played the cold businessman Henry Wilcox."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "It starred Jeff Goldblum as a West End actor, and Thompson played the nurse with whom he falls in love."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Goldblum made his film debut as a home-invading thug in the 1974 Charles Bronson film Death Wish."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "On television in 1961, Bronson played a boxer in an episode of One Step Beyond titled \"The Last Round\", aired January 10, and he starred alongside Elizabeth Montgomery in a Twilight Zone episode named \"Two\"."
+   }
+  ],
+  "solutions": 1
  }
 ]
