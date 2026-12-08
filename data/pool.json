@@ -1412,96 +1412,6 @@
  {
   "steps": [
    {
-    "title": "Robin Williams",
-    "description": "American actor and comedian (1951–2014)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Robin_Williams_1996_%28cropped%29_2.jpg/330px-Robin_Williams_1996_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Christopher Reeve",
-    "description": "American actor and activist (1952–2004)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/C_Reeve_in_Marriage_of_Figaro_Opening_night_1985.jpg/330px-C_Reeve_in_Marriage_of_Figaro_Opening_night_1985.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "He was one of 20 students accepted into the freshman class, and Williams and Christopher Reeve were the only two accepted by John Houseman for the school's Advanced Program that year."
-   },
-   {
-    "title": "Eleanor Parker",
-    "description": "American actress (1922–2013)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/ELEANORParker.jpg/330px-ELEANORParker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In the summer, he toured in a production of Forty Carats with Eleanor Parker."
-   },
-   {
-    "title": "Clark Gable",
-    "description": "American actor (1901–1960)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Clark_Gable_Publicity_Photo%2C_1945.jpg/330px-Clark_Gable_Publicity_Photo%2C_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In 1956, she was billed above the title with Clark Gable for the comedy The King and Four Queens, also for United Artists."
-   },
-   {
-    "title": "Hedy Lamarr",
-    "description": "Austrian-American actress and inventor (1914–2000)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg/330px-Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "For their final film, 1940's Boom Town, Tracy would play a larger role, with billing directly under Gable and above Claudette Colbert and Hedy Lamarr."
-   },
-   {
-    "title": "Bob Hope",
-    "description": "American entertainer (1903–2003)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bob_Hope_1969_Publicity_Photo.jpg/330px-Bob_Hope_1969_Publicity_Photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "More popular were two pictures she made at Paramount, a Western with Ray Milland, Copper Canyon (1950), and a Bob Hope spy spoof, My Favorite Spy (1951)."
-   },
-   {
-    "title": "Bing Crosby",
-    "description": "American singer and actor (1903–1977)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bing_Crosby_Paramount_Pictures.jpg/330px-Bing_Crosby_Paramount_Pictures.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "As a film star, Hope was best known for such comedies as My Favorite Brunette and the highly successful \"Road\" movies in which he starred with Bing Crosby and Dorothy Lamour."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "He was one of 20 students accepted into the freshman class, and Williams and Christopher Reeve were the only two accepted by John Houseman for the school's Advanced Program that year."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "In the summer, he toured in a production of Forty Carats with Eleanor Parker."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "In 1956, she was billed above the title with Clark Gable for the comedy The King and Four Queens, also for United Artists."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "For their final film, 1940's Boom Town, Tracy would play a larger role, with billing directly under Gable and above Claudette Colbert and Hedy Lamarr."
-   },
-   {
-    "a": 3,
-    "b": 6,
-    "from": 6,
-    "via": "A survey in 2000 found that with 1.0779 billion movie tickets sold, Crosby was the third-most-popular actor of all time, behind Clark Gable (1.1683 billion) and John Wayne (1.114 billion)."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "More popular were two pictures she made at Paramount, a Western with Ray Milland, Copper Canyon (1950), and a Bob Hope spy spoof, My Favorite Spy (1951)."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "As a film star, Hope was best known for such comedies as My Favorite Brunette and the highly successful \"Road\" movies in which he starred with Bing Crosby and Dorothy Lamour."
-   }
-  ],
-  "solutions": 1
- },
- {
-  "steps": [
-   {
     "title": "Tim Robbins",
     "description": "American actor (born 1958)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg/330px-Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1873,6 +1783,96 @@
     "b": 6,
     "from": 5,
     "via": "Wilson had earned acclaim as the producer for Bob Dylan and Simon & Garfunkel, and was one of the few African-Americans working as a major label pop music producer at this time."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Bob Hope",
+    "description": "American entertainer (1903–2003)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bob_Hope_1969_Publicity_Photo.jpg/330px-Bob_Hope_1969_Publicity_Photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Joan Collins",
+    "description": "English actress and writer (born 1933)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Joan_Collins_at_the_2026_Cannes_Film_Festival.jpg/330px-Joan_Collins_at_the_2026_Cannes_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "After an 11-year hiatus from the \"Road\" genre, he and Crosby reteamed for The Road to Hong Kong (1962), starring the 28-year-old Joan Collins in place of Lamour, whom Crosby thought was too old for the part."
+   },
+   {
+    "title": "Jayne Mansfield",
+    "description": "American actress, Playmate, and singer (1933–1967)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Jayne_Mansfield_%28Kiss_Them_For_Me%29_-_Color.jpg/330px-Jayne_Mansfield_%28Kiss_Them_For_Me%29_-_Color.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1957, she was top-billed over Jayne Mansfield in the film version of John Steinbeck's The Wayward Bus, which despite disappointing reviews was nominated for the Golden Berlin Bear Award at the 7th Berlin International Film Festival."
+   },
+   {
+    "title": "Shirley Temple",
+    "description": "American actress and diplomat (1928–2014)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Shirleytemple.jpg/330px-Shirleytemple.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "As a child, Palmer wanted to be a Hollywood star like Shirley Temple."
+   },
+   {
+    "title": "Mickey Rooney",
+    "description": "American actor (1920–2014)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Mickey_Rooney_still.jpg/330px-Mickey_Rooney_still.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The next idea was teaming Temple with Mickey Rooney and Judy Garland for the musical Babes on Broadway."
+   },
+   {
+    "title": "Dean Martin",
+    "description": "American singer and actor (1917–1995)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dean_Martin_1958.jpg/330px-Dean_Martin_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1958, Rooney joined Dean Martin and Frank Sinatra in hosting an episode of NBC's short-lived Club Oasis comedy and variety show."
+   },
+   {
+    "title": "George Clooney",
+    "description": "American actor and filmmaker (born 1961)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/George_Clooney_Jay_Kelly-19_%28cropped%29.jpg/330px-George_Clooney_Jay_Kelly-19_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Posthumously, the Rat Pack has experienced a popular revival, inspiring the George Clooney/Brad Pitt Ocean's Trilogy."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "After an 11-year hiatus from the \"Road\" genre, he and Crosby reteamed for The Road to Hong Kong (1962), starring the 28-year-old Joan Collins in place of Lamour, whom Crosby thought was too old for the part."
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "from": 2,
+    "via": "In 1957, she toured United States Pacific Command areas in Hawaii, Okinawa, Guam, Tokyo, and Korea with Bob Hope for the USO for 13 days, appearing as a comedian; in 1961, she toured Newfoundland, Labrador, and Baffin Island for a Christmas special."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In 1957, she was top-billed over Jayne Mansfield in the film version of John Steinbeck's The Wayward Bus, which despite disappointing reviews was nominated for the Golden Berlin Bear Award at the 7th Berlin International Film Festival."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "As a child, Palmer wanted to be a Hollywood star like Shirley Temple."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "The next idea was teaming Temple with Mickey Rooney and Judy Garland for the musical Babes on Broadway."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 1958, Rooney joined Dean Martin and Frank Sinatra in hosting an episode of NBC's short-lived Club Oasis comedy and variety show."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Posthumously, the Rat Pack has experienced a popular revival, inspiring the George Clooney/Brad Pitt Ocean's Trilogy."
    }
   ],
   "solutions": 1

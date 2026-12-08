@@ -5589,5 +5589,96 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-07",
+  "steps": [
+   {
+    "title": "Robin Williams",
+    "description": "American actor and comedian (1951–2014)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Robin_Williams_1996_%28cropped%29_2.jpg/330px-Robin_Williams_1996_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Christopher Reeve",
+    "description": "American actor and activist (1952–2004)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/C_Reeve_in_Marriage_of_Figaro_Opening_night_1985.jpg/330px-C_Reeve_in_Marriage_of_Figaro_Opening_night_1985.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He was one of 20 students accepted into the freshman class, and Williams and Christopher Reeve were the only two accepted by John Houseman for the school's Advanced Program that year."
+   },
+   {
+    "title": "Eleanor Parker",
+    "description": "American actress (1922–2013)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/ELEANORParker.jpg/330px-ELEANORParker.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In the summer, he toured in a production of Forty Carats with Eleanor Parker."
+   },
+   {
+    "title": "Clark Gable",
+    "description": "American actor (1901–1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Clark_Gable_Publicity_Photo%2C_1945.jpg/330px-Clark_Gable_Publicity_Photo%2C_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1956, she was billed above the title with Clark Gable for the comedy The King and Four Queens, also for United Artists."
+   },
+   {
+    "title": "Hedy Lamarr",
+    "description": "Austrian-American actress and inventor (1914–2000)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg/330px-Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "For their final film, 1940's Boom Town, Tracy would play a larger role, with billing directly under Gable and above Claudette Colbert and Hedy Lamarr."
+   },
+   {
+    "title": "Bob Hope",
+    "description": "American entertainer (1903–2003)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bob_Hope_1969_Publicity_Photo.jpg/330px-Bob_Hope_1969_Publicity_Photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "More popular were two pictures she made at Paramount, a Western with Ray Milland, Copper Canyon (1950), and a Bob Hope spy spoof, My Favorite Spy (1951)."
+   },
+   {
+    "title": "Bing Crosby",
+    "description": "American singer and actor (1903–1977)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bing_Crosby_Paramount_Pictures.jpg/330px-Bing_Crosby_Paramount_Pictures.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "As a film star, Hope was best known for such comedies as My Favorite Brunette and the highly successful \"Road\" movies in which he starred with Bing Crosby and Dorothy Lamour."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "He was one of 20 students accepted into the freshman class, and Williams and Christopher Reeve were the only two accepted by John Houseman for the school's Advanced Program that year."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In the summer, he toured in a production of Forty Carats with Eleanor Parker."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "In 1956, she was billed above the title with Clark Gable for the comedy The King and Four Queens, also for United Artists."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "For their final film, 1940's Boom Town, Tracy would play a larger role, with billing directly under Gable and above Claudette Colbert and Hedy Lamarr."
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "from": 6,
+    "via": "A survey in 2000 found that with 1.0779 billion movie tickets sold, Crosby was the third-most-popular actor of all time, behind Clark Gable (1.1683 billion) and John Wayne (1.114 billion)."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "More popular were two pictures she made at Paramount, a Western with Ray Milland, Copper Canyon (1950), and a Bob Hope spy spoof, My Favorite Spy (1951)."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "As a film star, Hope was best known for such comedies as My Favorite Brunette and the highly successful \"Road\" movies in which he starred with Bing Crosby and Dorothy Lamour."
+   }
+  ],
+  "solutions": 1
  }
 ]
