@@ -1412,90 +1412,6 @@
  {
   "steps": [
    {
-    "title": "Tim Robbins",
-    "description": "American actor (born 1958)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg/330px-Tim_Robbins_%28Berlin_Film_Festival_2013%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Demi Moore",
-    "description": "American actress (born 1962)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Demi_Moore_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg/330px-Demi_Moore_at_the_2026_Cannes_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "He had a small role in the film No Small Affair (1984), starring Demi Moore."
-   },
-   {
-    "title": "Cameron Diaz",
-    "description": "American actress (born 1972)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg/330px-Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Moore returned to the screen, playing a villain, in Charlie's Angels: Full Throttle (2003), opposite Cameron Diaz, Drew Barrymore, and Lucy Liu."
-   },
-   {
-    "title": "Justin Timberlake",
-    "description": "American singer, songwriter, and actor (born 1981)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Justin_Timberlake_by_Gage_Skidmore.jpg/330px-Justin_Timberlake_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "The photos claimed to show Diaz cheating on her boyfriend at the time, Justin Timberlake, with the married MTV producer of her show Trippin', Shane Nickerson."
-   },
-   {
-    "title": "Adele",
-    "description": "English singer-songwriter (born 1988)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Adele_2016.jpg/330px-Adele_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "They held this record until 2015, when Adele surpassed the record with her third album, 25."
-   },
-   {
-    "title": "Bill Hader",
-    "description": "American actor and comedian (born 1978)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Bill_Hader_%2829419489470%29_%28cropped%29.jpg/330px-Bill_Hader_%2829419489470%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Former SNL cast member Bill Hader later stated, \"I remember us sitting at the rewrite table on [floor] 9, and Adele — not a lot of us had heard of her — she started singing."
-   },
-   {
-    "title": "Fred Armisen",
-    "description": "American comedian and actor (born 1966)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Fred_Armisen_at_Rock_Center.jpg/330px-Fred_Armisen_at_Rock_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "He lent his voice to his first video game role in Grand Theft Auto IV, which also featured his SNL castmates Jason Sudeikis and Fred Armisen."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "He had a small role in the film No Small Affair (1984), starring Demi Moore."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "Moore returned to the screen, playing a villain, in Charlie's Angels: Full Throttle (2003), opposite Cameron Diaz, Drew Barrymore, and Lucy Liu."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "The photos claimed to show Diaz cheating on her boyfriend at the time, Justin Timberlake, with the married MTV producer of her show Trippin', Shane Nickerson."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "They held this record until 2015, when Adele surpassed the record with her third album, 25."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "Former SNL cast member Bill Hader later stated, \"I remember us sitting at the rewrite table on [floor] 9, and Adele — not a lot of us had heard of her — she started singing."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "He lent his voice to his first video game role in Grand Theft Auto IV, which also featured his SNL castmates Jason Sudeikis and Fred Armisen."
-   }
-  ],
-  "solutions": 1
- },
- {
-  "steps": [
-   {
     "title": "Miranda Hart",
     "description": "English actress, comedian and writer (born 1972)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Miranda_Hart_in_2011.jpg/330px-Miranda_Hart_in_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1873,6 +1789,114 @@
     "b": 6,
     "from": 5,
     "via": "Posthumously, the Rat Pack has experienced a popular revival, inspiring the George Clooney/Brad Pitt Ocean's Trilogy."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Corey Feldman",
+    "description": "American actor and musician (born 1971)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Corey_Feldman_at_Rose_City_Comic_Con_02.jpg/330px-Corey_Feldman_at_Rose_City_Comic_Con_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Clay Aiken",
+    "description": "American singer, actor and producer (born 1978)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Clay_Aiken_Speaks_2016_Politicon.jpg/330px-Clay_Aiken_Speaks_2016_Politicon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "While eliminated in the Group B finals alongside Clay Aiken and Ruben Studdard as \"Beets\", there were references to his interactions with Jenny McCarthy."
+   },
+   {
+    "title": "Celine Dion",
+    "description": "Canadian singer (born 1968)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/C%C3%A9line_Dion_2012.jpg/330px-C%C3%A9line_Dion_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The album debuted at number four on the Billboard 200 and tied Céline Dion's record for the highest debut by a holiday album in the history of Billboard magazine."
+   },
+   {
+    "title": "David Foster",
+    "description": "Canadian and American record producer and songwriter (born 1949)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/David_Foster_by_Gage_Skidmore_3.jpg/330px-David_Foster_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She incorporated the help of producers including Vito Luprano and David Foster."
+   },
+   {
+    "title": "Alice Cooper",
+    "description": "American rock singer (born 1948)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2024_Alice_Cooper_-_by_2eight_-_9SC8435.jpg/330px-2024_Alice_Cooper_-_by_2eight_-_9SC8435.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In the same year, Foster produced From the Inside, a concept album by Alice Cooper."
+   },
+   {
+    "title": "Elton John",
+    "description": "British musician and songwriter (born 1947)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/330px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The success of the band's single and album, and their tour of 1971, which included their first tour of Europe (audience members reportedly included Elton John and a pre-Ziggy Stardust David Bowie), provided enough encouragement for Warner Bros. to offer the band a new multi-album contract."
+   },
+   {
+    "title": "Buddy Holly",
+    "description": "American musician (1936–1959)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Buddy_Holly_Brunswick_Records.jpg/330px-Buddy_Holly_Brunswick_Records.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Although normal-sighted as a teenager, John began wearing horn-rimmed glasses to imitate Buddy Holly."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "While eliminated in the Group B finals alongside Clay Aiken and Ruben Studdard as \"Beets\", there were references to his interactions with Jenny McCarthy."
+   },
+   {
+    "a": 0,
+    "b": 5,
+    "from": 0,
+    "via": "The ceremony was officiated by television producer Marklen Kennedy, at Elton John's Fizz champagne lounge at Caesars Palace in Las Vegas."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "The album debuted at number four on the Billboard 200 and tied Céline Dion's record for the highest debut by a holiday album in the history of Billboard magazine."
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "from": 1,
+    "via": "On August 8, 2008, Aiken announced, on his personal blog, the birth of his son in North Carolina: \"My dear friend, Jaymes, and I are so excited to announce the birth of Parker Foster Aiken.\" The child's mother, Jaymes Foster, is the sister of record producer David Foster, executive producer of Aiken's last three albums on the RCA label."
+   },
+   {
+    "a": 1,
+    "b": 5,
+    "from": 1,
+    "via": "Aiken made it to the round of 32 before being cut from the show, but he was invited to return for the \"Wild Card\" round; his performance of Elton John's \"Don't Let the Sun Go Down on Me\" sent him on to the final 12 as the viewer's choice."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "She incorporated the help of producers including Vito Luprano and David Foster."
+   },
+   {
+    "a": 2,
+    "b": 5,
+    "from": 5,
+    "via": "Effectively, he and Celine Dion shared performances at Caesars Palace throughout the year; while one performed, the other rested."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "In the same year, Foster produced From the Inside, a concept album by Alice Cooper."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "The success of the band's single and album, and their tour of 1971, which included their first tour of Europe (audience members reportedly included Elton John and a pre-Ziggy Stardust David Bowie), provided enough encouragement for Warner Bros. to offer the band a new multi-album contract."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Although normal-sighted as a teenager, John began wearing horn-rimmed glasses to imitate Buddy Holly."
    }
   ],
   "solutions": 1
