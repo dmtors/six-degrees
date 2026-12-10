@@ -5765,5 +5765,108 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-09",
+  "steps": [
+   {
+    "title": "Heather Graham",
+    "description": "American actress (born 1970)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b3/HeatherGrahamByDimitriSarantis2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Corey Feldman",
+    "description": "American actor and musician (born 1971)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Corey_Feldman_at_Rose_City_Comic_Con_02.jpg/330px-Corey_Feldman_at_Rose_City_Comic_Con_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Her first high-profile starring role came in the Corey Haim/Corey Feldman vehicle License to Drive (1988), as a popular girl named Mercedes Lane, who serves as the love interest of Haim's character."
+   },
+   {
+    "title": "Charlie Sheen",
+    "description": "American film and television actor (born 1965)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Charlie_Sheen_March_2009.JPG/330px-Charlie_Sheen_March_2009.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Feldman also stated that Haim informed him that Charlie Sheen told him that such behavior \"was OK.\" Feldman later issued a statement through his attorneys recanting this claim."
+   },
+   {
+    "title": "Friends",
+    "description": "American television sitcom (1994–2004)",
+    "thumb": null,
+    "via": "Sheen also made his first sitcom appearance as a guest star in the second season of the popular television series Friends."
+   },
+   {
+    "title": "Christine Taylor",
+    "description": "American actress (born 1971)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/ChristineTaylor-byPhilipRomano.jpg/330px-ChristineTaylor-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Phoebe sets Ross up on a date with her friend, Bonnie (Christine Taylor), inciting Rachel's jealousy."
+   },
+   {
+    "title": "Ben Stiller",
+    "description": "American actor, comedian, and filmmaker (born 1965)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/BenStiller-byPhilipRomano.jpg/330px-BenStiller-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2001, she starred alongside her husband Ben Stiller in Zoolander."
+   },
+   {
+    "title": "Denise Richards",
+    "description": "American actress and model (born 1971)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Denise_Richards_Dragon_Con_September_5_2026_0639.JPG/330px-Denise_Richards_Dragon_Con_September_5_2026_0639.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Both Denise Richards and Jeanne Tripplehorn appeared as extras in various episodes."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Her first high-profile starring role came in the Corey Haim/Corey Feldman vehicle License to Drive (1988), as a popular girl named Mercedes Lane, who serves as the love interest of Haim's character."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Feldman also stated that Haim informed him that Charlie Sheen told him that such behavior \"was OK.\" Feldman later issued a statement through his attorneys recanting this claim."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Sheen also made his first sitcom appearance as a guest star in the second season of the popular television series Friends."
+   },
+   {
+    "a": 2,
+    "b": 6,
+    "from": 2,
+    "via": "Sheen met actress Denise Richards on the set of Good Advice in 2000."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Phoebe sets Ross up on a date with her friend, Bonnie (Christine Taylor), inciting Rachel's jealousy."
+   },
+   {
+    "a": 3,
+    "b": 5,
+    "from": 5,
+    "via": "He appeared on shows such as Friends and Extras, the latter of which earned him a Primetime Emmy Award for Outstanding Guest Actor in a Comedy Series nomination."
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "from": 6,
+    "via": "In 2001, she guest-starred in Friends as Ross and Monica Geller's cousin, Cassie Geller in the episode \"The One with Ross and Monica's Cousin\"."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 2001, she starred alongside her husband Ben Stiller in Zoolander."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Both Denise Richards and Jeanne Tripplehorn appeared as extras in various episodes."
+   }
+  ],
+  "solutions": 1
  }
 ]
