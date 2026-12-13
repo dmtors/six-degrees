@@ -1712,90 +1712,6 @@
  {
   "steps": [
    {
-    "title": "Richard Gere",
-    "description": "American actor (born 1949)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Richard_Gere-69101.jpg/330px-Richard_Gere-69101.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Diane Lane",
-    "description": "American actress (born 1965)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Diane_Lane_%28Berlin_Film_Festival_2011%29_2.jpg/330px-Diane_Lane_%28Berlin_Film_Festival_2011%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "He co-starred with Diane Lane in the romantic drama Nights in Rodanthe (2008)."
-   },
-   {
-    "title": "Richard Attenborough",
-    "description": "English actor and film director (1923–2014)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Richard_Attenborough_%283x4_cropped%29.jpg/330px-Richard_Attenborough_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "She went on to appear as actress Paulette Goddard in Sir Richard Attenborough's big-budget biopic of Charles Chaplin, Chaplin (1992)."
-   },
-   {
-    "title": "Steve McQueen",
-    "description": "American actor (1930–1980)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Steve-McQueen-1968.jpg/330px-Steve-McQueen-1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In 1963, he appeared alongside Steve McQueen and James Garner in The Great Escape as RAF Squadron Leader Roger Bartlett (\"Big X\"), the head of the escape committee, based on the real-life exploits of Roger Bushell."
-   },
-   {
-    "title": "Natalie Wood",
-    "description": "American actress (1938–1981)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Natalie_Wood_Allan_Warren.jpg/330px-Natalie_Wood_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Also in 1963, McQueen starred in Love with the Proper Stranger with Natalie Wood."
-   },
-   {
-    "title": "Maureen O'Hara",
-    "description": "Irish and American actress and singer (1920–2015)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Maureen_O%27Hara_1947_2.jpg/330px-Maureen_O%27Hara_1947_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Wood's best-known film as a child was Miracle on 34th Street (1947), starring Maureen O'Hara and John Payne at Fox."
-   },
-   {
-    "title": "Lucille Ball",
-    "description": "American actress (1911–1989)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/LDBALL1950s.jpg/330px-LDBALL1950s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "She considered it to have been a physically demanding film, and felt intimidated by Lucille Ball during the production as she had been a former Ziegfeld and Goldwyn girl and was a superior dancer."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "He co-starred with Diane Lane in the romantic drama Nights in Rodanthe (2008)."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "She went on to appear as actress Paulette Goddard in Sir Richard Attenborough's big-budget biopic of Charles Chaplin, Chaplin (1992)."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "In 1963, he appeared alongside Steve McQueen and James Garner in The Great Escape as RAF Squadron Leader Roger Bartlett (\"Big X\"), the head of the escape committee, based on the real-life exploits of Roger Bushell."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "Also in 1963, McQueen starred in Love with the Proper Stranger with Natalie Wood."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "Wood's best-known film as a child was Miracle on 34th Street (1947), starring Maureen O'Hara and John Payne at Fox."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "She considered it to have been a physically demanding film, and felt intimidated by Lucille Ball during the production as she had been a former Ziegfeld and Goldwyn girl and was a superior dancer."
-   }
-  ],
-  "solutions": 1
- },
- {
-  "steps": [
-   {
     "title": "Goldie Hawn",
     "description": "American actress (born 1945)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Goldie_Hawn_in_2021.jpg/330px-Goldie_Hawn_in_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1888,5 +1804,119 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Pamela Anderson",
+    "description": "Canadian-American actress and model (born 1967)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Pamela_Anderson_2024_Headshot_by_Norman_Wong.jpg/330px-Pamela_Anderson_2024_Headshot_by_Norman_Wong.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Elton John",
+    "description": "British musician and songwriter (born 1947)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/330px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In December 2005, NBC removed a video of Anderson pole dancing from the TV broadcast of Elton John's special \"The Red Piano\", saying that the footage was inappropriate for prime time."
+   },
+   {
+    "title": "Jerry Lee Lewis",
+    "description": "American musician (1935–2022)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Jerry_Lee_Lewis_1950s_publicity_photo_cropped_retouched.jpg/330px-Jerry_Lee_Lewis_1950s_publicity_photo_cropped_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He showed musical aptitude at school, including the ability to compose melodies, and garnered attention for playing like Jerry Lee Lewis at school functions."
+   },
+   {
+    "title": "Elvis Presley",
+    "description": "American singer and actor (1935–1977)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/330px-Elvis_Presley_promoting_Jailhouse_Rock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "On December 4, 1956, Elvis Presley dropped in on Phillips to pay a social visit while Perkins was in the studio cutting new tracks with Lewis backing him on piano."
+   },
+   {
+    "title": "Chuck Berry",
+    "description": "American musician (1926–2017)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chuck_Berry_1957.jpg/330px-Chuck_Berry_1957.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
+   },
+   {
+    "title": "Keith Richards",
+    "description": "English guitarist and songwriter (born 1943)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RStonesHydePark030722_%2863_of_125%29_%28Keith_Richards%29.jpg/330px-RStonesHydePark030722_%2863_of_125%29_%28Keith_Richards%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Rock 'n' Roll, of a celebration concert for Berry's 60th birthday, organized by Keith Richards."
+   },
+   {
+    "title": "Cliff Richard",
+    "description": "British singer and actor (born 1940)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cliff_Richard_2021.jpg/330px-Cliff_Richard_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "As part of his efforts, he advised Richards to drop the s from his surname, believing that Keith Richard, \"looked more pop\", and that it would echo the name of the British singer Cliff Richard."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In December 2005, NBC removed a video of Anderson pole dancing from the TV broadcast of Elton John's special \"The Red Piano\", saying that the footage was inappropriate for prime time."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "He showed musical aptitude at school, including the ability to compose melodies, and garnered attention for playing like Jerry Lee Lewis at school functions."
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "from": 1,
+    "via": "John has said he remembers being immediately hooked on rock and roll when his mother brought home records by Elvis Presley and Bill Haley & His Comets in 1956."
+   },
+   {
+    "a": 1,
+    "b": 5,
+    "from": 1,
+    "via": "When we talk of great rock duos like Jimmy Page and Robert Plant, John (Lennon) and Paul (McCartney), Mick (Jagger) and Keith (Richards), I like to think of Elton John and Bernie Taupin."
+   },
+   {
+    "a": 1,
+    "b": 6,
+    "from": 6,
+    "via": "Many big names in music such as Jimmy Page, Eric Clapton and Elton John were seen sporting I'm Nearly Famous badges, pleased that their boyhood idol was getting back into the heavier rock in which he had begun his career."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "On December 4, 1956, Elvis Presley dropped in on Phillips to pay a social visit while Perkins was in the studio cutting new tracks with Lewis backing him on piano."
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "from": 2,
+    "via": "Tracks also include Elvis Presley's \"Don't Be Cruel\" and \"Paralyzed\", Chuck Berry's \"Brown Eyed Handsome Man\", and Pat Boone's \"Don't Forbid Me\"."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "from": 6,
+    "via": "He has total sales of over 21.5 million singles in the United Kingdom and, as of 2026, is the third-top-selling artist in UK singles chart history, behind the Beatles and Elvis Presley."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Rock 'n' Roll, of a celebration concert for Berry's 60th birthday, organized by Keith Richards."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "As part of his efforts, he advised Richards to drop the s from his surname, believing that Keith Richard, \"looked more pop\", and that it would echo the name of the British singer Cliff Richard."
+   }
+  ],
+  "solutions": 3
  }
 ]
