@@ -1712,102 +1712,6 @@
  {
   "steps": [
    {
-    "title": "Goldie Hawn",
-    "description": "American actress (born 1945)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Goldie_Hawn_in_2021.jpg/330px-Goldie_Hawn_in_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Bill Hudson (singer)",
-    "description": "American musician and actor (born 1949)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bill_Hudson.jpg/330px-Bill_Hudson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Hawn then dated stuntman Ted Grossman, Swedish actor Bruno Wintzell and Italian actor Franco Nero, but did not file for divorce from Trikonis until New Year's Eve 1975, after becoming engaged to musician Bill Hudson of the Hudson Brothers, whom she had met the previous summer on a flight from New York to Los Angeles."
-   },
-   {
-    "title": "Kate Hudson",
-    "description": "American actress and singer (born 1979)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Kate_Hudson_-_Song_Sung_Blue.jpg/330px-Kate_Hudson_-_Song_Sung_Blue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "They had two children, Oliver and Kate, who grew up with Hawn and Kurt Russell."
-   },
-   {
-    "title": "Owen Wilson",
-    "description": "American actor (born 1968)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/OwenWilson-byPhilipRomano.jpg/330px-OwenWilson-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Her next film, the comedy You, Me and Dupree, in she appeared with Owen Wilson and Matt Dillon as one half of a couple who allows an unemployed friend to move in."
-   },
-   {
-    "title": "Jackie Chan",
-    "description": "Hong Kong martial artist and actor (born 1954)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jackie_Chan_%283x4_cropped%29.jpg/330px-Jackie_Chan_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Wilson starred in the 2000 comedy action film Shanghai Noon alongside Jackie Chan."
-   },
-   {
-    "title": "Burt Reynolds",
-    "description": "American actor (1936–2018)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Burt_Reynolds_Dan_August.JPG/330px-Burt_Reynolds_Dan_August.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Despite being largely ignored by North American audiences in favour of established American actors such as Burt Reynolds, Chan was impressed by the outtakes shown at the closing credits, inspiring him to include the same device in his future films."
-   },
-   {
-    "title": "Charlton Heston",
-    "description": "American actor (1923–2008)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/CharltonHestonCivilRightsMarch1963Retouched.jpg/330px-CharltonHestonCivilRightsMarch1963Retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Nonetheless, in December 1956, he was cast in a supporting role in a revival of Mister Roberts at the New York City Center, in which Charlton Heston played the starring role and Orson Bean played Ensign Pulver."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "Hawn then dated stuntman Ted Grossman, Swedish actor Bruno Wintzell and Italian actor Franco Nero, but did not file for divorce from Trikonis until New Year's Eve 1975, after becoming engaged to musician Bill Hudson of the Hudson Brothers, whom she had met the previous summer on a flight from New York to Los Angeles."
-   },
-   {
-    "a": 0,
-    "b": 2,
-    "from": 0,
-    "via": "They had two children, son Oliver (born September 7, 1976) and daughter Kate (born April 19, 1979)."
-   },
-   {
-    "a": 0,
-    "b": 5,
-    "from": 5,
-    "via": "It was a box-office success, as was Best Friends (1982) with Goldie Hawn."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "They had two children, Oliver and Kate, who grew up with Hawn and Kurt Russell."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "Her next film, the comedy You, Me and Dupree, in she appeared with Owen Wilson and Matt Dillon as one half of a couple who allows an unemployed friend to move in."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "Wilson starred in the 2000 comedy action film Shanghai Noon alongside Jackie Chan."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "Despite being largely ignored by North American audiences in favour of established American actors such as Burt Reynolds, Chan was impressed by the outtakes shown at the closing credits, inspiring him to include the same device in his future films."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "Nonetheless, in December 1956, he was cast in a supporting role in a revival of Mister Roberts at the New York City Center, in which Charlton Heston played the starring role and Orson Bean played Ensign Pulver."
-   }
-  ],
-  "solutions": 1
- },
- {
-  "steps": [
-   {
     "title": "Pamela Anderson",
     "description": "Canadian-American actress and model (born 1967)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Pamela_Anderson_2024_Headshot_by_Norman_Wong.jpg/330px-Pamela_Anderson_2024_Headshot_by_Norman_Wong.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1918,5 +1822,95 @@
    }
   ],
   "solutions": 3
+ },
+ {
+  "steps": [
+   {
+    "title": "Jennifer Aniston",
+    "description": "American actress (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/JenniferAnistonHWoFFeb2012.jpg/330px-JenniferAnistonHWoFFeb2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Kevin Bacon",
+    "description": "American actor (born 1958)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kevin_Bacon_The_Best_You_Can-55_%28cropped%29.jpg/330px-Kevin_Bacon_The_Best_You_Can-55_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Her first starring film vehicle was Picture Perfect (1997), where she played a struggling young advertising executive opposite Kevin Bacon and Jay Mohr."
+   },
+   {
+    "title": "Colin Firth",
+    "description": "English actor and producer (born 1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Colin_Firth_%2836124162705%29_%28cropped%29.jpg/330px-Colin_Firth_%2836124162705%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Bacon, Colin Firth and Rachel Blanchard depict a ménage à trois in their film, Where the Truth Lies."
+   },
+   {
+    "title": "Jennifer Ehle",
+    "description": "American-British actress (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jennifer_Ehle_%2830443863926%29.jpg/330px-Jennifer_Ehle_%2830443863926%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He and co-star Jennifer Ehle began a romantic relationship during the filming, which received media attention only after their separation."
+   },
+   {
+    "title": "Ethan Hawke",
+    "description": "American actor and filmmaker (born 1970)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/BlueMoonBFILFF161025-53_%2854875551295%29_%28cropped_2%29.jpg/330px-BlueMoonBFILFF161025-53_%2854875551295%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Ehle returned to Broadway portraying three characters in Stoppard's The Coast of Utopia triptych, which ran from October 2006 until May 2007, Ehle starring alongside Billy Crudup, Martha Plimpton, and Ethan Hawke."
+   },
+   {
+    "title": "Sam Shepard",
+    "description": "American playwright and actor (1943–2017)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Sam_Shepard_Stealth_cropped.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "Hawke appeared in a 1995 production of Sam Shepard's Buried Child, directed by Gary Sinise at the Steppenwolf Theater in Chicago."
+   },
+   {
+    "title": "Sean Penn",
+    "description": "American actor and filmmaker (born 1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Superpower_%282023%29-60523_%28cropped%29.jpg/330px-Superpower_%282023%29-60523_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The cast included Nick Nolte, Sean Penn, Woody Harrelson, and Cheech Marin."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Her first starring film vehicle was Picture Perfect (1997), where she played a struggling young advertising executive opposite Kevin Bacon and Jay Mohr."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Bacon, Colin Firth and Rachel Blanchard depict a ménage à trois in their film, Where the Truth Lies."
+   },
+   {
+    "a": 1,
+    "b": 6,
+    "from": 1,
+    "via": "In 1982, he won an Obie Award for his role in Forty Deuce, and soon afterward he made his Broadway debut in Slab Boys, with then-unknowns Sean Penn and Val Kilmer."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "He and co-star Jennifer Ehle began a romantic relationship during the filming, which received media attention only after their separation."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Ehle returned to Broadway portraying three characters in Stoppard's The Coast of Utopia triptych, which ran from October 2006 until May 2007, Ehle starring alongside Billy Crudup, Martha Plimpton, and Ethan Hawke."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Hawke appeared in a 1995 production of Sam Shepard's Buried Child, directed by Gary Sinise at the Steppenwolf Theater in Chicago."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "The cast included Nick Nolte, Sean Penn, Woody Harrelson, and Cheech Marin."
+   }
+  ],
+  "solutions": 1
  }
 ]

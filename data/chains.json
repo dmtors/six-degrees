@@ -6141,5 +6141,102 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-13",
+  "steps": [
+   {
+    "title": "Goldie Hawn",
+    "description": "American actress (born 1945)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Goldie_Hawn_in_2021.jpg/330px-Goldie_Hawn_in_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Bill Hudson (singer)",
+    "description": "American musician and actor (born 1949)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bill_Hudson.jpg/330px-Bill_Hudson.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hawn then dated stuntman Ted Grossman, Swedish actor Bruno Wintzell and Italian actor Franco Nero, but did not file for divorce from Trikonis until New Year's Eve 1975, after becoming engaged to musician Bill Hudson of the Hudson Brothers, whom she had met the previous summer on a flight from New York to Los Angeles."
+   },
+   {
+    "title": "Kate Hudson",
+    "description": "American actress and singer (born 1979)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Kate_Hudson_-_Song_Sung_Blue.jpg/330px-Kate_Hudson_-_Song_Sung_Blue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "They had two children, Oliver and Kate, who grew up with Hawn and Kurt Russell."
+   },
+   {
+    "title": "Owen Wilson",
+    "description": "American actor (born 1968)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/OwenWilson-byPhilipRomano.jpg/330px-OwenWilson-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Her next film, the comedy You, Me and Dupree, in she appeared with Owen Wilson and Matt Dillon as one half of a couple who allows an unemployed friend to move in."
+   },
+   {
+    "title": "Jackie Chan",
+    "description": "Hong Kong martial artist and actor (born 1954)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jackie_Chan_%283x4_cropped%29.jpg/330px-Jackie_Chan_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Wilson starred in the 2000 comedy action film Shanghai Noon alongside Jackie Chan."
+   },
+   {
+    "title": "Burt Reynolds",
+    "description": "American actor (1936–2018)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Burt_Reynolds_Dan_August.JPG/330px-Burt_Reynolds_Dan_August.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Despite being largely ignored by North American audiences in favour of established American actors such as Burt Reynolds, Chan was impressed by the outtakes shown at the closing credits, inspiring him to include the same device in his future films."
+   },
+   {
+    "title": "Charlton Heston",
+    "description": "American actor (1923–2008)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/CharltonHestonCivilRightsMarch1963Retouched.jpg/330px-CharltonHestonCivilRightsMarch1963Retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Nonetheless, in December 1956, he was cast in a supporting role in a revival of Mister Roberts at the New York City Center, in which Charlton Heston played the starring role and Orson Bean played Ensign Pulver."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Hawn then dated stuntman Ted Grossman, Swedish actor Bruno Wintzell and Italian actor Franco Nero, but did not file for divorce from Trikonis until New Year's Eve 1975, after becoming engaged to musician Bill Hudson of the Hudson Brothers, whom she had met the previous summer on a flight from New York to Los Angeles."
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "from": 0,
+    "via": "They had two children, son Oliver (born September 7, 1976) and daughter Kate (born April 19, 1979)."
+   },
+   {
+    "a": 0,
+    "b": 5,
+    "from": 5,
+    "via": "It was a box-office success, as was Best Friends (1982) with Goldie Hawn."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "They had two children, Oliver and Kate, who grew up with Hawn and Kurt Russell."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Her next film, the comedy You, Me and Dupree, in she appeared with Owen Wilson and Matt Dillon as one half of a couple who allows an unemployed friend to move in."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Wilson starred in the 2000 comedy action film Shanghai Noon alongside Jackie Chan."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Despite being largely ignored by North American audiences in favour of established American actors such as Burt Reynolds, Chan was impressed by the outtakes shown at the closing credits, inspiring him to include the same device in his future films."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Nonetheless, in December 1956, he was cast in a supporting role in a revival of Mister Roberts at the New York City Center, in which Charlton Heston played the starring role and Orson Bean played Ensign Pulver."
+   }
+  ],
+  "solutions": 1
  }
 ]
