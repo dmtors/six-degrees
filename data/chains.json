@@ -6238,5 +6238,205 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-14",
+  "steps": [
+   {
+    "title": "Jennifer Aniston",
+    "description": "American actress (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/JenniferAnistonHWoFFeb2012.jpg/330px-JenniferAnistonHWoFFeb2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Kevin Bacon",
+    "description": "American actor (born 1958)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kevin_Bacon_The_Best_You_Can-55_%28cropped%29.jpg/330px-Kevin_Bacon_The_Best_You_Can-55_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Her first starring film vehicle was Picture Perfect (1997), where she played a struggling young advertising executive opposite Kevin Bacon and Jay Mohr."
+   },
+   {
+    "title": "Colin Firth",
+    "description": "English actor and producer (born 1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Colin_Firth_%2836124162705%29_%28cropped%29.jpg/330px-Colin_Firth_%2836124162705%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Bacon, Colin Firth and Rachel Blanchard depict a ménage à trois in their film, Where the Truth Lies."
+   },
+   {
+    "title": "Jennifer Ehle",
+    "description": "American-British actress (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jennifer_Ehle_%2830443863926%29.jpg/330px-Jennifer_Ehle_%2830443863926%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He and co-star Jennifer Ehle began a romantic relationship during the filming, which received media attention only after their separation."
+   },
+   {
+    "title": "Ethan Hawke",
+    "description": "American actor and filmmaker (born 1970)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/BlueMoonBFILFF161025-53_%2854875551295%29_%28cropped_2%29.jpg/330px-BlueMoonBFILFF161025-53_%2854875551295%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Ehle returned to Broadway portraying three characters in Stoppard's The Coast of Utopia triptych, which ran from October 2006 until May 2007, Ehle starring alongside Billy Crudup, Martha Plimpton, and Ethan Hawke."
+   },
+   {
+    "title": "Sam Shepard",
+    "description": "American playwright and actor (1943–2017)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Sam_Shepard_Stealth_cropped.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "Hawke appeared in a 1995 production of Sam Shepard's Buried Child, directed by Gary Sinise at the Steppenwolf Theater in Chicago."
+   },
+   {
+    "title": "Sean Penn",
+    "description": "American actor and filmmaker (born 1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Superpower_%282023%29-60523_%28cropped%29.jpg/330px-Superpower_%282023%29-60523_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The cast included Nick Nolte, Sean Penn, Woody Harrelson, and Cheech Marin."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Her first starring film vehicle was Picture Perfect (1997), where she played a struggling young advertising executive opposite Kevin Bacon and Jay Mohr."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Bacon, Colin Firth and Rachel Blanchard depict a ménage à trois in their film, Where the Truth Lies."
+   },
+   {
+    "a": 1,
+    "b": 6,
+    "from": 1,
+    "via": "In 1982, he won an Obie Award for his role in Forty Deuce, and soon afterward he made his Broadway debut in Slab Boys, with then-unknowns Sean Penn and Val Kilmer."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "He and co-star Jennifer Ehle began a romantic relationship during the filming, which received media attention only after their separation."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Ehle returned to Broadway portraying three characters in Stoppard's The Coast of Utopia triptych, which ran from October 2006 until May 2007, Ehle starring alongside Billy Crudup, Martha Plimpton, and Ethan Hawke."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Hawke appeared in a 1995 production of Sam Shepard's Buried Child, directed by Gary Sinise at the Steppenwolf Theater in Chicago."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "The cast included Nick Nolte, Sean Penn, Woody Harrelson, and Cheech Marin."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "date": "2027-01-15",
+  "steps": [
+   {
+    "title": "Elizabeth Montgomery",
+    "description": "American actress (1933–1995)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Elizabeth_Montgomery_1967.jpg/330px-Elizabeth_Montgomery_1967.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Carol Burnett",
+    "description": "American comedian and actress (born 1933)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Carol_Burnett_2014.jpg/330px-Carol_Burnett_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "(also 1963), with Dean Martin and Carol Burnett, this time directed by Daniel Mann."
+   },
+   {
+    "title": "Dean Martin",
+    "description": "American singer and actor (1917–1995)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dean_Martin_1958.jpg/330px-Dean_Martin_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1963 she made her feature film debut in the comedy Who's Been Sleeping in My Bed? starring opposite Dean Martin and Elizabeth Montgomery."
+   },
+   {
+    "title": "Marlon Brando",
+    "description": "American actor (1924–2004)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Marlon_Brando_publicity_for_One-Eyed_Jacks.png/330px-Marlon_Brando_publicity_for_One-Eyed_Jacks.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Though offered a fraction of his former salary to co-star in a war drama, The Young Lions (1958), Martin accepted the part, co-starring with Marlon Brando and Montgomery Clift."
+   },
+   {
+    "title": "Frank Sinatra",
+    "description": "American singer and actor (1915–1998)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg/330px-Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "When initially offered the role, Brando—still stung by Kazan's testimony to HUAC—demurred and the part of Terry Malloy nearly went to Frank Sinatra."
+   },
+   {
+    "title": "Bing Crosby",
+    "description": "American singer and actor (1903–1977)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bing_Crosby_Paramount_Pictures.jpg/330px-Bing_Crosby_Paramount_Pictures.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "After the 1942 recordings, Sinatra believed that he needed to go solo, with an insatiable desire to compete with Bing Crosby, but Sinatra was hampered by his contract which gave Dorsey 43% of Sinatra's lifetime earnings."
+   },
+   {
+    "title": "David Bowie",
+    "description": "English musician and actor (1947–2016)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg/330px-David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "It was on this special that Crosby recorded a duet of \"The Little Drummer Boy\" and \"Peace on Earth\" with rock musician David Bowie."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "(also 1963), with Dean Martin and Carol Burnett, this time directed by Daniel Mann."
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "from": 0,
+    "via": "(also 1963), with Dean Martin and Carol Burnett, this time directed by Daniel Mann."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In 1963 she made her feature film debut in the comedy Who's Been Sleeping in My Bed? starring opposite Dean Martin and Elizabeth Montgomery."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Though offered a fraction of his former salary to co-star in a war drama, The Young Lions (1958), Martin accepted the part, co-starring with Marlon Brando and Montgomery Clift."
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "from": 2,
+    "via": "He starred alongside Frank Sinatra for the first time in the Vincente Minnelli drama, Some Came Running (1958)."
+   },
+   {
+    "a": 2,
+    "b": 5,
+    "from": 2,
+    "via": "As a singer, Martin copied the styles of Harry Mills (of the Mills Brothers), Bing Crosby, and Perry Como until he developed his own and could hold his own in duets with Sinatra and Crosby."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "When initially offered the role, Brando—still stung by Kazan's testimony to HUAC—demurred and the part of Terry Malloy nearly went to Frank Sinatra."
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "from": 3,
+    "via": "Brando was also mentioned in \"China Girl\" by Iggy Pop and David Bowie on Iggy Pop's 1977 album The Idiot."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "After the 1942 recordings, Sinatra believed that he needed to go solo, with an insatiable desire to compete with Bing Crosby, but Sinatra was hampered by his contract which gave Dorsey 43% of Sinatra's lifetime earnings."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "It was on this special that Crosby recorded a duet of \"The Little Drummer Boy\" and \"Peace on Earth\" with rock musician David Bowie."
+   }
+  ],
+  "solutions": 2
  }
 ]

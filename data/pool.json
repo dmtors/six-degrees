@@ -1046,114 +1046,6 @@
  {
   "steps": [
    {
-    "title": "Elizabeth Montgomery",
-    "description": "American actress (1933–1995)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Elizabeth_Montgomery_1967.jpg/330px-Elizabeth_Montgomery_1967.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Carol Burnett",
-    "description": "American comedian and actress (born 1933)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Carol_Burnett_2014.jpg/330px-Carol_Burnett_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "(also 1963), with Dean Martin and Carol Burnett, this time directed by Daniel Mann."
-   },
-   {
-    "title": "Dean Martin",
-    "description": "American singer and actor (1917–1995)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dean_Martin_1958.jpg/330px-Dean_Martin_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In 1963 she made her feature film debut in the comedy Who's Been Sleeping in My Bed? starring opposite Dean Martin and Elizabeth Montgomery."
-   },
-   {
-    "title": "Marlon Brando",
-    "description": "American actor (1924–2004)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Marlon_Brando_publicity_for_One-Eyed_Jacks.png/330px-Marlon_Brando_publicity_for_One-Eyed_Jacks.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Though offered a fraction of his former salary to co-star in a war drama, The Young Lions (1958), Martin accepted the part, co-starring with Marlon Brando and Montgomery Clift."
-   },
-   {
-    "title": "Frank Sinatra",
-    "description": "American singer and actor (1915–1998)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg/330px-Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "When initially offered the role, Brando—still stung by Kazan's testimony to HUAC—demurred and the part of Terry Malloy nearly went to Frank Sinatra."
-   },
-   {
-    "title": "Bing Crosby",
-    "description": "American singer and actor (1903–1977)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bing_Crosby_Paramount_Pictures.jpg/330px-Bing_Crosby_Paramount_Pictures.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "After the 1942 recordings, Sinatra believed that he needed to go solo, with an insatiable desire to compete with Bing Crosby, but Sinatra was hampered by his contract which gave Dorsey 43% of Sinatra's lifetime earnings."
-   },
-   {
-    "title": "David Bowie",
-    "description": "English musician and actor (1947–2016)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg/330px-David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "It was on this special that Crosby recorded a duet of \"The Little Drummer Boy\" and \"Peace on Earth\" with rock musician David Bowie."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "(also 1963), with Dean Martin and Carol Burnett, this time directed by Daniel Mann."
-   },
-   {
-    "a": 0,
-    "b": 2,
-    "from": 0,
-    "via": "(also 1963), with Dean Martin and Carol Burnett, this time directed by Daniel Mann."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "In 1963 she made her feature film debut in the comedy Who's Been Sleeping in My Bed? starring opposite Dean Martin and Elizabeth Montgomery."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "Though offered a fraction of his former salary to co-star in a war drama, The Young Lions (1958), Martin accepted the part, co-starring with Marlon Brando and Montgomery Clift."
-   },
-   {
-    "a": 2,
-    "b": 4,
-    "from": 2,
-    "via": "He starred alongside Frank Sinatra for the first time in the Vincente Minnelli drama, Some Came Running (1958)."
-   },
-   {
-    "a": 2,
-    "b": 5,
-    "from": 2,
-    "via": "As a singer, Martin copied the styles of Harry Mills (of the Mills Brothers), Bing Crosby, and Perry Como until he developed his own and could hold his own in duets with Sinatra and Crosby."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "When initially offered the role, Brando—still stung by Kazan's testimony to HUAC—demurred and the part of Terry Malloy nearly went to Frank Sinatra."
-   },
-   {
-    "a": 3,
-    "b": 6,
-    "from": 3,
-    "via": "Brando was also mentioned in \"China Girl\" by Iggy Pop and David Bowie on Iggy Pop's 1977 album The Idiot."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "After the 1942 recordings, Sinatra believed that he needed to go solo, with an insatiable desire to compete with Bing Crosby, but Sinatra was hampered by his contract which gave Dorsey 43% of Sinatra's lifetime earnings."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "It was on this special that Crosby recorded a duet of \"The Little Drummer Boy\" and \"Peace on Earth\" with rock musician David Bowie."
-   }
-  ],
-  "solutions": 2
- },
- {
-  "steps": [
-   {
     "title": "Harrison Ford",
     "description": "American actor (born 1942)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Harrison_Ford_-_Televerse_2025-03.jpg/330px-Harrison_Ford_-_Televerse_2025-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1826,45 +1718,45 @@
  {
   "steps": [
    {
-    "title": "Jennifer Aniston",
-    "description": "American actress (born 1969)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/JenniferAnistonHWoFFeb2012.jpg/330px-JenniferAnistonHWoFFeb2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "title": "Jimmy Fallon",
+    "description": "American comedian and television host (born 1974)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Jimmy_Fallon-TTL_4575_%2811046141004%29_%285x7_cropped_and_rotated%29.jpg/330px-Jimmy_Fallon-TTL_4575_%2811046141004%29_%285x7_cropped_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    },
    {
-    "title": "Kevin Bacon",
+    "title": "Adam Sandler",
+    "description": "American comedian and actor (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg/330px-Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Despite this, Fallon went onstage and did well, performing a \"celebrity walk-a-thon\" with impressions of Jerry Seinfeld, Chris Rock, Bill Cosby, and Adam Sandler, an SNL alumnus who had recently left the show."
+   },
+   {
+    "title": "Brendan Fraser",
+    "description": "American and Canadian actor (born 1968)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Brendan_Fraser_MFF_2025.jpg/330px-Brendan_Fraser_MFF_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1994, he co-starred in Airheads with Brendan Fraser and Steve Buscemi."
+   },
+   {
+    "title": "Ben Affleck",
+    "description": "American actor and filmmaker (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg/330px-Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "That same year he starred in School Ties with fellow rising actors Matt Damon, Ben Affleck, and Chris O'Donnell as a Jewish star quarterback confronting embedded anti-semitism in private prep school society."
+   },
+   {
+    "title": "Alec Baldwin",
     "description": "American actor (born 1958)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kevin_Bacon_The_Best_You_Can-55_%28cropped%29.jpg/330px-Kevin_Bacon_The_Best_You_Can-55_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Her first starring film vehicle was Picture Perfect (1997), where she played a struggling young advertising executive opposite Kevin Bacon and Jay Mohr."
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Alec_Baldwin_Taxi_Driver_Tribeca_Festival_2026-26.jpg/330px-Alec_Baldwin_Taxi_Driver_Tribeca_Festival_2026-26.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "A.O. Scott of The New York Times felt Affleck had merely \"traced over\" Alec Baldwin's performance in Glengarry Glen Ross, while Peter Rainer of New York Magazine said he \"does a series of riffs on Baldwin's aria, and each one is funnier and crueler than the next\"."
    },
    {
-    "title": "Colin Firth",
-    "description": "English actor and producer (born 1960)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Colin_Firth_%2836124162705%29_%28cropped%29.jpg/330px-Colin_Firth_%2836124162705%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Bacon, Colin Firth and Rachel Blanchard depict a ménage à trois in their film, Where the Truth Lies."
+    "title": "Anne Heche",
+    "description": "American actress (1969–2022)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Anne_Heche_July_14%2C_2014_%283x4_cropped%29.jpg/330px-Anne_Heche_July_14%2C_2014_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2004, Baldwin starred in a revival of Broadway's Twentieth Century about a successful and egomaniacal Broadway director (Baldwin), who has transformed a chorus girl (Anne Heche) into a leading lady."
    },
    {
-    "title": "Jennifer Ehle",
-    "description": "American-British actress (born 1969)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jennifer_Ehle_%2830443863926%29.jpg/330px-Jennifer_Ehle_%2830443863926%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "He and co-star Jennifer Ehle began a romantic relationship during the filming, which received media attention only after their separation."
-   },
-   {
-    "title": "Ethan Hawke",
-    "description": "American actor and filmmaker (born 1970)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/BlueMoonBFILFF161025-53_%2854875551295%29_%28cropped_2%29.jpg/330px-BlueMoonBFILFF161025-53_%2854875551295%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Ehle returned to Broadway portraying three characters in Stoppard's The Coast of Utopia triptych, which ran from October 2006 until May 2007, Ehle starring alongside Billy Crudup, Martha Plimpton, and Ethan Hawke."
-   },
-   {
-    "title": "Sam Shepard",
-    "description": "American playwright and actor (1943–2017)",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Sam_Shepard_Stealth_cropped.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "via": "Hawke appeared in a 1995 production of Sam Shepard's Buried Child, directed by Gary Sinise at the Steppenwolf Theater in Chicago."
-   },
-   {
-    "title": "Sean Penn",
-    "description": "American actor and filmmaker (born 1960)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Superpower_%282023%29-60523_%28cropped%29.jpg/330px-Superpower_%282023%29-60523_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "The cast included Nick Nolte, Sean Penn, Woody Harrelson, and Cheech Marin."
+    "title": "Dustin Hoffman",
+    "description": "American actor (born 1937)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg/330px-Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She obtained the part of a presidential advisor opposite Robert De Niro and Dustin Hoffman in the political satire Wag the Dog, a role that was originally written for a man."
    }
   ],
   "links": [
@@ -1872,43 +1764,145 @@
     "a": 0,
     "b": 1,
     "from": 0,
-    "via": "Her first starring film vehicle was Picture Perfect (1997), where she played a struggling young advertising executive opposite Kevin Bacon and Jay Mohr."
+    "via": "Despite this, Fallon went onstage and did well, performing a \"celebrity walk-a-thon\" with impressions of Jerry Seinfeld, Chris Rock, Bill Cosby, and Adam Sandler, an SNL alumnus who had recently left the show."
    },
    {
     "a": 1,
     "b": 2,
     "from": 1,
-    "via": "Bacon, Colin Firth and Rachel Blanchard depict a ménage à trois in their film, Where the Truth Lies."
+    "via": "In 1994, he co-starred in Airheads with Brendan Fraser and Steve Buscemi."
    },
    {
     "a": 1,
     "b": 6,
     "from": 1,
-    "via": "In 1982, he won an Obie Award for his role in Forty Deuce, and soon afterward he made his Broadway debut in Slab Boys, with then-unknowns Sean Penn and Val Kilmer."
+    "via": "In the film, Sandler plays Danny Meyerowitz, who is unemployed and separated from his wife, and who is experiencing dysfunctional relationships with his brother (Ben Stiller), his sister (Elizabeth Marvel), and his father (Dustin Hoffman)."
    },
    {
     "a": 2,
     "b": 3,
     "from": 2,
-    "via": "He and co-star Jennifer Ehle began a romantic relationship during the filming, which received media attention only after their separation."
+    "via": "That same year he starred in School Ties with fellow rising actors Matt Damon, Ben Affleck, and Chris O'Donnell as a Jewish star quarterback confronting embedded anti-semitism in private prep school society."
    },
    {
     "a": 3,
     "b": 4,
     "from": 3,
-    "via": "Ehle returned to Broadway portraying three characters in Stoppard's The Coast of Utopia triptych, which ran from October 2006 until May 2007, Ehle starring alongside Billy Crudup, Martha Plimpton, and Ethan Hawke."
+    "via": "A.O. Scott of The New York Times felt Affleck had merely \"traced over\" Alec Baldwin's performance in Glengarry Glen Ross, while Peter Rainer of New York Magazine said he \"does a series of riffs on Baldwin's aria, and each one is funnier and crueler than the next\"."
    },
    {
     "a": 4,
     "b": 5,
     "from": 4,
-    "via": "Hawke appeared in a 1995 production of Sam Shepard's Buried Child, directed by Gary Sinise at the Steppenwolf Theater in Chicago."
+    "via": "In 2004, Baldwin starred in a revival of Broadway's Twentieth Century about a successful and egomaniacal Broadway director (Baldwin), who has transformed a chorus girl (Anne Heche) into a leading lady."
    },
    {
     "a": 5,
     "b": 6,
     "from": 5,
-    "via": "The cast included Nick Nolte, Sean Penn, Woody Harrelson, and Cheech Marin."
+    "via": "She obtained the part of a presidential advisor opposite Robert De Niro and Dustin Hoffman in the political satire Wag the Dog, a role that was originally written for a man."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Jack Black",
+    "description": "American actor, comedian, and musician (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg/330px-TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Ben Stiller",
+    "description": "American actor, comedian, and filmmaker (born 1965)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/BenStiller-byPhilipRomano.jpg/330px-BenStiller-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Black appeared in the unaired TV pilot Heat Vision and Jack, directed by Ben Stiller, in which he played an ex-astronaut pursued by actor Ron Silver."
+   },
+   {
+    "title": "Bob Odenkirk",
+    "description": "American actor and screenwriter (born 1962)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bob_Odenkirk_at_53rd_Saturn_Awards_2026-02.jpg/330px-Bob_Odenkirk_at_53rd_Saturn_Awards_2026-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Among the principal writers on The Ben Stiller Show were Stiller and Judd Apatow, with the show featuring the ensemble cast of Stiller, Janeane Garofalo, Andy Dick, and Bob Odenkirk."
+   },
+   {
+    "title": "Chris Farley",
+    "description": "American comedian and actor (1964–1997)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Chris_Farley_High_School_Yearbook_photo.jpg/330px-Chris_Farley_High_School_Yearbook_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He also performed at the Improv Olympic alongside future Saturday Night Live cast members Chris Farley and Tim Meadows."
+   },
+   {
+    "title": "Adam Sandler",
+    "description": "American comedian and actor (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg/330px-Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "On SNL, Farley frequently collaborated with fellow cast members Chris Rock, Adam Sandler, Tim Meadows, and David Spade."
+   },
+   {
+    "title": "Andy Samberg",
+    "description": "American actor, comedian, and musician (born 1978)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Andy_Samberg_by_Gage_Skidmore.jpg/330px-Andy_Samberg_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2012, he starred in That's My Boy, as a man who fathered a son (Andy Samberg) with his teacher (Eva Amurri) in high school."
+   },
+   {
+    "title": "Charlie Chaplin",
+    "description": "English actor and filmmaker (1889–1977)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Charlie_Chaplin_portrait_Getty_1739411952.jpg/330px-Charlie_Chaplin_portrait_Getty_1739411952.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In March 2014, Samberg and Newsom purchased the Moorcrest estate in the Beachwood Canyon area of Los Angeles, California, which was associated with various historical figures: in the 1920s, it was owned by the parents of actress Mary Astor; prior to that, Charlie Chaplin rented it."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Black appeared in the unaired TV pilot Heat Vision and Jack, directed by Ben Stiller, in which he played an ex-astronaut pursued by actor Ron Silver."
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "from": 2,
+    "via": "The series featured a number of comedians in the early stages of their careers, including Sarah Silverman, Paul F. Tompkins, Jack Black, Tom Kenny, Mary Lynn Rajskub, Brian Posehn and Scott Aukerman."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Among the principal writers on The Ben Stiller Show were Stiller and Judd Apatow, with the show featuring the ensemble cast of Stiller, Janeane Garofalo, Andy Dick, and Bob Odenkirk."
+   },
+   {
+    "a": 1,
+    "b": 4,
+    "from": 1,
+    "via": "Following Heavyweights, he had a brief uncredited role in Adam Sandler's Happy Gilmore (1996) where he played Hal L., the sadistic orderly running the nursing home."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "He also performed at the Improv Olympic alongside future Saturday Night Live cast members Chris Farley and Tim Meadows."
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "from": 2,
+    "via": "During his final year at SNL, he worked alongside Adam Sandler, David Spade, Chris Rock and Chris Farley, but eventually he decided to leave the show in order to pursue performing."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "On SNL, Farley frequently collaborated with fellow cast members Chris Rock, Adam Sandler, Tim Meadows, and David Spade."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 2012, he starred in That's My Boy, as a man who fathered a son (Andy Samberg) with his teacher (Eva Amurri) in high school."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "In March 2014, Samberg and Newsom purchased the Moorcrest estate in the Beachwood Canyon area of Los Angeles, California, which was associated with various historical figures: in the 1920s, it was owned by the parents of actress Mary Astor; prior to that, Charlie Chaplin rented it."
    }
   ],
   "solutions": 1
