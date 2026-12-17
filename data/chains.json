@@ -6438,5 +6438,96 @@
    }
   ],
   "solutions": 2
+ },
+ {
+  "date": "2027-01-16",
+  "steps": [
+   {
+    "title": "Jimmy Fallon",
+    "description": "American comedian and television host (born 1974)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Jimmy_Fallon-TTL_4575_%2811046141004%29_%285x7_cropped_and_rotated%29.jpg/330px-Jimmy_Fallon-TTL_4575_%2811046141004%29_%285x7_cropped_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Adam Sandler",
+    "description": "American comedian and actor (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg/330px-Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Despite this, Fallon went onstage and did well, performing a \"celebrity walk-a-thon\" with impressions of Jerry Seinfeld, Chris Rock, Bill Cosby, and Adam Sandler, an SNL alumnus who had recently left the show."
+   },
+   {
+    "title": "Brendan Fraser",
+    "description": "American and Canadian actor (born 1968)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Brendan_Fraser_MFF_2025.jpg/330px-Brendan_Fraser_MFF_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1994, he co-starred in Airheads with Brendan Fraser and Steve Buscemi."
+   },
+   {
+    "title": "Ben Affleck",
+    "description": "American actor and filmmaker (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg/330px-Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "That same year he starred in School Ties with fellow rising actors Matt Damon, Ben Affleck, and Chris O'Donnell as a Jewish star quarterback confronting embedded anti-semitism in private prep school society."
+   },
+   {
+    "title": "Alec Baldwin",
+    "description": "American actor (born 1958)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Alec_Baldwin_Taxi_Driver_Tribeca_Festival_2026-26.jpg/330px-Alec_Baldwin_Taxi_Driver_Tribeca_Festival_2026-26.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "A.O. Scott of The New York Times felt Affleck had merely \"traced over\" Alec Baldwin's performance in Glengarry Glen Ross, while Peter Rainer of New York Magazine said he \"does a series of riffs on Baldwin's aria, and each one is funnier and crueler than the next\"."
+   },
+   {
+    "title": "Anne Heche",
+    "description": "American actress (1969–2022)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Anne_Heche_July_14%2C_2014_%283x4_cropped%29.jpg/330px-Anne_Heche_July_14%2C_2014_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2004, Baldwin starred in a revival of Broadway's Twentieth Century about a successful and egomaniacal Broadway director (Baldwin), who has transformed a chorus girl (Anne Heche) into a leading lady."
+   },
+   {
+    "title": "Dustin Hoffman",
+    "description": "American actor (born 1937)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg/330px-Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She obtained the part of a presidential advisor opposite Robert De Niro and Dustin Hoffman in the political satire Wag the Dog, a role that was originally written for a man."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Despite this, Fallon went onstage and did well, performing a \"celebrity walk-a-thon\" with impressions of Jerry Seinfeld, Chris Rock, Bill Cosby, and Adam Sandler, an SNL alumnus who had recently left the show."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In 1994, he co-starred in Airheads with Brendan Fraser and Steve Buscemi."
+   },
+   {
+    "a": 1,
+    "b": 6,
+    "from": 1,
+    "via": "In the film, Sandler plays Danny Meyerowitz, who is unemployed and separated from his wife, and who is experiencing dysfunctional relationships with his brother (Ben Stiller), his sister (Elizabeth Marvel), and his father (Dustin Hoffman)."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "That same year he starred in School Ties with fellow rising actors Matt Damon, Ben Affleck, and Chris O'Donnell as a Jewish star quarterback confronting embedded anti-semitism in private prep school society."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "A.O. Scott of The New York Times felt Affleck had merely \"traced over\" Alec Baldwin's performance in Glengarry Glen Ross, while Peter Rainer of New York Magazine said he \"does a series of riffs on Baldwin's aria, and each one is funnier and crueler than the next\"."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 2004, Baldwin starred in a revival of Broadway's Twentieth Century about a successful and egomaniacal Broadway director (Baldwin), who has transformed a chorus girl (Anne Heche) into a leading lady."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "She obtained the part of a presidential advisor opposite Robert De Niro and Dustin Hoffman in the political satire Wag the Dog, a role that was originally written for a man."
+   }
+  ],
+  "solutions": 1
  }
 ]

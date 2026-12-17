@@ -1718,96 +1718,6 @@
  {
   "steps": [
    {
-    "title": "Jimmy Fallon",
-    "description": "American comedian and television host (born 1974)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Jimmy_Fallon-TTL_4575_%2811046141004%29_%285x7_cropped_and_rotated%29.jpg/330px-Jimmy_Fallon-TTL_4575_%2811046141004%29_%285x7_cropped_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Adam Sandler",
-    "description": "American comedian and actor (born 1966)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg/330px-Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Despite this, Fallon went onstage and did well, performing a \"celebrity walk-a-thon\" with impressions of Jerry Seinfeld, Chris Rock, Bill Cosby, and Adam Sandler, an SNL alumnus who had recently left the show."
-   },
-   {
-    "title": "Brendan Fraser",
-    "description": "American and Canadian actor (born 1968)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Brendan_Fraser_MFF_2025.jpg/330px-Brendan_Fraser_MFF_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In 1994, he co-starred in Airheads with Brendan Fraser and Steve Buscemi."
-   },
-   {
-    "title": "Ben Affleck",
-    "description": "American actor and filmmaker (born 1972)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg/330px-Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "That same year he starred in School Ties with fellow rising actors Matt Damon, Ben Affleck, and Chris O'Donnell as a Jewish star quarterback confronting embedded anti-semitism in private prep school society."
-   },
-   {
-    "title": "Alec Baldwin",
-    "description": "American actor (born 1958)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Alec_Baldwin_Taxi_Driver_Tribeca_Festival_2026-26.jpg/330px-Alec_Baldwin_Taxi_Driver_Tribeca_Festival_2026-26.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "A.O. Scott of The New York Times felt Affleck had merely \"traced over\" Alec Baldwin's performance in Glengarry Glen Ross, while Peter Rainer of New York Magazine said he \"does a series of riffs on Baldwin's aria, and each one is funnier and crueler than the next\"."
-   },
-   {
-    "title": "Anne Heche",
-    "description": "American actress (1969–2022)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Anne_Heche_July_14%2C_2014_%283x4_cropped%29.jpg/330px-Anne_Heche_July_14%2C_2014_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In 2004, Baldwin starred in a revival of Broadway's Twentieth Century about a successful and egomaniacal Broadway director (Baldwin), who has transformed a chorus girl (Anne Heche) into a leading lady."
-   },
-   {
-    "title": "Dustin Hoffman",
-    "description": "American actor (born 1937)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg/330px-Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "She obtained the part of a presidential advisor opposite Robert De Niro and Dustin Hoffman in the political satire Wag the Dog, a role that was originally written for a man."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "Despite this, Fallon went onstage and did well, performing a \"celebrity walk-a-thon\" with impressions of Jerry Seinfeld, Chris Rock, Bill Cosby, and Adam Sandler, an SNL alumnus who had recently left the show."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "In 1994, he co-starred in Airheads with Brendan Fraser and Steve Buscemi."
-   },
-   {
-    "a": 1,
-    "b": 6,
-    "from": 1,
-    "via": "In the film, Sandler plays Danny Meyerowitz, who is unemployed and separated from his wife, and who is experiencing dysfunctional relationships with his brother (Ben Stiller), his sister (Elizabeth Marvel), and his father (Dustin Hoffman)."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "That same year he starred in School Ties with fellow rising actors Matt Damon, Ben Affleck, and Chris O'Donnell as a Jewish star quarterback confronting embedded anti-semitism in private prep school society."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "A.O. Scott of The New York Times felt Affleck had merely \"traced over\" Alec Baldwin's performance in Glengarry Glen Ross, while Peter Rainer of New York Magazine said he \"does a series of riffs on Baldwin's aria, and each one is funnier and crueler than the next\"."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "In 2004, Baldwin starred in a revival of Broadway's Twentieth Century about a successful and egomaniacal Broadway director (Baldwin), who has transformed a chorus girl (Anne Heche) into a leading lady."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "She obtained the part of a presidential advisor opposite Robert De Niro and Dustin Hoffman in the political satire Wag the Dog, a role that was originally written for a man."
-   }
-  ],
-  "solutions": 1
- },
- {
-  "steps": [
-   {
     "title": "Jack Black",
     "description": "American actor, comedian, and musician (born 1969)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg/330px-TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1903,6 +1813,96 @@
     "b": 6,
     "from": 5,
     "via": "In March 2014, Samberg and Newsom purchased the Moorcrest estate in the Beachwood Canyon area of Los Angeles, California, which was associated with various historical figures: in the 1920s, it was owned by the parents of actress Mary Astor; prior to that, Charlie Chaplin rented it."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Whitney Houston",
+    "description": "American singer and actress (1963–2012)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Whitney_Houston_%28cropped3%29.JPEG/330px-Whitney_Houston_%28cropped3%29.JPEG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Darlene Love",
+    "description": "American singer and actress (born 1941)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Darlene_Love_2013.jpg/330px-Darlene_Love_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Aretha Franklin was an \"honorary aunt\" while Darlene Love was Houston's godmother."
+   },
+   {
+    "title": "David Letterman",
+    "description": "American comedian and TV host (born 1947)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Celebration_of_Service_160505-F-HS721-010_%28cropped%29_%28cropped%29.jpg/330px-Celebration_of_Service_160505-F-HS721-010_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1986, Love's second chance came when she was asked to sing \"Christmas (Baby Please Come Home)\" on David Letterman's Christmas show, which became a yearly tradition."
+   },
+   {
+    "title": "Bill Murray",
+    "description": "American actor and comedian (born 1950)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg/330px-Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Late Night with David Letterman debuted February 1, 1982; the first guest was Bill Murray."
+   },
+   {
+    "title": "Jason Schwartzman",
+    "description": "American actor and musician (born 1980)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Jason_Schwartzman_at_the_2026_New_York_Film_Festival-53.jpg/330px-Jason_Schwartzman_at_the_2026_New_York_Film_Festival-53.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He received much critical praise for his role in Wes Anderson's coming of age comedy Rushmore (1998), opposite Jason Schwartzman and Olivia Williams."
+   },
+   {
+    "title": "Kirsten Dunst",
+    "description": "American actress and singer (born 1982)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kirsten_Dunst_Cannes_2016.jpg/330px-Kirsten_Dunst_Cannes_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "It had musical contributions by members of Incubus, as well as appearances by actresses Zooey Deschanel and Kirsten Dunst and Schwartzman's brother Robert."
+   },
+   {
+    "title": "Billy Bob Thornton",
+    "description": "American actor, filmmaker and singer-songwriter (born 1955)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Billy_Bob_Thornton_2017_%28cropped%29.jpg/330px-Billy_Bob_Thornton_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Dunst next co-starred with Billy Bob Thornton, Morgan Freeman and Holly Hunter in the drama Levity (2003), a story of a man who is released on parole and returns to his hometown seeking redemption."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Aretha Franklin was an \"honorary aunt\" while Darlene Love was Houston's godmother."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In 1986, Love's second chance came when she was asked to sing \"Christmas (Baby Please Come Home)\" on David Letterman's Christmas show, which became a yearly tradition."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Late Night with David Letterman debuted February 1, 1982; the first guest was Bill Murray."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "He received much critical praise for his role in Wes Anderson's coming of age comedy Rushmore (1998), opposite Jason Schwartzman and Olivia Williams."
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "from": 3,
+    "via": "Murray received the Best Supporting Actor awards from the New York Film Critics Circle, the National Society of Film Critics, and the Los Angeles Film Critics Association (tying with Billy Bob Thornton for A Simple Plan)."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "It had musical contributions by members of Incubus, as well as appearances by actresses Zooey Deschanel and Kirsten Dunst and Schwartzman's brother Robert."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Dunst next co-starred with Billy Bob Thornton, Morgan Freeman and Holly Hunter in the drama Levity (2003), a story of a man who is released on parole and returns to his hometown seeking redemption."
    }
   ],
   "solutions": 1
