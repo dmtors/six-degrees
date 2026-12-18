@@ -1496,114 +1496,6 @@
  {
   "steps": [
    {
-    "title": "Corey Feldman",
-    "description": "American actor and musician (born 1971)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Corey_Feldman_at_Rose_City_Comic_Con_02.jpg/330px-Corey_Feldman_at_Rose_City_Comic_Con_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Clay Aiken",
-    "description": "American singer, actor and producer (born 1978)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Clay_Aiken_Speaks_2016_Politicon.jpg/330px-Clay_Aiken_Speaks_2016_Politicon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "While eliminated in the Group B finals alongside Clay Aiken and Ruben Studdard as \"Beets\", there were references to his interactions with Jenny McCarthy."
-   },
-   {
-    "title": "Celine Dion",
-    "description": "Canadian singer (born 1968)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/C%C3%A9line_Dion_2012.jpg/330px-C%C3%A9line_Dion_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "The album debuted at number four on the Billboard 200 and tied Céline Dion's record for the highest debut by a holiday album in the history of Billboard magazine."
-   },
-   {
-    "title": "David Foster",
-    "description": "Canadian and American record producer and songwriter (born 1949)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/David_Foster_by_Gage_Skidmore_3.jpg/330px-David_Foster_by_Gage_Skidmore_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "She incorporated the help of producers including Vito Luprano and David Foster."
-   },
-   {
-    "title": "Alice Cooper",
-    "description": "American rock singer (born 1948)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2024_Alice_Cooper_-_by_2eight_-_9SC8435.jpg/330px-2024_Alice_Cooper_-_by_2eight_-_9SC8435.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In the same year, Foster produced From the Inside, a concept album by Alice Cooper."
-   },
-   {
-    "title": "Elton John",
-    "description": "British musician and songwriter (born 1947)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/330px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "The success of the band's single and album, and their tour of 1971, which included their first tour of Europe (audience members reportedly included Elton John and a pre-Ziggy Stardust David Bowie), provided enough encouragement for Warner Bros. to offer the band a new multi-album contract."
-   },
-   {
-    "title": "Buddy Holly",
-    "description": "American musician (1936–1959)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Buddy_Holly_Brunswick_Records.jpg/330px-Buddy_Holly_Brunswick_Records.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Although normal-sighted as a teenager, John began wearing horn-rimmed glasses to imitate Buddy Holly."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "While eliminated in the Group B finals alongside Clay Aiken and Ruben Studdard as \"Beets\", there were references to his interactions with Jenny McCarthy."
-   },
-   {
-    "a": 0,
-    "b": 5,
-    "from": 0,
-    "via": "The ceremony was officiated by television producer Marklen Kennedy, at Elton John's Fizz champagne lounge at Caesars Palace in Las Vegas."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "The album debuted at number four on the Billboard 200 and tied Céline Dion's record for the highest debut by a holiday album in the history of Billboard magazine."
-   },
-   {
-    "a": 1,
-    "b": 3,
-    "from": 1,
-    "via": "On August 8, 2008, Aiken announced, on his personal blog, the birth of his son in North Carolina: \"My dear friend, Jaymes, and I are so excited to announce the birth of Parker Foster Aiken.\" The child's mother, Jaymes Foster, is the sister of record producer David Foster, executive producer of Aiken's last three albums on the RCA label."
-   },
-   {
-    "a": 1,
-    "b": 5,
-    "from": 1,
-    "via": "Aiken made it to the round of 32 before being cut from the show, but he was invited to return for the \"Wild Card\" round; his performance of Elton John's \"Don't Let the Sun Go Down on Me\" sent him on to the final 12 as the viewer's choice."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "She incorporated the help of producers including Vito Luprano and David Foster."
-   },
-   {
-    "a": 2,
-    "b": 5,
-    "from": 5,
-    "via": "Effectively, he and Celine Dion shared performances at Caesars Palace throughout the year; while one performed, the other rested."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "In the same year, Foster produced From the Inside, a concept album by Alice Cooper."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "The success of the band's single and album, and their tour of 1971, which included their first tour of Europe (audience members reportedly included Elton John and a pre-Ziggy Stardust David Bowie), provided enough encouragement for Warner Bros. to offer the band a new multi-album contract."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "Although normal-sighted as a teenager, John began wearing horn-rimmed glasses to imitate Buddy Holly."
-   }
-  ],
-  "solutions": 1
- },
- {
-  "steps": [
-   {
     "title": "Pamela Anderson",
     "description": "Canadian-American actress and model (born 1967)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Pamela_Anderson_2024_Headshot_by_Norman_Wong.jpg/330px-Pamela_Anderson_2024_Headshot_by_Norman_Wong.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1903,6 +1795,90 @@
     "b": 6,
     "from": 5,
     "via": "Dunst next co-starred with Billy Bob Thornton, Morgan Freeman and Holly Hunter in the drama Levity (2003), a story of a man who is released on parole and returns to his hometown seeking redemption."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Fred Armisen",
+    "description": "American comedian and actor (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Fred_Armisen_at_Rock_Center.jpg/330px-Fred_Armisen_at_Rock_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Bill Hader",
+    "description": "American actor and comedian (born 1978)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Bill_Hader_%2829419489470%29_%28cropped%29.jpg/330px-Bill_Hader_%2829419489470%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He and fellow Saturday Night Live alums Bill Hader and Seth Meyers write, produce, and star in the IFC mockumentary series Documentary Now! which premiered in 2015."
+   },
+   {
+    "title": "Ben Affleck",
+    "description": "American actor and filmmaker (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg/330px-Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Stefon was originally a one-shot character on a season-34 sketch where a screenwriter named David Zolesky (played by Ben Affleck) invited his estranged brother Stefon over to pitch a family-friendly sports drama about a college student who bonded with his grandfather so he could try out for the college football team."
+   },
+   {
+    "title": "Paul Newman",
+    "description": "American actor and filmmaker (1925–2008)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Paul_Newman_-_1958.jpg/330px-Paul_Newman_-_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Daphne Merkin of The New Yorker remarked: \"Affleck demonstrates a sexy Paul Newmanish charm and is clearly bound for stardom.\""
+   },
+   {
+    "title": "Elizabeth Taylor",
+    "description": "British and American actress (1932–2011)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Taylor%2C_Elizabeth_posed.jpg/330px-Taylor%2C_Elizabeth_posed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1958, Newman starred in Cat on a Hot Tin Roof opposite Elizabeth Taylor."
+   },
+   {
+    "title": "Conrad Hilton Jr.",
+    "description": "American socialite, hotel heir, and businessman (1926–1969)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Nicky_Hilton_Jr.%2C_1957_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "That same month, Taylor married hotel-chain heir Conrad \"Nicky\" Hilton Jr. in a highly publicized ceremony."
+   },
+   {
+    "title": "Francesca Hilton",
+    "description": "American actress and comedian (1947–2015)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Francesca_Hilton.jpg/330px-Francesca_Hilton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hilton had three younger siblings: Barron, Eric, and Francesca."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "He and fellow Saturday Night Live alums Bill Hader and Seth Meyers write, produce, and star in the IFC mockumentary series Documentary Now! which premiered in 2015."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Stefon was originally a one-shot character on a season-34 sketch where a screenwriter named David Zolesky (played by Ben Affleck) invited his estranged brother Stefon over to pitch a family-friendly sports drama about a college student who bonded with his grandfather so he could try out for the college football team."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Daphne Merkin of The New Yorker remarked: \"Affleck demonstrates a sexy Paul Newmanish charm and is clearly bound for stardom.\""
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "In 1958, Newman starred in Cat on a Hot Tin Roof opposite Elizabeth Taylor."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "That same month, Taylor married hotel-chain heir Conrad \"Nicky\" Hilton Jr. in a highly publicized ceremony."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Hilton had three younger siblings: Barron, Eric, and Francesca."
    }
   ],
   "solutions": 1
