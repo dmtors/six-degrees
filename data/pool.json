@@ -1628,96 +1628,6 @@
  {
   "steps": [
    {
-    "title": "Whitney Houston",
-    "description": "American singer and actress (1963–2012)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Whitney_Houston_%28cropped3%29.JPEG/330px-Whitney_Houston_%28cropped3%29.JPEG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-   },
-   {
-    "title": "Darlene Love",
-    "description": "American singer and actress (born 1941)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Darlene_Love_2013.jpg/330px-Darlene_Love_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Aretha Franklin was an \"honorary aunt\" while Darlene Love was Houston's godmother."
-   },
-   {
-    "title": "David Letterman",
-    "description": "American comedian and TV host (born 1947)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Celebration_of_Service_160505-F-HS721-010_%28cropped%29_%28cropped%29.jpg/330px-Celebration_of_Service_160505-F-HS721-010_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "In 1986, Love's second chance came when she was asked to sing \"Christmas (Baby Please Come Home)\" on David Letterman's Christmas show, which became a yearly tradition."
-   },
-   {
-    "title": "Bill Murray",
-    "description": "American actor and comedian (born 1950)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg/330px-Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Late Night with David Letterman debuted February 1, 1982; the first guest was Bill Murray."
-   },
-   {
-    "title": "Jason Schwartzman",
-    "description": "American actor and musician (born 1980)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Jason_Schwartzman_at_the_2026_New_York_Film_Festival-53.jpg/330px-Jason_Schwartzman_at_the_2026_New_York_Film_Festival-53.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "He received much critical praise for his role in Wes Anderson's coming of age comedy Rushmore (1998), opposite Jason Schwartzman and Olivia Williams."
-   },
-   {
-    "title": "Kirsten Dunst",
-    "description": "American actress and singer (born 1982)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kirsten_Dunst_Cannes_2016.jpg/330px-Kirsten_Dunst_Cannes_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "It had musical contributions by members of Incubus, as well as appearances by actresses Zooey Deschanel and Kirsten Dunst and Schwartzman's brother Robert."
-   },
-   {
-    "title": "Billy Bob Thornton",
-    "description": "American actor, filmmaker and singer-songwriter (born 1955)",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Billy_Bob_Thornton_2017_%28cropped%29.jpg/330px-Billy_Bob_Thornton_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "via": "Dunst next co-starred with Billy Bob Thornton, Morgan Freeman and Holly Hunter in the drama Levity (2003), a story of a man who is released on parole and returns to his hometown seeking redemption."
-   }
-  ],
-  "links": [
-   {
-    "a": 0,
-    "b": 1,
-    "from": 0,
-    "via": "Aretha Franklin was an \"honorary aunt\" while Darlene Love was Houston's godmother."
-   },
-   {
-    "a": 1,
-    "b": 2,
-    "from": 1,
-    "via": "In 1986, Love's second chance came when she was asked to sing \"Christmas (Baby Please Come Home)\" on David Letterman's Christmas show, which became a yearly tradition."
-   },
-   {
-    "a": 2,
-    "b": 3,
-    "from": 2,
-    "via": "Late Night with David Letterman debuted February 1, 1982; the first guest was Bill Murray."
-   },
-   {
-    "a": 3,
-    "b": 4,
-    "from": 3,
-    "via": "He received much critical praise for his role in Wes Anderson's coming of age comedy Rushmore (1998), opposite Jason Schwartzman and Olivia Williams."
-   },
-   {
-    "a": 3,
-    "b": 6,
-    "from": 3,
-    "via": "Murray received the Best Supporting Actor awards from the New York Film Critics Circle, the National Society of Film Critics, and the Los Angeles Film Critics Association (tying with Billy Bob Thornton for A Simple Plan)."
-   },
-   {
-    "a": 4,
-    "b": 5,
-    "from": 4,
-    "via": "It had musical contributions by members of Incubus, as well as appearances by actresses Zooey Deschanel and Kirsten Dunst and Schwartzman's brother Robert."
-   },
-   {
-    "a": 5,
-    "b": 6,
-    "from": 5,
-    "via": "Dunst next co-starred with Billy Bob Thornton, Morgan Freeman and Holly Hunter in the drama Levity (2003), a story of a man who is released on parole and returns to his hometown seeking redemption."
-   }
-  ],
-  "solutions": 1
- },
- {
-  "steps": [
-   {
     "title": "Fred Armisen",
     "description": "American comedian and actor (born 1966)",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Fred_Armisen_at_Rock_Center.jpg/330px-Fred_Armisen_at_Rock_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
@@ -1882,5 +1792,101 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "AnnaSophia Robb",
+    "description": "American actress, model, and singer (born 1993)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/AnnaSophia_Robb_%2840904161883%29_%28cropped%29.jpg/330px-AnnaSophia_Robb_%2840904161883%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Josh Hutcherson",
+    "description": "American actor (born 1992)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Josh_Hutcherson_by_Gage_Skidmore_2.jpg/330px-Josh_Hutcherson_by_Gage_Skidmore_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Robb played Leslie Burke in Bridge to Terabithia with Josh Hutcherson, which opened in U.S. theaters on February 16, 2007."
+   },
+   {
+    "title": "Billy Crystal",
+    "description": "American comedian and actor (born 1948)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Billy_Crystal_by_Gage_Skidmore.jpg/330px-Billy_Crystal_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In the animated fantasy film Howl's Moving Castle, he voiced the character of Markl, working alongside two other lead characters Christian Bale and Billy Crystal."
+   },
+   {
+    "title": "Christopher Guest",
+    "description": "American and British director and actor (born 1948)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Christopher_Guest_2016.jpg/330px-Christopher_Guest_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "One of his instructors was Martin Scorsese, while Oliver Stone and Christopher Guest were among his classmates."
+   },
+   {
+    "title": "Brian Doyle-Murray",
+    "description": "American actor (born 1945)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Brian_Doyle_Murray_-_Christmas_Under_Wraps_2014_%28QpcpZ_AHy8M%29.jpg/330px-Brian_Doyle_Murray_-_Christmas_Under_Wraps_2014_%28QpcpZ_AHy8M%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Along with Bill Murray, Brian Doyle-Murray, and others, Guest was one of the \"Prime Time Players\" on Saturday Night Live with Howard Cosell."
+   },
+   {
+    "title": "John Belushi",
+    "description": "American comedian and actor (1949–1982)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/John_Belushi_at_the_32nd_Annual_Radio_and_Television_Correspondents_Association_Dinner_-_NARA_-_30805929.jpg/330px-John_Belushi_at_the_32nd_Annual_Radio_and_Television_Correspondents_Association_Dinner_-_NARA_-_30805929.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Co-workers on the Radio Hour included Richard Belzer, John Belushi, Gilda Radner, Harold Ramis, and younger brother Bill."
+   },
+   {
+    "title": "Dan Aykroyd",
+    "description": "Canadian and American actor and musician (born 1952)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Dan_Aykroyd_cropped.jpg/330px-Dan_Aykroyd_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "During a trip to Toronto in 1974, Belushi met Dan Aykroyd."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Robb played Leslie Burke in Bridge to Terabithia with Josh Hutcherson, which opened in U.S. theaters on February 16, 2007."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In the animated fantasy film Howl's Moving Castle, he voiced the character of Markl, working alongside two other lead characters Christian Bale and Billy Crystal."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "One of his instructors was Martin Scorsese, while Oliver Stone and Christopher Guest were among his classmates."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Along with Bill Murray, Brian Doyle-Murray, and others, Guest was one of the \"Prime Time Players\" on Saturday Night Live with Howard Cosell."
+   },
+   {
+    "a": 3,
+    "b": 5,
+    "from": 3,
+    "via": "He was featured alongside Chevy Chase and John Belushi in the off-Broadway revue National Lampoon's Lemmings."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Co-workers on the Radio Hour included Richard Belzer, John Belushi, Gilda Radner, Harold Ramis, and younger brother Bill."
+   },
+   {
+    "a": 4,
+    "b": 6,
+    "from": 6,
+    "via": "In 2009, Aykroyd and Ramis wrote and appeared in Ghostbusters: The Video Game, which also featured Bill Murray, Ernie Hudson, Annie Potts, William Atherton, and Brian Doyle-Murray."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "During a trip to Toronto in 1974, Belushi met Dan Aykroyd."
+   }
+  ],
+  "solutions": 2
  }
 ]
