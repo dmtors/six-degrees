@@ -6911,5 +6911,114 @@
    }
   ],
   "solutions": 2
+ },
+ {
+  "date": "2027-01-21",
+  "steps": [
+   {
+    "title": "Clint Eastwood",
+    "description": "American actor and filmmaker (born 1930)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Eli Wallach",
+    "description": "American actor (1915–2014)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Eli_Wallach_-_publicity.jpg/330px-Eli_Wallach_-_publicity.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Lee Van Cleef returned as a ruthless fortune seeker, with Eli Wallach portraying the Mexican bandit Tuco Ramirez."
+   },
+   {
+    "title": "Henry Fonda",
+    "description": "American actor (1905–1982)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Henry_Fonda_in_Warlock.jpg/330px-Henry_Fonda_in_Warlock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "At one point, Henry Fonda had asked Wallach whether he himself should accept a part offered to him to act in a similar Western, Once Upon a Time in the West (1968), which would also be directed by Leone."
+   },
+   {
+    "title": "John Wayne",
+    "description": "American actor (1907–1979)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/John_Wayne_-_still_portrait.jpg/330px-John_Wayne_-_still_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1948 he appeared in a subsequent Argosy/Ford production, Fort Apache, as a rigid Army colonel, along with John Wayne and Shirley Temple in her first adult role."
+   },
+   {
+    "title": "Gregory Peck",
+    "description": "American actor (1916–2003)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Gregory_Peck_1948.jpg/330px-Gregory_Peck_1948.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Wayne lost the leading role of Jimmy Ringo in The Gunfighter (1950) to Gregory Peck because he refused to work for Columbia Pictures."
+   },
+   {
+    "title": "Ava Gardner",
+    "description": "American actress (1922–1990)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ava-Gardner-in-Stockholm-1954-391767746470.jpg/330px-Ava-Gardner-in-Stockholm-1954-391767746470.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "A year later, Peck was paired with Ava Gardner for their first of three films together in The Great Sinner (1949), a period drama-romance where a Russian writer, Peck, becomes addicted to gambling while helping Gardner and her father pay back their debts."
+   },
+   {
+    "title": "Charlton Heston",
+    "description": "American actor (1923–2008)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/CharltonHestonCivilRightsMarch1963Retouched.jpg/330px-CharltonHestonCivilRightsMarch1963Retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She was billed between Charlton Heston and David Niven for 55 Days at Peking (1963), which was set in China during the Boxer Rebellion in 1900."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Lee Van Cleef returned as a ruthless fortune seeker, with Eli Wallach portraying the Mexican bandit Tuco Ramirez."
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "from": 2,
+    "via": "After initially turning down the role, he was convinced to accept it by actor Eli Wallach and director Sergio Leone (who had previously tried to hire him to portray the Man with No Name in his Dollars Trilogy, a role that was later taken on by Clint Eastwood), who flew from Italy to the United States to persuade him to take the part."
+   },
+   {
+    "a": 0,
+    "b": 3,
+    "from": 0,
+    "via": "John Wayne, who had declined a role in the film, sent a letter to Eastwood soon after the film's release in which he complained that \"The townspeople did not represent the true spirit of the American pioneer, the spirit that made America great.\""
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "At one point, Henry Fonda had asked Wallach whether he himself should accept a part offered to him to act in a similar Western, Once Upon a Time in the West (1968), which would also be directed by Leone."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "In 1948 he appeared in a subsequent Argosy/Ford production, Fort Apache, as a rigid Army colonel, along with John Wayne and Shirley Temple in her first adult role."
+   },
+   {
+    "a": 2,
+    "b": 5,
+    "from": 2,
+    "via": "He also acted in the global disaster film Meteor (his second role as a sitting President of the United States after Fail-Safe), with Sean Connery, Natalie Wood, and Karl Malden, and the Canadian production City on Fire, which also featured Shelley Winters and Ava Gardner."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Wayne lost the leading role of Jimmy Ringo in The Gunfighter (1950) to Gregory Peck because he refused to work for Columbia Pictures."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "A year later, Peck was paired with Ava Gardner for their first of three films together in The Great Sinner (1949), a period drama-romance where a Russian writer, Peck, becomes addicted to gambling while helping Gardner and her father pay back their debts."
+   },
+   {
+    "a": 4,
+    "b": 6,
+    "from": 4,
+    "via": "The stellar cast included Jean Simmons, Carrol Baker, Chuck Connors, Charlton Heston and Burl Ives; Ives won the Academy Award for Best Supporting Actor for his intense performance."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "She was billed between Charlton Heston and David Niven for 55 Days at Peking (1963), which was set in China during the Boxer Rebellion in 1900."
+   }
+  ],
+  "solutions": 1
  }
 ]

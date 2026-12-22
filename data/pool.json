@@ -1876,5 +1876,1025 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "David Fincher",
+    "description": "American filmmaker (born 1962)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/TheKillerBFILFF051023_%288_of_22%29_%2853255176376%29_%28cropped2%29.jpg/330px-TheKillerBFILFF051023_%288_of_22%29_%2853255176376%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Daniel Craig",
+    "description": "English actor (born 1968)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Daniel_Craig_TIFF_2025_Red_Carpet_%28cropped%29.jpg/330px-Daniel_Craig_TIFF_2025_Red_Carpet_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Featuring Daniel Craig as journalist Mikael Blomkvist and Rooney Mara as Lisbeth Salander, it follows Blomkvist's investigation to solve what happened to a woman from a wealthy family who disappeared four decades ago."
+   },
+   {
+    "title": "Angelina Jolie",
+    "description": "American actress (born 1975)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Angelina_Jolie-643531_%28cropped%29.jpg/330px-Angelina_Jolie-643531_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Craig played the love interest of Angelina Jolie's character Lara Croft in Lara Croft: Tomb Raider (2001), based on the video game series Tomb Raider."
+   },
+   {
+    "title": "Cate Blanchett",
+    "description": "Australian actor (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Cate_Blanchett-63298_%28cropped_2%29.jpg/330px-Cate_Blanchett-63298_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1999, Jolie starred in the comedy-drama Pushing Tin, alongside John Cusack, Billy Bob Thornton, and Cate Blanchett."
+   },
+   {
+    "title": "Billy Bob Thornton",
+    "description": "American actor, filmmaker and singer-songwriter (born 1955)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Billy_Bob_Thornton_2017_%28cropped%29.jpg/330px-Billy_Bob_Thornton_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Bandits marked Blanchett's first notable foray into the comedy genre, with Ben Falk of the BBC declaring her and co-star Billy Bob Thornton \"a real find as comedians\" and calling her performance as an unsatisfied housewife caught between two escaped convicts \"unhinged, though undeniably sexy\"."
+   },
+   {
+    "title": "Adam Sandler",
+    "description": "American comedian and actor (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg/330px-Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1989, he appeared as an angry heckler in Adam Sandler's debut film Going Overboard, and in 1992, he played the role of the villain in One False Move, which he also co-wrote with Tom Epperson."
+   },
+   {
+    "title": "Bradley Cooper",
+    "description": "American actor and filmmaker (born 1975)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bradley_Cooper_Is_This_Thing_On-41_%28cropped%29.jpg/330px-Bradley_Cooper_Is_This_Thing_On-41_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He was considered for the voice of Rocket Raccoon in Marvel's Guardians of the Galaxy but Bradley Cooper was cast instead."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Featuring Daniel Craig as journalist Mikael Blomkvist and Rooney Mara as Lisbeth Salander, it follows Blomkvist's investigation to solve what happened to a woman from a wealthy family who disappeared four decades ago."
+   },
+   {
+    "a": 0,
+    "b": 3,
+    "from": 0,
+    "via": "The romantic-drama marked Fincher's third collaboration with Pitt, who stars opposite Cate Blanchett."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Craig played the love interest of Angelina Jolie's character Lara Croft in Lara Croft: Tomb Raider (2001), based on the video game series Tomb Raider."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "In 1999, Jolie starred in the comedy-drama Pushing Tin, alongside John Cusack, Billy Bob Thornton, and Cate Blanchett."
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "from": 2,
+    "via": "In 1999, Jolie starred in the comedy-drama Pushing Tin, alongside John Cusack, Billy Bob Thornton, and Cate Blanchett."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Bandits marked Blanchett's first notable foray into the comedy genre, with Ben Falk of the BBC declaring her and co-star Billy Bob Thornton \"a real find as comedians\" and calling her performance as an unsatisfied housewife caught between two escaped convicts \"unhinged, though undeniably sexy\"."
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "from": 3,
+    "via": "In 2021, Blanchett starred alongside Bradley Cooper in Guillermo del Toro's film adaptation of Nightmare Alley, which was released to positive reviews."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 1989, he appeared as an angry heckler in Adam Sandler's debut film Going Overboard, and in 1992, he played the role of the villain in One False Move, which he also co-wrote with Tom Epperson."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "He was considered for the voice of Rocket Raccoon in Marvel's Guardians of the Galaxy but Bradley Cooper was cast instead."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Bobby Darin",
+    "description": "American musician, singer and actor (1936–1973)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bobby_Darin_1959.JPG/330px-Bobby_Darin_1959.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Darren McGavin",
+    "description": "American actor (1922–2006)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Darren_McGavin_%22Riverboat%22_%281960_NBC_press_photo%29.jpg/330px-Darren_McGavin_%22Riverboat%22_%281960_NBC_press_photo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "According to another version, he adapted it from the first name of actor Darren McGavin, TV's Mike Hammer."
+   },
+   {
+    "title": "Dean Martin",
+    "description": "American singer and actor (1917–1995)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dean_Martin_1958.jpg/330px-Dean_Martin_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "When Martin and Lewis broke up, McGavin played the role originally earmarked for Dean Martin in The Delicate Delinquent, Jerry Lewis's first solo film."
+   },
+   {
+    "title": "Brad Pitt",
+    "description": "American actor (born 1963)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brad_Pitt-69858.jpg/330px-Brad_Pitt-69858.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Posthumously, the Rat Pack has experienced a popular revival, inspiring the George Clooney/Brad Pitt Ocean's Trilogy."
+   },
+   {
+    "title": "Anthony Hopkins",
+    "description": "Welsh actor (born 1937)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg/330px-Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He portrays Tristan Ludlow, son of Colonel William Ludlow (Anthony Hopkins)."
+   },
+   {
+    "title": "Colin Firth",
+    "description": "English actor and producer (born 1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Colin_Firth_%2836124162705%29_%28cropped%29.jpg/330px-Colin_Firth_%2836124162705%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1985, Hopkins starred opposite Colin Firth in the Arthur Schnitzler play The Lonely Road at The Old Vic in London."
+   },
+   {
+    "title": "Aishwarya Rai",
+    "description": "Indian actress (born 1973)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Aishwarya_Rai_Cannes_2017.jpg/330px-Aishwarya_Rai_Cannes_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Other films from this time included Then She Found Me (2007) with Helen Hunt and The Last Legion (2007) with Aishwarya Rai."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "According to another version, he adapted it from the first name of actor Darren McGavin, TV's Mike Hammer."
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "from": 0,
+    "via": "\"Things\" was sung by Dean Martin in the 1967 TV special Movin' With Nancy, starring Nancy Sinatra."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "When Martin and Lewis broke up, McGavin played the role originally earmarked for Dean Martin in The Delicate Delinquent, Jerry Lewis's first solo film."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Posthumously, the Rat Pack has experienced a popular revival, inspiring the George Clooney/Brad Pitt Ocean's Trilogy."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "He portrays Tristan Ludlow, son of Colonel William Ludlow (Anthony Hopkins)."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 1985, Hopkins starred opposite Colin Firth in the Arthur Schnitzler play The Lonely Road at The Old Vic in London."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Other films from this time included Then She Found Me (2007) with Helen Hunt and The Last Legion (2007) with Aishwarya Rai."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Jackie Chan",
+    "description": "Hong Kong martial artist and actor (born 1954)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jackie_Chan_%283x4_cropped%29.jpg/330px-Jackie_Chan_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Burt Reynolds",
+    "description": "American actor (1936–2018)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/BurtReynolds_%28cropped%29.jpg/330px-BurtReynolds_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Despite being largely ignored by North American audiences in favour of established American actors such as Burt Reynolds, Chan was impressed by the outtakes shown at the closing credits, inspiring him to include the same device in his future films."
+   },
+   {
+    "title": "Elliott Gould",
+    "description": "American actor (born 1938)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Elliott_Gould_-_1986.jpg/330px-Elliott_Gould_-_1986.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Reynolds declined the leading role for the film M*A*S*H (1970), which went to Elliott Gould."
+   },
+   {
+    "title": "Candice Bergen",
+    "description": "American actress (born 1946)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/CandiceBergen-byPhilipRomano.jpg/330px-CandiceBergen-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Candice Bergen also stars as his girlfriend."
+   },
+   {
+    "title": "Gwyneth Paltrow",
+    "description": "American actress and businesswoman (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Gwyneth_Paltrow_-_Marty_Supreme.jpg/330px-Gwyneth_Paltrow_-_Marty_Supreme.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She also appeared in films including Miss Congeniality (2000), where she played veteran pageant host Kathy Morningside; portrayed the mayor of New York in Sweet Home Alabama (2002); and appeared in the Gwyneth Paltrow flight-attendant comedy, View from the Top (2003)."
+   },
+   {
+    "title": "Ben Affleck",
+    "description": "American actor and filmmaker (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg/330px-Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Also in 2000, Paltrow co-starred with Ben Affleck in the moderately successful romantic drama Bounce as Abby Janello."
+   },
+   {
+    "title": "Casey Affleck",
+    "description": "American actor (born 1975)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Casey_Affleck_at_the_83rd_Venice_International_Film_Festival.jpg/330px-Casey_Affleck_at_the_83rd_Venice_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "When he was three, his family moved to Falmouth, Massachusetts, where his brother Casey was born, before settling in Cambridge."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Despite being largely ignored by North American audiences in favour of established American actors such as Burt Reynolds, Chan was impressed by the outtakes shown at the closing credits, inspiring him to include the same device in his future films."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Reynolds declined the leading role for the film M*A*S*H (1970), which went to Elliott Gould."
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "from": 1,
+    "via": "Reynolds tried a change of pace with Starting Over (1979), a romantic comedy, co-starring Jill Clayburgh and Candice Bergen."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Candice Bergen also stars as his girlfriend."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "She also appeared in films including Miss Congeniality (2000), where she played veteran pageant host Kathy Morningside; portrayed the mayor of New York in Sweet Home Alabama (2002); and appeared in the Gwyneth Paltrow flight-attendant comedy, View from the Top (2003)."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Also in 2000, Paltrow co-starred with Ben Affleck in the moderately successful romantic drama Bounce as Abby Janello."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "When he was three, his family moved to Falmouth, Massachusetts, where his brother Casey was born, before settling in Cambridge."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Kirsten Dunst",
+    "description": "American actress and singer (born 1982)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kirsten_Dunst_Cannes_2016.jpg/330px-Kirsten_Dunst_Cannes_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Dustin Hoffman",
+    "description": "American actor (born 1937)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg/330px-Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1997, Dunst voiced Young Anastasia in the animated musical film Anastasia and appeared in the black comedy film Wag the Dog with Robert De Niro and Dustin Hoffman."
+   },
+   {
+    "title": "Gene Hackman",
+    "description": "American actor (1930–2025)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gene_Hackman_in_the_White_House%2C_1987.jpg/330px-Gene_Hackman_in_the_White_House%2C_1987.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hoffman's first acting role was at the Pasadena Playhouse, alongside future Academy Award–winner Gene Hackman."
+   },
+   {
+    "title": "Al Pacino",
+    "description": "American actor (born 1940)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg/330px-Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He also starred in the road comedy-drama Scarecrow (1973) alongside Al Pacino, which was Hackman's favorite role of his career and won the Palme d'Or at the Cannes Film Festival."
+   },
+   {
+    "title": "Jack Nicholson",
+    "description": "American actor and filmmaker (born 1937)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Jack_Nicholson_2002.jpg/330px-Jack_Nicholson_2002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Although Jack Nicholson, Robert Redford, Warren Beatty, and the little-known Robert De Niro tried out for the part, Coppola selected Pacino, to the dismay of studio executives who wanted someone better known."
+   },
+   {
+    "title": "Henry Fonda",
+    "description": "American actor (1905–1982)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Henry_Fonda_in_Warlock.jpg/330px-Henry_Fonda_in_Warlock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "There is James Cagney, Spencer Tracy, Humphrey Bogart, and Henry Fonda."
+   },
+   {
+    "title": "Jack Lemmon",
+    "description": "American actor (1925–2001)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Jack_Lemmon_-_1968.jpg/330px-Jack_Lemmon_-_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "After an eight-year absence from films, he starred in the same role in the Mister Roberts (1955 film) version of Mister Roberts with James Cagney, William Powell, and Jack Lemmon, continuing a pattern of bringing his acclaimed stage roles to life on the big screen."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In 1997, Dunst voiced Young Anastasia in the animated musical film Anastasia and appeared in the black comedy film Wag the Dog with Robert De Niro and Dustin Hoffman."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Hoffman's first acting role was at the Pasadena Playhouse, alongside future Academy Award–winner Gene Hackman."
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "from": 1,
+    "via": "In 1983, Hoffman became a major donor for The Mirror Theater Ltd, alongside Paul Newman and Al Pacino, matching a grant from Laurance Rockefeller."
+   },
+   {
+    "a": 1,
+    "b": 4,
+    "from": 1,
+    "via": "David Thomson of The Guardian described Hoffman as \"a central figure of the late 60s, 70s and 80s\" adding, \"He is a part of what has turned out a very ambiguous vintage: it also includes Jack Nicholson, Robert Redford, Warren Beatty and Woody Allen, actors who cannot quite make up their minds whether they are adorable still or national treasures.\""
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "He also starred in the road comedy-drama Scarecrow (1973) alongside Al Pacino, which was Hackman's favorite role of his career and won the Palme d'Or at the Cannes Film Festival."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Although Jack Nicholson, Robert Redford, Warren Beatty, and the little-known Robert De Niro tried out for the part, Coppola selected Pacino, to the dismay of studio executives who wanted someone better known."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "There is James Cagney, Spencer Tracy, Humphrey Bogart, and Henry Fonda."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "After an eight-year absence from films, he starred in the same role in the Mister Roberts (1955 film) version of Mister Roberts with James Cagney, William Powell, and Jack Lemmon, continuing a pattern of bringing his acclaimed stage roles to life on the big screen."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Jamie Foxx",
+    "description": "American comedian, actor and singer (born 1967)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/TIFF_2019_jamie_foxx_%28cropped%29.jpg/330px-TIFF_2019_jamie_foxx_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Gerard Butler",
+    "description": "Scottish actor and film producer (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Gerard_Butler_%2829681162176%29.jpg/330px-Gerard_Butler_%2829681162176%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "A few months later in October 2009, he played a starring role alongside Gerard Butler in the thriller Law Abiding Citizen."
+   },
+   {
+    "title": "Jennifer Aniston",
+    "description": "American actress (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/JenniferAnistonHWoFFeb2012.jpg/330px-JenniferAnistonHWoFFeb2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2010, he starred in the action/comedy The Bounty Hunter with Jennifer Aniston, and did voice acting for the 2010 animated film How to Train Your Dragon as Stoick the Vast."
+   },
+   {
+    "title": "Courteney Cox",
+    "description": "American actress and producer (born 1964)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Courteney_Cox_%2710_PaleyFest.jpg/330px-Courteney_Cox_%2710_PaleyFest.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The producer wanted Aniston to audition for the role of Monica Geller, but Courteney Cox was deemed more suitable, and Aniston was cast as Rachel Green."
+   },
+   {
+    "title": "Elisha Cuthbert",
+    "description": "Canadian actress (born 1982)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Elisha_Cuthbert_at_2015_TCA_%28cropped%29.jpg/330px-Elisha_Cuthbert_at_2015_TCA_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2014, Cox directed and produced the black comedy film Just Before I Go, starring Seann William Scott and Elisha Cuthbert."
+   },
+   {
+    "title": "Christian Slater",
+    "description": "American actor (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Christian_Slater_by_Gage_Skidmore.jpg/330px-Christian_Slater_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In He Was a Quiet Man, Cuthbert played Vanessa, a quadriplegic; she starred alongside Christian Slater."
+   },
+   {
+    "title": "Cameron Diaz",
+    "description": "American actress (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg/330px-Cameron_Diaz_at_WWD_Style_Awards_2026-1998.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The same year, he also starred in the dark comedy Very Bad Things opposite Cameron Diaz."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "A few months later in October 2009, he played a starring role alongside Gerard Butler in the thriller Law Abiding Citizen."
+   },
+   {
+    "a": 0,
+    "b": 6,
+    "from": 6,
+    "via": "Her final film that year was the film adaptation Annie, co-starring Quvenzhané Wallis, Jamie Foxx, and Rose Byrne."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In 2010, he starred in the action/comedy The Bounty Hunter with Jennifer Aniston, and did voice acting for the 2010 animated film How to Train Your Dragon as Stoick the Vast."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "The producer wanted Aniston to audition for the role of Monica Geller, but Courteney Cox was deemed more suitable, and Aniston was cast as Rachel Green."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "In 2014, Cox directed and produced the black comedy film Just Before I Go, starring Seann William Scott and Elisha Cuthbert."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In He Was a Quiet Man, Cuthbert played Vanessa, a quadriplegic; she starred alongside Christian Slater."
+   },
+   {
+    "a": 4,
+    "b": 6,
+    "from": 4,
+    "via": "Ebert wrote that he saw Cuthbert's character as \"quite the most unpleasant character I have seen in some time.\" The View London said: \"Cuthbert is surprisingly good, too – aside from being drop dead gorgeous, she also proves herself a capable comic actress in the Cameron Diaz mould\"."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "The same year, he also starred in the dark comedy Very Bad Things opposite Cameron Diaz."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Billy Ray Cyrus",
+    "description": "American country singer and actor (born 1961)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Billy_Ray_Cyrus_2019.jpg/330px-Billy_Ray_Cyrus_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Billy Idol",
+    "description": "English singer (born 1955)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Billy_Idol_Lucca_2023.jpg/330px-Billy_Idol_Lucca_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Also in 2006, Billy Ray appeared with metal-rock group Metal Skool (now Steel Panther), and performed several songs including \"Rebel Yell\" by Billy Idol, and the song \"I Want My Mullet Back\", which appears on Wanna Be Your Joe."
+   },
+   {
+    "title": "Adam Sandler",
+    "description": "American comedian and actor (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg/330px-Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Idol played Lee Turner in the 1996 film Mad Dog Time, he also made a cameo appearance as himself in the 1998 film The Wedding Singer with Adam Sandler, in which Idol played a pivotal role in the plot."
+   },
+   {
+    "title": "Chris Rock",
+    "description": "American comedian, actor, and filmmaker (born 1965)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Chris_Rock.jpg/330px-Chris_Rock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2018, Sandler starred in the Netflix film The Week Of alongside Chris Rock."
+   },
+   {
+    "title": "Anthony Hopkins",
+    "description": "Welsh actor (born 1937)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg/330px-Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He also went on to star in films like The Longest Yard (2005) opposite Sandler, and the action comedy film Bad Company (2002) opposite Anthony Hopkins."
+   },
+   {
+    "title": "Colin Firth",
+    "description": "English actor and producer (born 1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Colin_Firth_%2836124162705%29_%28cropped%29.jpg/330px-Colin_Firth_%2836124162705%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1985, Hopkins starred opposite Colin Firth in the Arthur Schnitzler play The Lonely Road at The Old Vic in London."
+   },
+   {
+    "title": "Amanda Bynes",
+    "description": "American former actress (born 1986)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Amanda_Bynes_on_the_Red_Carpet_%28cropped2%29.jpg/330px-Amanda_Bynes_on_the_Red_Carpet_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He starred as Amanda Bynes' character's father in the 2003 teen comedy What A Girl Wants, which was based on the play The Reluctant Debutante."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Also in 2006, Billy Ray appeared with metal-rock group Metal Skool (now Steel Panther), and performed several songs including \"Rebel Yell\" by Billy Idol, and the song \"I Want My Mullet Back\", which appears on Wanna Be Your Joe."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Idol played Lee Turner in the 1996 film Mad Dog Time, he also made a cameo appearance as himself in the 1998 film The Wedding Singer with Adam Sandler, in which Idol played a pivotal role in the plot."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "In 2018, Sandler starred in the Netflix film The Week Of alongside Chris Rock."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "He also went on to star in films like The Longest Yard (2005) opposite Sandler, and the action comedy film Bad Company (2002) opposite Anthony Hopkins."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 1985, Hopkins starred opposite Colin Firth in the Arthur Schnitzler play The Lonely Road at The Old Vic in London."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "He starred as Amanda Bynes' character's father in the 2003 teen comedy What A Girl Wants, which was based on the play The Reluctant Debutante."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Justin Timberlake",
+    "description": "American singer, songwriter, and actor (born 1981)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Justin_Timberlake_by_Gage_Skidmore.jpg/330px-Justin_Timberlake_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Ashton Kutcher",
+    "description": "American actor (born 1978)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ashton_Kutcher_-_2023_-_P060603-362041_%28cropped%29.jpg/330px-Ashton_Kutcher_-_2023_-_P060603-362041_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Near the end of 2002, Timberlake was the first celebrity to appear on Punk'd, a \"candid camera\" type show created by Ashton Kutcher to trick celebrities."
+   },
+   {
+    "title": "Brittany Murphy",
+    "description": "American actress and singer (1977–2009)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Brittany_Murphy.jpg/330px-Brittany_Murphy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In late 2002, he began dating Brittany Murphy, his co-star in Just Married."
+   },
+   {
+    "title": "Dakota Fanning",
+    "description": "American actress (born 1994)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Dakota_Fanning_SAG_AWARDS_2020.jpg/330px-Dakota_Fanning_SAG_AWARDS_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She appeared alongside Dakota Fanning in Uptown Girls (2003), playing Molly Gunn, a twenty-two-year-old girl whose deceased father was a musician."
+   },
+   {
+    "title": "Denzel Washington",
+    "description": "American actor (born 1954)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg/330px-Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2004, Fanning appeared in Man on Fire as Pita, a nine-year-old who wins over the heart of a retired mercenary (Denzel Washington) hired to protect her from kidnappers."
+   },
+   {
+    "title": "Angelina Jolie",
+    "description": "American actress (born 1975)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Angelina_Jolie-643531_%28cropped%29.jpg/330px-Angelina_Jolie-643531_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1999, Washington acted alongside Angelina Jolie in the crime thriller The Bone Collector."
+   },
+   {
+    "title": "Billy Bob Thornton",
+    "description": "American actor, filmmaker and singer-songwriter (born 1955)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Billy_Bob_Thornton_2017_%28cropped%29.jpg/330px-Billy_Bob_Thornton_2017_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1999, Jolie starred in the comedy-drama Pushing Tin, alongside John Cusack, Billy Bob Thornton, and Cate Blanchett."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Near the end of 2002, Timberlake was the first celebrity to appear on Punk'd, a \"candid camera\" type show created by Ashton Kutcher to trick celebrities."
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "from": 2,
+    "via": "During the last three and a half years of her life, she, her mother, and Monjack moved in together in the same mansion that Britney Spears and Justin Timberlake had lived in, and she kept much of her old furniture."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In late 2002, he began dating Brittany Murphy, his co-star in Just Married."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "She appeared alongside Dakota Fanning in Uptown Girls (2003), playing Molly Gunn, a twenty-two-year-old girl whose deceased father was a musician."
+   },
+   {
+    "a": 2,
+    "b": 5,
+    "from": 2,
+    "via": "Her performance was praised by Variety reviewer David Kronke, stating that she \"brought a strange but intriguing ethereal quality to her performance.\" That same year she had a supporting role in James Mangold's Girl, Interrupted, as a troubled psychiatric patient alongside Winona Ryder and Angelina Jolie."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "In 2004, Fanning appeared in Man on Fire as Pita, a nine-year-old who wins over the heart of a retired mercenary (Denzel Washington) hired to protect her from kidnappers."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 1999, Washington acted alongside Angelina Jolie in the crime thriller The Bone Collector."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "In 1999, Jolie starred in the comedy-drama Pushing Tin, alongside John Cusack, Billy Bob Thornton, and Cate Blanchett."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Nicolas Cage",
+    "description": "American actor (born 1964)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg/330px-Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Al Pacino",
+    "description": "American actor (born 1940)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg/330px-Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "By this stage of his career, Coppola had already directed Marlon Brando, Al Pacino, Gene Hackman and Robert De Niro."
+   },
+   {
+    "title": "Dustin Hoffman",
+    "description": "American actor (born 1937)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg/330px-Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He lost out that year to Dustin Hoffman in Kramer vs. Kramer—a role that Pacino had declined."
+   },
+   {
+    "title": "Bette Midler",
+    "description": "American actress and singer (born 1945)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bette_Midler_2021_Kennedy_Center_Honors_%28cropped%29.jpg/330px-Bette_Midler_2021_Kennedy_Center_Honors_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hoffman composed a song called \"Shoot the Breeze\", alongside Bette Midler who wrote the words."
+   },
+   {
+    "title": "Bob Dylan",
+    "description": "American singer-songwriter (born 1941)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29_%28cropped%29.jpg/330px-DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "During those four years, she concentrated on her music career and in 1983, released the album No Frills, produced by Chuck Plotkin, who was best known for his work with Bob Dylan and Bruce Springsteen."
+   },
+   {
+    "title": "George Harrison",
+    "description": "English musician (1943–2001)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/George-wa-portrait.jpg/330px-George-wa-portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "George Harrison said: \"We just played it, just wore it out."
+   },
+   {
+    "title": "Eric Clapton",
+    "description": "English musician (born 1945)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/ClaptonGingerEventim170220-38_%28cropped%29.jpg/330px-ClaptonGingerEventim170220-38_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Harrison's four songwriting contributions to the double album included \"While My Guitar Gently Weeps\", which featured Eric Clapton on lead guitar, and the horn-driven \"Savoy Truffle\"."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "By this stage of his career, Coppola had already directed Marlon Brando, Al Pacino, Gene Hackman and Robert De Niro."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "He lost out that year to Dustin Hoffman in Kramer vs. Kramer—a role that Pacino had declined."
+   },
+   {
+    "a": 1,
+    "b": 4,
+    "from": 1,
+    "via": "Bob Dylan also referenced the actor on his 2020 album Rough and Rowdy Ways, singing on the track \"My Own Version of You\": \"I'll take the Scarface Pacino and the Godfather Brando / Mix 'em up in a tank and get a robot commando.\""
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Hoffman composed a song called \"Shoot the Breeze\", alongside Bette Midler who wrote the words."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "During those four years, she concentrated on her music career and in 1983, released the album No Frills, produced by Chuck Plotkin, who was best known for his work with Bob Dylan and Bruce Springsteen."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "George Harrison said: \"We just played it, just wore it out."
+   },
+   {
+    "a": 4,
+    "b": 6,
+    "from": 4,
+    "via": "In November 1976, Dylan appeared at the Band's farewell concert with Muddy Waters, Van Morrison, Eric Clapton, Neil Young and Joni Mitchell."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Harrison's four songwriting contributions to the double album included \"While My Guitar Gently Weeps\", which featured Eric Clapton on lead guitar, and the horn-driven \"Savoy Truffle\"."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Darlene Love",
+    "description": "American singer and actress (born 1941)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Darlene_Love_2013.jpg/330px-Darlene_Love_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "David Letterman",
+    "description": "American comedian and TV host (born 1947)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Celebration_of_Service_160505-F-HS721-010_%28cropped%29_%28cropped%29.jpg/330px-Celebration_of_Service_160505-F-HS721-010_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1986, Love's second chance came when she was asked to sing \"Christmas (Baby Please Come Home)\" on David Letterman's Christmas show, which became a yearly tradition."
+   },
+   {
+    "title": "Bill Murray",
+    "description": "American actor and comedian (born 1950)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg/330px-Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Late Night with David Letterman debuted February 1, 1982; the first guest was Bill Murray."
+   },
+   {
+    "title": "Frank Oz",
+    "description": "American actor and puppeteer (born 1944)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2024-03-08_SXSW-2024_comedy-directors_1.jpg/330px-2024-03-08_SXSW-2024_comedy-directors_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He co-starred in Frank Oz's What About Bob?"
+   },
+   {
+    "title": "Cher",
+    "description": "American singer and actress (born 1946)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cher_in_2019_cropped.jpg/330px-Cher_in_2019_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Oz reportedly did not get along with Cher, who starred in the film."
+   },
+   {
+    "title": "Bob Dylan",
+    "description": "American singer-songwriter (born 1941)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29_%28cropped%29.jpg/330px-DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In summer 1965, she released a cover of Bob Dylan's \"All I Really Want to Do\", now credited as \"Chér\"."
+   },
+   {
+    "title": "George Harrison",
+    "description": "English musician (1943–2001)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/George-wa-portrait.jpg/330px-George-wa-portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "George Harrison said: \"We just played it, just wore it out."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In 1986, Love's second chance came when she was asked to sing \"Christmas (Baby Please Come Home)\" on David Letterman's Christmas show, which became a yearly tradition."
+   },
+   {
+    "a": 0,
+    "b": 4,
+    "from": 0,
+    "via": "In 1990, Cher invited Love and her sister Edna Wright as her background vocalists for the Heart of Stone Tour."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Late Night with David Letterman debuted February 1, 1982; the first guest was Bill Murray."
+   },
+   {
+    "a": 1,
+    "b": 4,
+    "from": 1,
+    "via": "Letterman's reputation as an acerbic interviewer was borne out in verbal sparring matches with Cher (who even called him an \"asshole\" on the show), Shirley MacLaine, Charles Grodin, and Madonna."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "He co-starred in Frank Oz's What About Bob?"
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Oz reportedly did not get along with Cher, who starred in the film."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In summer 1965, she released a cover of Bob Dylan's \"All I Really Want to Do\", now credited as \"Chér\"."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "George Harrison said: \"We just played it, just wore it out."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Sandra Bullock",
+    "description": "American actress (born 1964)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg/330px-Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Ben Affleck",
+    "description": "American actor and filmmaker (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg/330px-Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She next played a free-spirited drifter who begins to talk to a writer (Ben Affleck) in the romantic comedy Forces of Nature (1999), on which Boxoffice Magazine remarked: \"The combination of Affleck's deadpan by-the-book persona with the spontaneity of Bullock's character sparks with convincing chemistry.\" Forces of Nature made $93 million worldwide."
+   },
+   {
+    "title": "Casey Affleck",
+    "description": "American actor (born 1975)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Casey_Affleck_at_the_83rd_Venice_International_Film_Festival.jpg/330px-Casey_Affleck_at_the_83rd_Venice_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "When he was three, his family moved to Falmouth, Massachusetts, where his brother Casey was born, before settling in Cambridge."
+   },
+   {
+    "title": "Christina Ricci",
+    "description": "American actress (born 1980)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Christina_Ricci_at_Los_Angeles_Comic_Con_2024-2.jpg/330px-Christina_Ricci_at_Los_Angeles_Comic_Con_2024-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1999, he made an uncredited appearance in the teen comedy American Pie and appeared as a punk rocker romantically involved with both Gaby Hoffmann and Christina Ricci's characters in the New Year's Eve ensemble comedy 200 Cigarettes."
+   },
+   {
+    "title": "Charlize Theron",
+    "description": "South African-American actress (born 1975)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/CharlizeTheron-byPhilipRomano2.jpg/330px-CharlizeTheron-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Her character—Selby Wall—was a fictionalized version of Tyria Moore, the real-life girlfriend of serial killer Aileen Wuornos, played by Charlize Theron."
+   },
+   {
+    "title": "Al Pacino",
+    "description": "American actor (born 1940)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg/330px-Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In the horror drama The Devil's Advocate (1997), which is credited as her break-out film, Theron starred alongside Keanu Reeves and Al Pacino as the haunted wife of an unusually successful lawyer."
+   },
+   {
+    "title": "Gene Hackman",
+    "description": "American actor (1930–2025)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Gene_Hackman_in_the_White_House%2C_1987.jpg/330px-Gene_Hackman_in_the_White_House%2C_1987.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1973, Pacino co-starred in Scarecrow with Gene Hackman, which won the Palme d'Or at the Cannes Film Festival."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "She next played a free-spirited drifter who begins to talk to a writer (Ben Affleck) in the romantic comedy Forces of Nature (1999), on which Boxoffice Magazine remarked: \"The combination of Affleck's deadpan by-the-book persona with the spontaneity of Bullock's character sparks with convincing chemistry.\" Forces of Nature made $93 million worldwide."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "When he was three, his family moved to Falmouth, Massachusetts, where his brother Casey was born, before settling in Cambridge."
+   },
+   {
+    "a": 1,
+    "b": 4,
+    "from": 1,
+    "via": "I've been doing this for a long time and he's really one of the nicest.\" He starred opposite Charlize Theron as a hardened criminal, with Elvis Mitchell of The New York Times enjoying the unexpected casting choice: \"Affleck often suggests one of the Kennedys playing Clark Kent ..."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "In 1999, he made an uncredited appearance in the teen comedy American Pie and appeared as a punk rocker romantically involved with both Gaby Hoffmann and Christina Ricci's characters in the New Year's Eve ensemble comedy 200 Cigarettes."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Her character—Selby Wall—was a fictionalized version of Tyria Moore, the real-life girlfriend of serial killer Aileen Wuornos, played by Charlize Theron."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In the horror drama The Devil's Advocate (1997), which is credited as her break-out film, Theron starred alongside Keanu Reeves and Al Pacino as the haunted wife of an unusually successful lawyer."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "In 1973, Pacino co-starred in Scarecrow with Gene Hackman, which won the Palme d'Or at the Cannes Film Festival."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Josh Hutcherson",
+    "description": "American actor (born 1992)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Josh_Hutcherson_by_Gage_Skidmore_2.jpg/330px-Josh_Hutcherson_by_Gage_Skidmore_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Alfred Molina",
+    "description": "British actor (born 1953)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Alfred_Molina_2021.jpg/330px-Alfred_Molina_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "His role in The Forger was as a 15-year-old orphan who finds himself in trouble until Alfred Molina's character comes to his aid."
+   },
+   {
+    "title": "Betty White",
+    "description": "American actress and comedian (1922–2021)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Betty_White_1988_Emmy_Awards_%28cropped_2%29.jpg/330px-Betty_White_1988_Emmy_Awards_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "With a midwestern American accent, Molina starred alongside Betty White in the US television series Ladies Man, which ran from 1999 to 2001."
+   },
+   {
+    "title": "Bea Arthur",
+    "description": "American actress and comedian (1922–2009)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bea_Arthur_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "The Golden Girls, which also starred Bea Arthur, Estelle Getty, and Rue McClanahan, was immensely successful and ran from 1985 through 1992."
+   },
+   {
+    "title": "Angela Lansbury",
+    "description": "British actress (1925–2022)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Studio_publicity_Angela_Lansbury.jpg/330px-Studio_publicity_Angela_Lansbury.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1966, Arthur auditioned for the title role in the musical Mame, which her husband Gene Saks was set to direct, but Angela Lansbury (who would become a good friend of Arthur's) won the role instead."
+   },
+   {
+    "title": "Elizabeth Taylor",
+    "description": "British and American actress (1932–2011)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Taylor%2C_Elizabeth_posed.jpg/330px-Taylor%2C_Elizabeth_posed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Her next film appearance was as Edwina Brown in National Velvet (1944); the film became a major commercial success, and Lansbury developed a lifelong friendship with co-star Elizabeth Taylor."
+   },
+   {
+    "title": "Ava Gardner",
+    "description": "American actress (1922–1990)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ava-Gardner-in-Stockholm-1954-391767746470.jpg/330px-Ava-Gardner-in-Stockholm-1954-391767746470.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Film magazines and gossip columnists also began comparing her to older actresses such as Ava Gardner and Lana Turner."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "His role in The Forger was as a 15-year-old orphan who finds himself in trouble until Alfred Molina's character comes to his aid."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "With a midwestern American accent, Molina starred alongside Betty White in the US television series Ladies Man, which ran from 1999 to 2001."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "The Golden Girls, which also starred Bea Arthur, Estelle Getty, and Rue McClanahan, was immensely successful and ran from 1985 through 1992."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "In 1966, Arthur auditioned for the title role in the musical Mame, which her husband Gene Saks was set to direct, but Angela Lansbury (who would become a good friend of Arthur's) won the role instead."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Her next film appearance was as Edwina Brown in National Velvet (1944); the film became a major commercial success, and Lansbury developed a lifelong friendship with co-star Elizabeth Taylor."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Film magazines and gossip columnists also began comparing her to older actresses such as Ava Gardner and Lana Turner."
+   }
+  ],
+  "solutions": 1
  }
 ]
