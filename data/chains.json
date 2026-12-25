@@ -7208,5 +7208,108 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-24",
+  "steps": [
+   {
+    "title": "Jack Black",
+    "description": "American actor, comedian, and musician (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg/330px-TenaciousDO2160623_%2838_of_62%29_Jack_Black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Ben Stiller",
+    "description": "American actor, comedian, and filmmaker (born 1965)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/BenStiller-byPhilipRomano.jpg/330px-BenStiller-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Black appeared in the unaired TV pilot Heat Vision and Jack, directed by Ben Stiller, in which he played an ex-astronaut pursued by actor Ron Silver."
+   },
+   {
+    "title": "Bob Odenkirk",
+    "description": "American actor and screenwriter (born 1962)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bob_Odenkirk_at_53rd_Saturn_Awards_2026-02.jpg/330px-Bob_Odenkirk_at_53rd_Saturn_Awards_2026-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Among the principal writers on The Ben Stiller Show were Stiller and Judd Apatow, with the show featuring the ensemble cast of Stiller, Janeane Garofalo, Andy Dick, and Bob Odenkirk."
+   },
+   {
+    "title": "Chris Farley",
+    "description": "American comedian and actor (1964–1997)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Chris_Farley_High_School_Yearbook_photo.jpg/330px-Chris_Farley_High_School_Yearbook_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He also performed at the Improv Olympic alongside future Saturday Night Live cast members Chris Farley and Tim Meadows."
+   },
+   {
+    "title": "Adam Sandler",
+    "description": "American comedian and actor (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg/330px-Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "On SNL, Farley frequently collaborated with fellow cast members Chris Rock, Adam Sandler, Tim Meadows, and David Spade."
+   },
+   {
+    "title": "Andy Samberg",
+    "description": "American actor, comedian, and musician (born 1978)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Andy_Samberg_by_Gage_Skidmore.jpg/330px-Andy_Samberg_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2012, he starred in That's My Boy, as a man who fathered a son (Andy Samberg) with his teacher (Eva Amurri) in high school."
+   },
+   {
+    "title": "Charlie Chaplin",
+    "description": "English actor and filmmaker (1889–1977)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Charlie_Chaplin_portrait_Getty_1739411952.jpg/330px-Charlie_Chaplin_portrait_Getty_1739411952.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In March 2014, Samberg and Newsom purchased the Moorcrest estate in the Beachwood Canyon area of Los Angeles, California, which was associated with various historical figures: in the 1920s, it was owned by the parents of actress Mary Astor; prior to that, Charlie Chaplin rented it."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Black appeared in the unaired TV pilot Heat Vision and Jack, directed by Ben Stiller, in which he played an ex-astronaut pursued by actor Ron Silver."
+   },
+   {
+    "a": 0,
+    "b": 2,
+    "from": 2,
+    "via": "The series featured a number of comedians in the early stages of their careers, including Sarah Silverman, Paul F. Tompkins, Jack Black, Tom Kenny, Mary Lynn Rajskub, Brian Posehn and Scott Aukerman."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Among the principal writers on The Ben Stiller Show were Stiller and Judd Apatow, with the show featuring the ensemble cast of Stiller, Janeane Garofalo, Andy Dick, and Bob Odenkirk."
+   },
+   {
+    "a": 1,
+    "b": 4,
+    "from": 1,
+    "via": "Following Heavyweights, he had a brief uncredited role in Adam Sandler's Happy Gilmore (1996) where he played Hal L., the sadistic orderly running the nursing home."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "He also performed at the Improv Olympic alongside future Saturday Night Live cast members Chris Farley and Tim Meadows."
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "from": 2,
+    "via": "During his final year at SNL, he worked alongside Adam Sandler, David Spade, Chris Rock and Chris Farley, but eventually he decided to leave the show in order to pursue performing."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "On SNL, Farley frequently collaborated with fellow cast members Chris Rock, Adam Sandler, Tim Meadows, and David Spade."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 2012, he starred in That's My Boy, as a man who fathered a son (Andy Samberg) with his teacher (Eva Amurri) in high school."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "In March 2014, Samberg and Newsom purchased the Moorcrest estate in the Beachwood Canyon area of Los Angeles, California, which was associated with various historical figures: in the 1920s, it was owned by the parents of actress Mary Astor; prior to that, Charlie Chaplin rented it."
+   }
+  ],
+  "solutions": 1
  }
 ]
