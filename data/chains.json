@@ -7311,5 +7311,90 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-25",
+  "steps": [
+   {
+    "title": "Fred Armisen",
+    "description": "American comedian and actor (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Fred_Armisen_at_Rock_Center.jpg/330px-Fred_Armisen_at_Rock_Center.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Bill Hader",
+    "description": "American actor and comedian (born 1978)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Bill_Hader_%2829419489470%29_%28cropped%29.jpg/330px-Bill_Hader_%2829419489470%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He and fellow Saturday Night Live alums Bill Hader and Seth Meyers write, produce, and star in the IFC mockumentary series Documentary Now! which premiered in 2015."
+   },
+   {
+    "title": "Ben Affleck",
+    "description": "American actor and filmmaker (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg/330px-Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Stefon was originally a one-shot character on a season-34 sketch where a screenwriter named David Zolesky (played by Ben Affleck) invited his estranged brother Stefon over to pitch a family-friendly sports drama about a college student who bonded with his grandfather so he could try out for the college football team."
+   },
+   {
+    "title": "Paul Newman",
+    "description": "American actor and filmmaker (1925–2008)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Paul_Newman_-_1958.jpg/330px-Paul_Newman_-_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Daphne Merkin of The New Yorker remarked: \"Affleck demonstrates a sexy Paul Newmanish charm and is clearly bound for stardom.\""
+   },
+   {
+    "title": "Elizabeth Taylor",
+    "description": "British and American actress (1932–2011)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Taylor%2C_Elizabeth_posed.jpg/330px-Taylor%2C_Elizabeth_posed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1958, Newman starred in Cat on a Hot Tin Roof opposite Elizabeth Taylor."
+   },
+   {
+    "title": "Conrad Hilton Jr.",
+    "description": "American socialite, hotel heir, and businessman (1926–1969)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Nicky_Hilton_Jr.%2C_1957_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "That same month, Taylor married hotel-chain heir Conrad \"Nicky\" Hilton Jr. in a highly publicized ceremony."
+   },
+   {
+    "title": "Francesca Hilton",
+    "description": "American actress and comedian (1947–2015)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Francesca_Hilton.jpg/330px-Francesca_Hilton.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hilton had three younger siblings: Barron, Eric, and Francesca."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "He and fellow Saturday Night Live alums Bill Hader and Seth Meyers write, produce, and star in the IFC mockumentary series Documentary Now! which premiered in 2015."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Stefon was originally a one-shot character on a season-34 sketch where a screenwriter named David Zolesky (played by Ben Affleck) invited his estranged brother Stefon over to pitch a family-friendly sports drama about a college student who bonded with his grandfather so he could try out for the college football team."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Daphne Merkin of The New Yorker remarked: \"Affleck demonstrates a sexy Paul Newmanish charm and is clearly bound for stardom.\""
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "In 1958, Newman starred in Cat on a Hot Tin Roof opposite Elizabeth Taylor."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "That same month, Taylor married hotel-chain heir Conrad \"Nicky\" Hilton Jr. in a highly publicized ceremony."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Hilton had three younger siblings: Barron, Eric, and Francesca."
+   }
+  ],
+  "solutions": 1
  }
 ]
