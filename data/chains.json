@@ -7396,5 +7396,102 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-26",
+  "steps": [
+   {
+    "title": "Nicolas Cage",
+    "description": "American actor (born 1964)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg/330px-Nicolas_Cage_at_Los_Angeles_Comic_Con_2026-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Al Pacino",
+    "description": "American actor (born 1940)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg/330px-Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "By this stage of his career, Coppola had already directed Marlon Brando, Al Pacino, Gene Hackman and Robert De Niro."
+   },
+   {
+    "title": "Dustin Hoffman",
+    "description": "American actor (born 1937)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg/330px-Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He lost out that year to Dustin Hoffman in Kramer vs. Kramer—a role that Pacino had declined."
+   },
+   {
+    "title": "Bette Midler",
+    "description": "American actress and singer (born 1945)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bette_Midler_2021_Kennedy_Center_Honors_%28cropped%29.jpg/330px-Bette_Midler_2021_Kennedy_Center_Honors_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hoffman composed a song called \"Shoot the Breeze\", alongside Bette Midler who wrote the words."
+   },
+   {
+    "title": "Bob Dylan",
+    "description": "American singer-songwriter (born 1941)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29_%28cropped%29.jpg/330px-DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "During those four years, she concentrated on her music career and in 1983, released the album No Frills, produced by Chuck Plotkin, who was best known for his work with Bob Dylan and Bruce Springsteen."
+   },
+   {
+    "title": "George Harrison",
+    "description": "English musician (1943–2001)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/George-wa-portrait.jpg/330px-George-wa-portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "George Harrison said: \"We just played it, just wore it out."
+   },
+   {
+    "title": "Eric Clapton",
+    "description": "English musician (born 1945)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/ClaptonGingerEventim170220-38_%28cropped%29.jpg/330px-ClaptonGingerEventim170220-38_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Harrison's four songwriting contributions to the double album included \"While My Guitar Gently Weeps\", which featured Eric Clapton on lead guitar, and the horn-driven \"Savoy Truffle\"."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "By this stage of his career, Coppola had already directed Marlon Brando, Al Pacino, Gene Hackman and Robert De Niro."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "He lost out that year to Dustin Hoffman in Kramer vs. Kramer—a role that Pacino had declined."
+   },
+   {
+    "a": 1,
+    "b": 4,
+    "from": 1,
+    "via": "Bob Dylan also referenced the actor on his 2020 album Rough and Rowdy Ways, singing on the track \"My Own Version of You\": \"I'll take the Scarface Pacino and the Godfather Brando / Mix 'em up in a tank and get a robot commando.\""
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Hoffman composed a song called \"Shoot the Breeze\", alongside Bette Midler who wrote the words."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "During those four years, she concentrated on her music career and in 1983, released the album No Frills, produced by Chuck Plotkin, who was best known for his work with Bob Dylan and Bruce Springsteen."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "George Harrison said: \"We just played it, just wore it out."
+   },
+   {
+    "a": 4,
+    "b": 6,
+    "from": 4,
+    "via": "In November 1976, Dylan appeared at the Band's farewell concert with Muddy Waters, Van Morrison, Eric Clapton, Neil Young and Joni Mitchell."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Harrison's four songwriting contributions to the double album included \"While My Guitar Gently Weeps\", which featured Eric Clapton on lead guitar, and the horn-driven \"Savoy Truffle\"."
+   }
+  ],
+  "solutions": 1
  }
 ]
