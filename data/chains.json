@@ -7590,5 +7590,96 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-28",
+  "steps": [
+   {
+    "title": "Benedict Cumberbatch",
+    "description": "English actor (born 1976)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Benedict_Cumberbatch-67555.jpg/330px-Benedict_Cumberbatch-67555.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Jonny Lee Miller",
+    "description": "British-American actor (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/MJK31291_Jonny_Lee_Miller_%28T2_Trainspotting%2C_Berlinale_2017%29.jpg/330px-MJK31291_Jonny_Lee_Miller_%28T2_Trainspotting%2C_Berlinale_2017%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In February 2011, Cumberbatch began playing, on alternate nights, both Victor Frankenstein and his creature, opposite Jonny Lee Miller, in Boyle's stage production of Mary Shelley's Frankenstein at the Royal National Theatre."
+   },
+   {
+    "title": "Ray Liotta",
+    "description": "American actor (1954–2022)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Ray_Liotta_Deauville_2014_3.jpg/330px-Ray_Liotta_Deauville_2014_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He then starred alongside Ray Liotta in the CBS drama Smith."
+   },
+   {
+    "title": "Julianne Moore",
+    "description": "American actress (born 1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472_%28cropped_2%29.jpg/330px-Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Liotta played the Justice Department official Paul Krendler in the 2001 film Hannibal opposite Anthony Hopkins and Julianne Moore."
+   },
+   {
+    "title": "Jeff Bridges",
+    "description": "American actor (born 1949)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Jeff_Bridges_by_Gage_Skidmore_4.jpg/330px-Jeff_Bridges_by_Gage_Skidmore_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She played Maude Lebowski, a feminist artist and daughter of the eponymous character who becomes involved with \"The Dude\" (Jeff Bridges, the film's star)."
+   },
+   {
+    "title": "Jessica Lange",
+    "description": "American actress (born 1949)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Lange_PF_2013.JPG/330px-Lange_PF_2013.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1976, he starred as the protagonist Jack Prescott in the first remake of King Kong, opposite Jessica Lange."
+   },
+   {
+    "title": "Michelle Pfeiffer",
+    "description": "American actress (born 1958)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Michelle_Pfeiffer_Ant-Man_%26_The_Wasp_premiere.jpg/330px-Michelle_Pfeiffer_Ant-Man_%26_The_Wasp_premiere.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The next year, she starred opposite Michelle Pfeiffer in a film adaptation of Jane Smiley's Pulitzer Prize-winning novel A Thousand Acres."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In February 2011, Cumberbatch began playing, on alternate nights, both Victor Frankenstein and his creature, opposite Jonny Lee Miller, in Boyle's stage production of Mary Shelley's Frankenstein at the Royal National Theatre."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "He then starred alongside Ray Liotta in the CBS drama Smith."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Liotta played the Justice Department official Paul Krendler in the 2001 film Hannibal opposite Anthony Hopkins and Julianne Moore."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "She played Maude Lebowski, a feminist artist and daughter of the eponymous character who becomes involved with \"The Dude\" (Jeff Bridges, the film's star)."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 1976, he starred as the protagonist Jack Prescott in the first remake of King Kong, opposite Jessica Lange."
+   },
+   {
+    "a": 4,
+    "b": 6,
+    "from": 4,
+    "via": "The following year he acted in two romance films, the Alan J. Pakula directed See You in the Morning with Alice Krige and Farrah Fawcett and the Steve Kloves directed The Fabulous Baker Boys starring opposite Michelle Pfeiffer and his real life brother Beau Bridges."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "The next year, she starred opposite Michelle Pfeiffer in a film adaptation of Jane Smiley's Pulitzer Prize-winning novel A Thousand Acres."
+   }
+  ],
+  "solutions": 1
  }
 ]
