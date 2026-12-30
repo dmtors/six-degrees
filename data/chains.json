@@ -7681,5 +7681,90 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-29",
+  "steps": [
+   {
+    "title": "Luke Wilson",
+    "description": "American actor (born 1971)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Luke_Wilson_at_the_2025_Cannes_Film_Festival_02.jpg/330px-Luke_Wilson_at_the_2025_Cannes_Film_Festival_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Kate Beckinsale",
+    "description": "English actress (born 1973)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Kate_Beckinsale_Comic-Con_2011.jpg/330px-Kate_Beckinsale_Comic-Con_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 2007, Wilson starred in the thriller Vacancy, opposite Kate Beckinsale, and Blonde Ambition."
+   },
+   {
+    "title": "Chloë Sevigny",
+    "description": "American actress and director (born 1974)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chlo%C3%AB_Sevigny_at_the_2024_Toronto_International_Film_Festival_01_%28properly_cropped%2C_readjusted_colors_to_match_quality_cohesively%29.jpg/330px-Chlo%C3%AB_Sevigny_at_the_2024_Toronto_International_Film_Festival_01_%28properly_cropped%2C_readjusted_colors_to_match_quality_cohesively%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "My boyfriend was in a play on Broadway so that's why we ended up in New York, and my auditions happened to be for American films.\" She starred opposite Chloë Sevigny in 1998's The Last Days of Disco."
+   },
+   {
+    "title": "Connie Nielsen",
+    "description": "Danish actress (born 1965)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Connie_Nielsen_by_Gage_Skidmore.jpg/330px-Connie_Nielsen_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Instead, she starred in Olivier Assayas' French techno thriller Demonlover (2002) alongside Connie Nielsen, for which she was required to learn her lines in French."
+   },
+   {
+    "title": "Keanu Reeves",
+    "description": "Canadian actor (born 1964)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg/330px-Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She moved to the United States in the mid-1990s, and made her first appearance in a major English-language film in 1997 as Christabella Andreoli in The Devil's Advocate, starring opposite Al Pacino and Keanu Reeves."
+   },
+   {
+    "title": "Dennis Hopper",
+    "description": "American actor and filmmaker (1936–2010)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Dennis_Hopper_Cannes_2008_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "In 1994, he starred in the action thriller Speed alongside Sandra Bullock and Dennis Hopper."
+   },
+   {
+    "title": "Ed Harris",
+    "description": "American actor and director (born 1950)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/EdHarris-byPhilipRomano.jpg/330px-EdHarris-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hopper was originally cast as Christof in the 1998 Peter Weir film, The Truman Show, but left during the filming due to \"creative differences\"; he was replaced by Ed Harris."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In 2007, Wilson starred in the thriller Vacancy, opposite Kate Beckinsale, and Blonde Ambition."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "My boyfriend was in a play on Broadway so that's why we ended up in New York, and my auditions happened to be for American films.\" She starred opposite Chloë Sevigny in 1998's The Last Days of Disco."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Instead, she starred in Olivier Assayas' French techno thriller Demonlover (2002) alongside Connie Nielsen, for which she was required to learn her lines in French."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "She moved to the United States in the mid-1990s, and made her first appearance in a major English-language film in 1997 as Christabella Andreoli in The Devil's Advocate, starring opposite Al Pacino and Keanu Reeves."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 1994, he starred in the action thriller Speed alongside Sandra Bullock and Dennis Hopper."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Hopper was originally cast as Christof in the 1998 Peter Weir film, The Truman Show, but left during the filming due to \"creative differences\"; he was replaced by Ed Harris."
+   }
+  ],
+  "solutions": 1
  }
 ]
