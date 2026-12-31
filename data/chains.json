@@ -7766,5 +7766,96 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-01-30",
+  "steps": [
+   {
+    "title": "Diane Keaton",
+    "description": "American actress (1946–2025)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Diane_Keaton_2012-1_%28cropped%29_%28cropped%29.jpg/330px-Diane_Keaton_2012-1_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Nancy Meyers",
+    "description": "American filmmaker (born 1949)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Nancy_Meyers_headshot.jpg/330px-Nancy_Meyers_headshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "(Director Nancy Meyers has claimed: \"Diane's the most self-deprecating person alive.\") Keaton also said that Allen wrote the character as an \"idealized version\" of herself."
+   },
+   {
+    "title": "Tina Fey",
+    "description": "American actress, writer, producer and comedian (born 1970)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/TinaFey-byPhilipRomano2.jpg/330px-TinaFey-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Originally set up at Paramount Pictures, the latter was expected to feature Tina Fey and Michael Caine in the lead roles."
+   },
+   {
+    "title": "Ellie Kemper",
+    "description": "American actress and comedian (born 1980)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ellie_Kemper_%2827810608597%29_%28cropped%29_%28cropped%29.jpg/330px-Ellie_Kemper_%2827810608597%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The series stars Ellie Kemper as the titular character who escapes from a doomsday cult and moves to New York City."
+   },
+   {
+    "title": "Jon Hamm",
+    "description": "American actor (born 1971)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Jon_Hamm_at_the_2026_Toronto_International_Film_Festival.jpg/330px-Jon_Hamm_at_the_2026_Toronto_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "One of her teachers was actor Jon Hamm, with whom she appeared in a school play."
+   },
+   {
+    "title": "Megan Fox",
+    "description": "American actress (born 1986)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Megan_Fox_-_Jennifer%27s_Body.jpg/330px-Megan_Fox_-_Jennifer%27s_Body.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hamm and Westfedlt acted alongside Adam Scott, Kristen Wiig, Maya Rudolph, and Megan Fox."
+   },
+   {
+    "title": "Eminem",
+    "description": "American rapper (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Eminem_2021_Color_Corrected.jpg/330px-Eminem_2021_Color_Corrected.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Another terrible movie.\" Fox appeared with Dominic Monaghan in the music video for Eminem and Rihanna's single \"Love the Way You Lie\"."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "(Director Nancy Meyers has claimed: \"Diane's the most self-deprecating person alive.\") Keaton also said that Allen wrote the character as an \"idealized version\" of herself."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Originally set up at Paramount Pictures, the latter was expected to feature Tina Fey and Michael Caine in the lead roles."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "The series stars Ellie Kemper as the titular character who escapes from a doomsday cult and moves to New York City."
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "from": 2,
+    "via": "In 2023, Fey starred alongside Jon Hamm in the black comedy film Maggie Moore(s), directed by John Slattery."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "One of her teachers was actor Jon Hamm, with whom she appeared in a school play."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Hamm and Westfedlt acted alongside Adam Scott, Kristen Wiig, Maya Rudolph, and Megan Fox."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Another terrible movie.\" Fox appeared with Dominic Monaghan in the music video for Eminem and Rihanna's single \"Love the Way You Lie\"."
+   }
+  ],
+  "solutions": 1
  }
 ]
