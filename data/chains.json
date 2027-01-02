@@ -7948,5 +7948,108 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "date": "2027-02-01",
+  "steps": [
+   {
+    "title": "Kerry Washington",
+    "description": "American actress (born 1977)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/KerryWashington-byPhilipRomano.jpg/330px-KerryWashington-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Jennifer Lopez",
+    "description": "American singer-songwriter and actress (born 1969)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg/330px-Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In April 2016, Washington confirmed that, in the 1990s in New York, she learned to dance from Jennifer Lopez."
+   },
+   {
+    "title": "Francis Ford Coppola",
+    "description": "American filmmaker (born 1939)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Francis_Ford_Coppola_on_December_8%2C_2024_in_the_White_House_Oval_Office_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "In 1996, Lopez had a supporting role opposite Robin Williams in the comedy Jack, which director Francis Ford Coppola cast her in after seeing her performance in Mi Familia."
+   },
+   {
+    "title": "Alfred Hitchcock",
+    "description": "English filmmaker (1899–1980)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Hitchcock%2C_Alfred_02.jpg/330px-Hitchcock%2C_Alfred_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Coppola wrote a brief draft in one night, incorporating elements from Hitchcock's Psycho, and the result impressed Corman enough to give the go-ahead."
+   },
+   {
+    "title": "Cary Grant",
+    "description": "British-American actor (1904–1986)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Grant%2C_Cary_%28Suspicion%29_01_Crisco_edit.jpg/330px-Grant%2C_Cary_%28Suspicion%29_01_Crisco_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hitchcock told Truffaut: \"You have to clearly spell it out in big letters: 'He is innocent.'\" (He had the same problem years later with Cary Grant in Suspicion (1941).) Released in January 1927, The Lodger was a commercial and critical success in the UK."
+   },
+   {
+    "title": "Gary Cooper",
+    "description": "American actor (1901–1961)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Gary_Cooper_%281952%29.jpg/330px-Gary_Cooper_%281952%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Schulberg demanded that he change his name to \"something that sounded more all-American like Gary Cooper\", and they eventually agreed on Cary Grant."
+   },
+   {
+    "title": "Carole Lombard",
+    "description": "American actress (1908–1942)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Carole_Lombard_1940.jpg/330px-Carole_Lombard_1940.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Cooper concluded the year with appearances in two unsuccessful films: I Take This Woman (also 1931) with Carole Lombard, and His Woman with Claudette Colbert."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In April 2016, Washington confirmed that, in the 1990s in New York, she learned to dance from Jennifer Lopez."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In 1996, Lopez had a supporting role opposite Robin Williams in the comedy Jack, which director Francis Ford Coppola cast her in after seeing her performance in Mi Familia."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Coppola wrote a brief draft in one night, incorporating elements from Hitchcock's Psycho, and the result impressed Corman enough to give the go-ahead."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Hitchcock told Truffaut: \"You have to clearly spell it out in big letters: 'He is innocent.'\" (He had the same problem years later with Cary Grant in Suspicion (1941).) Released in January 1927, The Lodger was a commercial and critical success in the UK."
+   },
+   {
+    "a": 3,
+    "b": 5,
+    "from": 3,
+    "via": "Hitchcock wanted Gary Cooper and Barbara Stanwyck or Henry Fonda and Gene Tierney to star, but was forced by Universal to use Universal contract player Robert Cummings and Priscilla Lane, a freelancer who signed a one-picture deal with the studio, both known for their work in comedies and light dramas."
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "from": 3,
+    "via": "During the filming of Mr. & Mrs. Smith (1941), Carole Lombard brought three cows onto the set wearing the name tags of Lombard, Robert Montgomery, and Gene Raymond, the stars of the film, to surprise him."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Schulberg demanded that he change his name to \"something that sounded more all-American like Gary Cooper\", and they eventually agreed on Cary Grant."
+   },
+   {
+    "a": 4,
+    "b": 6,
+    "from": 4,
+    "via": "Roles as a pilot opposite Jean Arthur and Rita Hayworth in Hawks' Only Angels Have Wings, and a wealthy landowner alongside Carole Lombard in In Name Only followed."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Cooper concluded the year with appearances in two unsuccessful films: I Take This Woman (also 1931) with Carole Lombard, and His Woman with Claudette Colbert."
+   }
+  ],
+  "solutions": 2
  }
 ]

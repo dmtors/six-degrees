@@ -2242,5 +2242,827 @@
    }
   ],
   "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Owen Wilson",
+    "description": "American actor (born 1968)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/OwenWilson-byPhilipRomano.jpg/330px-OwenWilson-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Judd Apatow",
+    "description": "American filmmaker (born 1967)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2024-03-08_SXSW-2024_comedy-directors_3.jpg/330px-2024-03-08_SXSW-2024_comedy-directors_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Wilson next starred in the Judd Apatow comedy, Drillbit Taylor which was released in March 2008."
+   },
+   {
+    "title": "Eric Bana",
+    "description": "Australian actor (born 1968)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Eric_Bana_at_the_2009_Tribeca_Film_Festival.jpg/330px-Eric_Bana_at_the_2009_Tribeca_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Other co-stars included his wife Leslie Mann and Eric Bana, who was a comedic actor in Australia before appearing in American films."
+   },
+   {
+    "title": "Natalie Portman",
+    "description": "Israeli and American actress (born 1981)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/NataliePortman.jpg/330px-NataliePortman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In this feature, he played King Henry VIII opposite Scarlett Johansson and Natalie Portman."
+   },
+   {
+    "title": "Britney Spears",
+    "description": "American singer and dancer (born 1981)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Britney_Spears_2013_%28Straighten_Crop%29.jpg/330px-Britney_Spears_2013_%28Straighten_Crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Portman and Britney Spears were chosen as understudies for the play's star Laura Bell Bundy."
+   },
+   {
+    "title": "Cher",
+    "description": "American singer and actress (born 1946)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cher_in_2019_cropped.jpg/330px-Cher_in_2019_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The tour grossed $53.3 million, becoming the second highest-grossing tour of 2002 by a female artist, behind Cher's Farewell Tour."
+   },
+   {
+    "title": "Bob Dylan",
+    "description": "American singer-songwriter (born 1941)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29_%28cropped%29.jpg/330px-DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In summer 1965, she released a cover of Bob Dylan's \"All I Really Want to Do\", now credited as \"Chér\"."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Wilson next starred in the Judd Apatow comedy, Drillbit Taylor which was released in March 2008."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Other co-stars included his wife Leslie Mann and Eric Bana, who was a comedic actor in Australia before appearing in American films."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "In this feature, he played King Henry VIII opposite Scarlett Johansson and Natalie Portman."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Portman and Britney Spears were chosen as understudies for the play's star Laura Bell Bundy."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "The tour grossed $53.3 million, becoming the second highest-grossing tour of 2002 by a female artist, behind Cher's Farewell Tour."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "In summer 1965, she released a cover of Bob Dylan's \"All I Really Want to Do\", now credited as \"Chér\"."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Jonny Lee Miller",
+    "description": "British-American actor (born 1972)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/MJK31291_Jonny_Lee_Miller_%28T2_Trainspotting%2C_Berlinale_2017%29.jpg/330px-MJK31291_Jonny_Lee_Miller_%28T2_Trainspotting%2C_Berlinale_2017%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Angelina Jolie",
+    "description": "American actress (born 1975)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Angelina_Jolie-643531_%28cropped%29.jpg/330px-Angelina_Jolie-643531_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He first starred in the film Hackers (1995), with Angelina Jolie, whom he married in 1996."
+   },
+   {
+    "title": "John Cusack",
+    "description": "American actor (born 1966)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/John_Cusack_Photo_Op_GalaxyCon_Raleigh_2019.jpg/330px-John_Cusack_Photo_Op_GalaxyCon_Raleigh_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1999, Jolie starred in the comedy-drama Pushing Tin, alongside John Cusack, Billy Bob Thornton, and Cate Blanchett."
+   },
+   {
+    "title": "Catherine Keener",
+    "description": "American actress (born 1959)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Catherine_Keener_-_The_40-Year-Old-Virgin.jpg/330px-Catherine_Keener_-_The_40-Year-Old-Virgin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The film was nominated for three Academy Awards, including Best Director (Jonze), Best Original Screenplay (Charlie Kaufman) and Best Supporting Actress (Catherine Keener)."
+   },
+   {
+    "title": "Dermot Mulroney",
+    "description": "American actor (born 1963)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Dermot_Mulroney_Photo_Op_Nightmare_Weekend_Chicago_2025.jpg/330px-Dermot_Mulroney_Photo_Op_Nightmare_Weekend_Chicago_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Keener met her future husband, actor Dermot Mulroney, in 1987 while working on Survival Quest, after Mulroney became stuck while attempting to scale a cliff."
+   },
+   {
+    "title": "Bridget Fonda",
+    "description": "American actress (born 1964)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/Bridget_Fonda.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "In 1993, Mulroney played \"J.P\", the boyfriend of star \"Maggie\" (played by Bridget Fonda) in Point of No Return."
+   },
+   {
+    "title": "Danny Elfman",
+    "description": "American composer (born 1953)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Danny_Elfman_Silver_Spring_2026_%28cropped%29.jpg/330px-Danny_Elfman_Silver_Spring_2026_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The following month, she became engaged to film composer and former Oingo Boingo frontman Danny Elfman, and they married in November 2003."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "He first starred in the film Hackers (1995), with Angelina Jolie, whom he married in 1996."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In 1999, Jolie starred in the comedy-drama Pushing Tin, alongside John Cusack, Billy Bob Thornton, and Cate Blanchett."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "The film was nominated for three Academy Awards, including Best Director (Jonze), Best Original Screenplay (Charlie Kaufman) and Best Supporting Actress (Catherine Keener)."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Keener met her future husband, actor Dermot Mulroney, in 1987 while working on Survival Quest, after Mulroney became stuck while attempting to scale a cliff."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 1993, Mulroney played \"J.P\", the boyfriend of star \"Maggie\" (played by Bridget Fonda) in Point of No Return."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "The following month, she became engaged to film composer and former Oingo Boingo frontman Danny Elfman, and they married in November 2003."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Lindsay Lohan",
+    "description": "American actress and singer (born 1986)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Lindsay_Lohan_by_Gage_Skidmore.jpg/330px-Lindsay_Lohan_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Dennis Quaid",
+    "description": "American actor (born 1954)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Dennis_Quaid_by_Gage_Skidmore.jpg/330px-Dennis_Quaid_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She played the dual roles of twins, separated in infancy, who try to reunite their long-divorced parents, played by Dennis Quaid and Natasha Richardson."
+   },
+   {
+    "title": "Ellen Barkin",
+    "description": "American actress (born 1954)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Barkin-crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "In 1987, Quaid starred in the neo-noir romance thriller The Big Easy (1987) opposite Ellen Barkin."
+   },
+   {
+    "title": "Bob Dylan",
+    "description": "American singer-songwriter (born 1941)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29_%28cropped%29.jpg/330px-DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She voiced the start of each Theme Time Radio Hour with host Bob Dylan on XM's Deep Tracks."
+   },
+   {
+    "title": "Elvis Presley",
+    "description": "American singer and actor (1935–1977)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/330px-Elvis_Presley_promoting_Jailhouse_Rock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Dylan formed several bands while at Hibbing High School: the Golden Chords performed covers of Little Richard and Elvis Presley."
+   },
+   {
+    "title": "Chuck Berry",
+    "description": "American musician (1926–2017)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chuck_Berry_1957.jpg/330px-Chuck_Berry_1957.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
+   },
+   {
+    "title": "Gene Simmons",
+    "description": "Israeli-American musician and songwriter (born 1949)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Gene_Simmons_-_Wacken_Open_Air_2024_05_%28cropped%29.jpg/330px-Gene_Simmons_-_Wacken_Open_Air_2024_05_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Gene Simmons of Kiss gave an impromptu eulogy at the service, while Little Richard was scheduled to lead the funeral procession but was unable to attend due to an illness."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "She played the dual roles of twins, separated in infancy, who try to reunite their long-divorced parents, played by Dennis Quaid and Natasha Richardson."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In 1987, Quaid starred in the neo-noir romance thriller The Big Easy (1987) opposite Ellen Barkin."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "She voiced the start of each Theme Time Radio Hour with host Bob Dylan on XM's Deep Tracks."
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "from": 2,
+    "via": "In Eden Court, the moribund play that has brought her to the Promenade Theater, Miss Barkin is tantalizingly alive from her bouncing blond ponytail to the long legs that gyrate wildly and involuntarily every time an Elvis Presley record plays on stage\"."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Dylan formed several bands while at Hibbing High School: the Golden Chords performed covers of Little Richard and Elvis Presley."
+   },
+   {
+    "a": 3,
+    "b": 5,
+    "from": 3,
+    "via": "The first single, \"Subterranean Homesick Blues\", owed much to Chuck Berry's \"Too Much Monkey Business\", its free-association lyrics described as harking back to the energy of beat poetry and as a forerunner of rap and hip-hop."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Gene Simmons of Kiss gave an impromptu eulogy at the service, while Little Richard was scheduled to lead the funeral procession but was unable to attend due to an illness."
+   }
+  ],
+  "solutions": 2
+ },
+ {
+  "steps": [
+   {
+    "title": "Tina Fey",
+    "description": "American actress, writer, producer and comedian (born 1970)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/TinaFey-byPhilipRomano2.jpg/330px-TinaFey-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Chris Farley",
+    "description": "American comedian and actor (1964–1997)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Chris_Farley_High_School_Yearbook_photo.jpg/330px-Chris_Farley_High_School_Yearbook_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Her first sketch to air starred Chris Farley in a Sally Jessy Raphael satire."
+   },
+   {
+    "title": "Chris Columbus (filmmaker)",
+    "description": "American filmmaker (born 1958)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Chris_Columbus_-_Home_Alone_35th.jpg/330px-Chris_Columbus_-_Home_Alone_35th.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Farley also auditioned for a role as a Mall Santa in Home Alone, but he wasn't what director Chris Columbus was looking for."
+   },
+   {
+    "title": "Emma Watson",
+    "description": "English actress (born 1990)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Emma_Watson_2013.jpg/330px-Emma_Watson_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Columbus said the casting process was \"very intense\", but Daniel Radcliffe, Rupert Grint, and Emma Watson were eventually picked for the lead roles."
+   },
+   {
+    "title": "Daniel Radcliffe",
+    "description": "English actor (born 1989)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/DanielRadcliffe-byPhilipRomano.jpg/330px-DanielRadcliffe-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "As the fame of the actress and the series continued to rise, Watson and her Harry Potter co-stars Daniel Radcliffe and Rupert Grint left imprints of their hands, feet, and wands in front of Grauman's Chinese Theatre in Hollywood on 9 July 2007."
+   },
+   {
+    "title": "Imelda Staunton",
+    "description": "English actress and singer (born 1956)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Imelda_Staunton%2C_October_2019.jpg/330px-Imelda_Staunton%2C_October_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Radcliffe stated that director David Yates and co-star Imelda Staunton made Order of the Phoenix the \"most fun\" film to work on in the series."
+   },
+   {
+    "title": "Hilary Swank",
+    "description": "American actress (born 1974)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hilary_Swank_at_28th_Tokyo_International_Film_Festival.jpg/330px-Hilary_Swank_at_28th_Tokyo_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She went on to star in Nanny McPhee (2005) and played Margaret Campbell in Freedom Writers (2007) opposite Hilary Swank."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Her first sketch to air starred Chris Farley in a Sally Jessy Raphael satire."
+   },
+   {
+    "a": 0,
+    "b": 4,
+    "from": 4,
+    "via": "In May 2025, it was announced that Radcliffe would star in the Tina Fey-produced television series The Fall and Rise of Reggie Dinkins alongside Tracy Morgan and Erika Alexander."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Farley also auditioned for a role as a Mall Santa in Home Alone, but he wasn't what director Chris Columbus was looking for."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Columbus said the casting process was \"very intense\", but Daniel Radcliffe, Rupert Grint, and Emma Watson were eventually picked for the lead roles."
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "from": 2,
+    "via": "Columbus said the casting process was \"very intense\", but Daniel Radcliffe, Rupert Grint, and Emma Watson were eventually picked for the lead roles."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "As the fame of the actress and the series continued to rise, Watson and her Harry Potter co-stars Daniel Radcliffe and Rupert Grint left imprints of their hands, feet, and wands in front of Grauman's Chinese Theatre in Hollywood on 9 July 2007."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Radcliffe stated that director David Yates and co-star Imelda Staunton made Order of the Phoenix the \"most fun\" film to work on in the series."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "She went on to star in Nanny McPhee (2005) and played Margaret Campbell in Freedom Writers (2007) opposite Hilary Swank."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Seth MacFarlane",
+    "description": "American actor, animator, filmmaker, and singer (born 1973)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Seth_MacFarlane_-_NBTVF_2026-3_%28cropped%29.jpg/330px-Seth_MacFarlane_-_NBTVF_2026-3_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Dean Martin",
+    "description": "American singer and actor (1917–1995)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dean_Martin_1958.jpg/330px-Dean_Martin_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Guys like [Bing] Crosby, or [Frank] Sinatra, or Dean Martin, or Mel Tormé [...] these are guys who sounded like they were having a great time."
+   },
+   {
+    "title": "George Clooney",
+    "description": "American actor and filmmaker (born 1961)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/George_Clooney_Jay_Kelly-19_%28cropped%29.jpg/330px-George_Clooney_Jay_Kelly-19_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Posthumously, the Rat Pack has experienced a popular revival, inspiring the George Clooney/Brad Pitt Ocean's Trilogy."
+   },
+   {
+    "title": "Michelle Pfeiffer",
+    "description": "American actress (born 1958)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Michelle_Pfeiffer_Ant-Man_%26_The_Wasp_premiere.jpg/330px-Michelle_Pfeiffer_Ant-Man_%26_The_Wasp_premiere.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He followed its success with the romantic comedy One Fine Day with Michelle Pfeiffer, and the action-thriller The Peacemaker with Nicole Kidman."
+   },
+   {
+    "title": "Jeff Bridges",
+    "description": "American actor (born 1949)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Jeff_Bridges_by_Gage_Skidmore_4.jpg/330px-Jeff_Bridges_by_Gage_Skidmore_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Pfeiffer then accepted the role of Susie Diamond, a hard-edged former call girl turned lounge singer, in The Fabulous Baker Boys (1989), which also starred Jeff Bridges and Beau Bridges as the eponymous Baker Boys."
+   },
+   {
+    "title": "Cybill Shepherd",
+    "description": "American actress and former model (born 1950)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cybill_Shepherd_%28cropped%29.jpg/330px-Cybill_Shepherd_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1990, he reunited with Cybill Shepherd for Peter Bogdanovich's Texasville, a sequel to the 1971 film The Last Picture Show, which Bridges had starred in."
+   },
+   {
+    "title": "Eugene Levy",
+    "description": "Canadian actor and comedian (born 1946)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Eugene_Levy_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Eugene_Levy_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She appeared in Woody Allen's Alice (1990) and Eugene Levy's Once Upon a Crime (1992), as well as several television films."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Guys like [Bing] Crosby, or [Frank] Sinatra, or Dean Martin, or Mel Tormé [...] these are guys who sounded like they were having a great time."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Posthumously, the Rat Pack has experienced a popular revival, inspiring the George Clooney/Brad Pitt Ocean's Trilogy."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "He followed its success with the romantic comedy One Fine Day with Michelle Pfeiffer, and the action-thriller The Peacemaker with Nicole Kidman."
+   },
+   {
+    "a": 2,
+    "b": 4,
+    "from": 2,
+    "via": "In 2009, he starred in the war comedy The Men Who Stare at Goats alongside Ewan McGregor, Jeff Bridges and Kevin Spacey."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "Pfeiffer then accepted the role of Susie Diamond, a hard-edged former call girl turned lounge singer, in The Fabulous Baker Boys (1989), which also starred Jeff Bridges and Beau Bridges as the eponymous Baker Boys."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "In 1990, he reunited with Cybill Shepherd for Peter Bogdanovich's Texasville, a sequel to the 1971 film The Last Picture Show, which Bridges had starred in."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "She appeared in Woody Allen's Alice (1990) and Eugene Levy's Once Upon a Crime (1992), as well as several television films."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Julianne Moore",
+    "description": "American actress (born 1960)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472_%28cropped_2%29.jpg/330px-Julianne_Moore_at_the_2026_Cannes_Film_Festival-65472_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Chris Columbus (filmmaker)",
+    "description": "American filmmaker (born 1958)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Chris_Columbus_-_Home_Alone_35th.jpg/330px-Chris_Columbus_-_Home_Alone_35th.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The romantic comedy, directed by Chris Columbus and co-starring Hugh Grant, was poorly reviewed but a box office success; it remains one of her highest-grossing films."
+   },
+   {
+    "title": "Daniel Radcliffe",
+    "description": "English actor (born 1989)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/DanielRadcliffe-byPhilipRomano.jpg/330px-DanielRadcliffe-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Columbus said the casting process was \"very intense\", but Daniel Radcliffe, Rupert Grint, and Emma Watson were eventually picked for the lead roles."
+   },
+   {
+    "title": "Imelda Staunton",
+    "description": "English actress and singer (born 1956)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Imelda_Staunton%2C_October_2019.jpg/330px-Imelda_Staunton%2C_October_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Radcliffe stated that director David Yates and co-star Imelda Staunton made Order of the Phoenix the \"most fun\" film to work on in the series."
+   },
+   {
+    "title": "Hilary Swank",
+    "description": "American actress (born 1974)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hilary_Swank_at_28th_Tokyo_International_Film_Festival.jpg/330px-Hilary_Swank_at_28th_Tokyo_International_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "She went on to star in Nanny McPhee (2005) and played Margaret Campbell in Freedom Writers (2007) opposite Hilary Swank."
+   },
+   {
+    "title": "Clint Eastwood",
+    "description": "American actor and filmmaker (1930–2026)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Clint_Eastwood_-_Dirty_Harry_NBC_press_photo_%28cropped%29.webp/330px-Clint_Eastwood_-_Dirty_Harry_NBC_press_photo_%28cropped%29.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Swank again won the Academy Award and Golden Globe Award for Best Actress for playing a female boxer in Clint Eastwood's 2004 film Million Dollar Baby, a role for which she underwent extensive training in the ring and weight room, aided by professional trainer Grant L. Roberts, gaining 19 pounds of muscle."
+   },
+   {
+    "title": "Jean Seberg",
+    "description": "American actress (1938–1979)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Jean_seberg_panorama_1963.jpg/330px-Jean_seberg_panorama_1963.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Eastwood and Lee Marvin play gold miners who buy a Mormon settler's less favored wife (Jean Seberg) at an auction."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "The romantic comedy, directed by Chris Columbus and co-starring Hugh Grant, was poorly reviewed but a box office success; it remains one of her highest-grossing films."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Columbus said the casting process was \"very intense\", but Daniel Radcliffe, Rupert Grint, and Emma Watson were eventually picked for the lead roles."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "Radcliffe stated that director David Yates and co-star Imelda Staunton made Order of the Phoenix the \"most fun\" film to work on in the series."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "She went on to star in Nanny McPhee (2005) and played Margaret Campbell in Freedom Writers (2007) opposite Hilary Swank."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Swank again won the Academy Award and Golden Globe Award for Best Actress for playing a female boxer in Clint Eastwood's 2004 film Million Dollar Baby, a role for which she underwent extensive training in the ring and weight room, aided by professional trainer Grant L. Roberts, gaining 19 pounds of muscle."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Eastwood and Lee Marvin play gold miners who buy a Mormon settler's less favored wife (Jean Seberg) at an auction."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Michelle Pfeiffer",
+    "description": "American actress (born 1958)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Michelle_Pfeiffer_Ant-Man_%26_The_Wasp_premiere.jpg/330px-Michelle_Pfeiffer_Ant-Man_%26_The_Wasp_premiere.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Robert Redford",
+    "description": "American actor and director (1936–2025)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Tell_Them_Willie_Boy_Is_Here_%E2%80%93_Robert_Redford_photo.jpg/330px-Tell_Them_Willie_Boy_Is_Here_%E2%80%93_Robert_Redford_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1996, Pfeiffer starred in the romantic drama Up Close & Personal, in which she portrayed an aspiring news anchor who develops a romantic relationship with her mentor, a veteran news anchor played by Robert Redford."
+   },
+   {
+    "title": "Donald Sutherland",
+    "description": "Canadian actor (1935–2024)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Donald_Sutherland_%28cropped%29.JPG/330px-Donald_Sutherland_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Redford was credited with obtaining a powerful dramatic performance from Mary Tyler Moore, as well as superb work from Donald Sutherland and Timothy Hutton, who also won the Oscar for Best Supporting Actor."
+   },
+   {
+    "title": "Charles Bronson",
+    "description": "American actor (1921–2003)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Charles_Bronson_-_1966.JPG/330px-Charles_Bronson_-_1966.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The film, which starred Lee Marvin, Charles Bronson, John Cassavetes, Robert Ryan and several other popular actors, was the fifth highest-grossing film of 1967 and MGM's highest-grossing film of the year."
+   },
+   {
+    "title": "Elvis Presley",
+    "description": "American singer and actor (1935–1977)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/330px-Elvis_Presley_promoting_Jailhouse_Rock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In 1962, Bronson appeared in the Elvis Presley film Kid Galahad."
+   },
+   {
+    "title": "Chuck Berry",
+    "description": "American musician (1926–2017)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chuck_Berry_1957.jpg/330px-Chuck_Berry_1957.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
+   },
+   {
+    "title": "Gene Simmons",
+    "description": "Israeli-American musician and songwriter (born 1949)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Gene_Simmons_-_Wacken_Open_Air_2024_05_%28cropped%29.jpg/330px-Gene_Simmons_-_Wacken_Open_Air_2024_05_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Gene Simmons of Kiss gave an impromptu eulogy at the service, while Little Richard was scheduled to lead the funeral procession but was unable to attend due to an illness."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "In 1996, Pfeiffer starred in the romantic drama Up Close & Personal, in which she portrayed an aspiring news anchor who develops a romantic relationship with her mentor, a veteran news anchor played by Robert Redford."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Redford was credited with obtaining a powerful dramatic performance from Mary Tyler Moore, as well as superb work from Donald Sutherland and Timothy Hutton, who also won the Oscar for Best Supporting Actor."
+   },
+   {
+    "a": 1,
+    "b": 3,
+    "from": 1,
+    "via": "In Inside Daisy Clover (1965), which won him a Golden Globe for best new star, he played a bisexual movie star who marries starlet Natalie Wood and rejoined her along with Charles Bronson for Sydney Pollack's This Property Is Condemned (1966)—again, as her lover, though this time in a film which achieved even greater success."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "The film, which starred Lee Marvin, Charles Bronson, John Cassavetes, Robert Ryan and several other popular actors, was the fifth highest-grossing film of 1967 and MGM's highest-grossing film of the year."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "In 1962, Bronson appeared in the Elvis Presley film Kid Galahad."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Gene Simmons of Kiss gave an impromptu eulogy at the service, while Little Richard was scheduled to lead the funeral procession but was unable to attend due to an illness."
+   }
+  ],
+  "solutions": 1
+ },
+ {
+  "steps": [
+   {
+    "title": "Dakota Fanning",
+    "description": "American actress (born 1994)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Dakota_Fanning_SAG_AWARDS_2020.jpg/330px-Dakota_Fanning_SAG_AWARDS_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "title": "Kris Kristofferson",
+    "description": "American singer and actor (1936–2024)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kristofferson_-_78.jpg/330px-Kristofferson_-_78.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Kris Kristofferson, who plays her character's grandfather in the film, said that she is like Bette Davis reincarnated."
+   },
+   {
+    "title": "Dennis Hopper",
+    "description": "American actor and filmmaker (1936–2010)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Dennis_Hopper_Cannes_2008_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "via": "In 1969, Kristofferson divorced Beer and left Nashville to join the production of his first motion picture, Dennis Hopper's The Last Movie, in Peru."
+   },
+   {
+    "title": "Elvis Presley",
+    "description": "American singer and actor (1935–1977)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/330px-Elvis_Presley_promoting_Jailhouse_Rock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "In his book Last Train to Memphis, American popular music historian Peter Guralnick says that in 1956, when Elvis Presley was making his first film in Hollywood, Hopper was roommates with fellow actor Nick Adams and the three became friends and socialized together."
+   },
+   {
+    "title": "Chuck Berry",
+    "description": "American musician (1926–2017)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Chuck_Berry_1957.jpg/330px-Chuck_Berry_1957.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
+   },
+   {
+    "title": "Bruce Springsteen",
+    "description": "American musician and songwriter (born 1949)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bruce_Springsteen_Springsteen-79_%28cropped%29.jpg/330px-Bruce_Springsteen_Springsteen-79_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Among the many bandleaders performing a backup role with Berry in the 1970s were Bruce Springsteen and Steve Miller when each was just starting his career."
+   },
+   {
+    "title": "Frank Sinatra",
+    "description": "American singer and actor (1915–1998)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg/330px-Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Springsteen grew up hearing fellow New Jersey singer Frank Sinatra on the radio."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Kris Kristofferson, who plays her character's grandfather in the film, said that she is like Bette Davis reincarnated."
+   },
+   {
+    "a": 0,
+    "b": 3,
+    "from": 0,
+    "via": "During the summer of 2006, Fanning worked on the film Hounddog, described in press reports as a \"dark story of abuse, violence, and Elvis Presley adulation in the rural South.\" Fanning's parents have been criticized for allowing her to film a scene in which her character is raped."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "In 1969, Kristofferson divorced Beer and left Nashville to join the production of his first motion picture, Dennis Hopper's The Last Movie, in Peru."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "In his book Last Train to Memphis, American popular music historian Peter Guralnick says that in 1956, when Elvis Presley was making his first film in Hollywood, Hopper was roommates with fellow actor Nick Adams and the three became friends and socialized together."
+   },
+   {
+    "a": 2,
+    "b": 5,
+    "from": 2,
+    "via": "Written by singer songwriter Mike Scott, the album contains twenty five compositions dedicated to the actor and includes contributions from Bruce Springsteen, Fiona Apple, and Steve Earle amongst others."
+   },
+   {
+    "a": 2,
+    "b": 6,
+    "from": 6,
+    "via": "Sinatra has subsequently been portrayed on screen by Ray Liotta (The Rat Pack, 1998), James Russo (Stealing Sinatra, 2003), Dennis Hopper (The Night We Called It a Day, 2003), and Robert Knepper (My Way, 2012), and spoofed by Joe Piscopo and Phil Hartman on Saturday Night Live."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "While Presley was not an innovative guitarist like Moore or contemporary African American rockers Bo Diddley and Chuck Berry, cultural historian Gilbert B. Rodman argued that the album's cover image, \"of Elvis having the time of his life on stage with a guitar in his hands played a crucial role in positioning the guitar ... as the instrument that best captured the style and spirit of this new music.\""
+   },
+   {
+    "a": 3,
+    "b": 5,
+    "from": 5,
+    "via": "By the age of seven, he became interested in being a musician after seeing Elvis Presley's performances on The Ed Sullivan Show in 1956 and 1957."
+   },
+   {
+    "a": 3,
+    "b": 6,
+    "from": 3,
+    "via": "The historian Marty Jezer wrote that Presley began the \"biggest pop craze\" since Glenn Miller and Frank Sinatra and brought rock and roll to mainstream culture:"
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Among the many bandleaders performing a backup role with Berry in the 1970s were Bruce Springsteen and Steve Miller when each was just starting his career."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Springsteen grew up hearing fellow New Jersey singer Frank Sinatra on the radio."
+   }
+  ],
+  "solutions": 2
+ },
+ {
+  "steps": [
+   {
+    "title": "Dennis Hopper",
+    "description": "American actor and filmmaker (1936–2010)",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Dennis_Hopper_Cannes_2008_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "title": "Ed Harris",
+    "description": "American actor and director (born 1950)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/EdHarris-byPhilipRomano.jpg/330px-EdHarris-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Hopper was originally cast as Christof in the 1998 Peter Weir film, The Truman Show, but left during the filming due to \"creative differences\"; he was replaced by Ed Harris."
+   },
+   {
+    "title": "Alfonso Cuarón",
+    "description": "Mexican filmmaker (born 1961)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/DisclaimerBFILFF101024_%2888_of_113%29_%2854062275143%29_%28cropped%29.jpg/330px-DisclaimerBFILFF101024_%2888_of_113%29_%2854062275143%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Harris then voiced Mission Control in Alfonso Cuarón's space epic Gravity (2013), starring Sandra Bullock and George Clooney."
+   },
+   {
+    "title": "Alan Rickman",
+    "description": "English actor (1946–2016)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Alan_Rickman_after_Seminar_%283%29.jpg/330px-Alan_Rickman_after_Seminar_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "The episode was entitled, \"Murder, Obliquely\" (1993) starring Laura Dern, Alan Rickman, and Diane Lane."
+   },
+   {
+    "title": "Brian Cox (actor)",
+    "description": "Scottish actor (born 1946)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Brian_Cox_Edinburgh_2025.jpg/330px-Brian_Cox_Edinburgh_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "He appeared in the 1981 BBC adaptation of Émile Zola's novel Thérèse Raquin, opposite Kate Nelligan and Brian Cox."
+   },
+   {
+    "title": "Laurence Olivier",
+    "description": "English actor and director (1907–1989)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lord_Olivier_6_Allan_Warren.jpg/330px-Lord_Olivier_6_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Cox had been invited to meet with Sir Laurence Olivier but the meeting was cancelled, and while Cox considered taking the flight anyway, he decided to return home only learning of the tragedy the next day."
+   },
+   {
+    "title": "Alec Guinness",
+    "description": "English actor (1914–2000)",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sir_Alec_Guinness_Allan_Warren.jpg/330px-Sir_Alec_Guinness_Allan_Warren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "via": "Among the actors whom Olivier joined in late 1936 were Edith Evans, Ruth Gordon, Alec Guinness and Michael Redgrave."
+   }
+  ],
+  "links": [
+   {
+    "a": 0,
+    "b": 1,
+    "from": 0,
+    "via": "Hopper was originally cast as Christof in the 1998 Peter Weir film, The Truman Show, but left during the filming due to \"creative differences\"; he was replaced by Ed Harris."
+   },
+   {
+    "a": 1,
+    "b": 2,
+    "from": 1,
+    "via": "Harris then voiced Mission Control in Alfonso Cuarón's space epic Gravity (2013), starring Sandra Bullock and George Clooney."
+   },
+   {
+    "a": 2,
+    "b": 3,
+    "from": 2,
+    "via": "The episode was entitled, \"Murder, Obliquely\" (1993) starring Laura Dern, Alan Rickman, and Diane Lane."
+   },
+   {
+    "a": 3,
+    "b": 4,
+    "from": 3,
+    "via": "He appeared in the 1981 BBC adaptation of Émile Zola's novel Thérèse Raquin, opposite Kate Nelligan and Brian Cox."
+   },
+   {
+    "a": 4,
+    "b": 5,
+    "from": 4,
+    "via": "Cox had been invited to meet with Sir Laurence Olivier but the meeting was cancelled, and while Cox considered taking the flight anyway, he decided to return home only learning of the tragedy the next day."
+   },
+   {
+    "a": 5,
+    "b": 6,
+    "from": 5,
+    "via": "Among the actors whom Olivier joined in late 1936 were Edith Evans, Ruth Gordon, Alec Guinness and Michael Redgrave."
+   }
+  ],
+  "solutions": 1
  }
 ]
